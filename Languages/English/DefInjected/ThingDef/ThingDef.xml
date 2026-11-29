@@ -152,14 +152,14 @@
 	<AmorQueenEgg.description>An Amor Queen Egg. Can be inserted into a pawn, where it will hatch and progressively take over the body, transforming them into an Amor Queen host.\n\nNOTE: This transformation will only work on female pawns. It will cause lethal organ instability in males.</AmorQueenEgg.description>
 	<AmorBaronessEgg.label>Amor Baroness egg</AmorBaronessEgg.label>
 	<AmorBaronessEgg.description>An Amor Baroness Egg. Can be inserted into a pawn, where it will hatch and progressively take over the body, transforming them into an Amor Baroness host.\n\nNOTE: This transformation will only work on female pawns. It will cause lethal organ instability in males.</AmorBaronessEgg.description>
-	<AmorNymphEgg.label>Amor Nymph egg</AmorNymphEgg.label>
-	<AmorNymphEgg.description>An Amor Nymph Egg. Can be inserted into a pawn, where it will hatch and progressively take over the body, transforming them into an Amor Nymph host.\n\nNOTE: This transformation will only work on female pawns. It will cause lethal organ instability in males.</AmorNymphEgg.description>
+	<AmorCourtesanEgg.label>Amor Courtesan egg</AmorCourtesanEgg.label>
+	<AmorCourtesanEgg.description>An Amor Courtesan Egg. Can be inserted into a pawn, where it will hatch and progressively take over the body, transforming them into an Amor Courtesan host.\n\nNOTE: This transformation will only work on female pawns. It will cause lethal organ instability in males.</AmorCourtesanEgg.description>
 	<AmorBaronEgg.label>Amor Baron egg</AmorBaronEgg.label>
 	<AmorBaronEgg.description>An Amor Baron Egg. Can be inserted into a pawn, where it will hatch and progressively take over the body, transforming them into an Amor Baron host.\n\nNOTE: This transformation will only work on male pawns. It will cause lethal organ instability in females.</AmorBaronEgg.description>
 	<AmorRogueEgg.label>Amor Rogue egg</AmorRogueEgg.label>
 	<AmorRogueEgg.description>An Amor Rogue Egg. Can be inserted into a pawn, where it will hatch and progressively take over the body, transforming them into an Amor Rogue host.\n\nNOTE: This transformation will only work on male pawns. It will cause lethal organ instability in females.</AmorRogueEgg.description>
-	<AmorKnightEgg.label>Amor Knight egg</AmorKnightEgg.label>
-	<AmorKnightEgg.description>An Amor Knight Egg. Can be inserted into a pawn, where it will hatch and progressively take over the body, transforming them into an Amor Knight host.\n\nNOTE: This transformation will only work on male pawns. It will cause lethal organ instability in females.</AmorKnightEgg.description>
+	<AmorChevalierEgg.label>Amor Chevalier egg</AmorChevalierEgg.label>
+	<AmorChevalierEgg.description>An Amor Chevalier Egg. Can be inserted into a pawn, where it will hatch and progressively take over the body, transforming them into an Amor Chevalier host.\n\nNOTE: This transformation will only work on male pawns. It will cause lethal organ instability in females.</AmorChevalierEgg.description>
 	<AmorServantEgg.label>Amor Servant egg</AmorServantEgg.label>
 	<AmorServantEgg.description>An Amor Servant Egg. Can be inserted into a pawn, where it will hatch and progressively take over the body, transforming them into an Amor Servant host.\n\nNOTE: This transformation will only work on male pawns. It will cause lethal organ instability in females.</AmorServantEgg.description>
 		

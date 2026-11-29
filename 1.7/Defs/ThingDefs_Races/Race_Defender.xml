@@ -52,6 +52,7 @@
       <manhunterOnTameFailChance>0.25</manhunterOnTameFailChance>
       <manhunterOnDamageChance>0.8</manhunterOnDamageChance>
       <nameOnTameChance>1</nameOnTameChance>
+      <herdMigrationAllowed>false</herdMigrationAllowed>
       <lifeExpectancy>12</lifeExpectancy>
       <lifeStageAges>
         <li>

@@ -217,26 +217,26 @@
     <hediff>BaronessEggIncubation</hediff>
   </ThoughtDef>
 
-  <!-- Nymph egg incubation thoughts -->
+  <!-- Courtesan egg incubation thoughts -->
 
   <ThoughtDef ParentName="EggIncubationThoughtBase">
-    <defName>NymphEggIncubationThought</defName>
-    <hediff>NymphEggIncubation</hediff>
+    <defName>CourtesanEggIncubationThought</defName>
+    <hediff>CourtesanEggIncubation</hediff>
   </ThoughtDef>
 
   <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology" ParentName="EggIncubationThoughtHonorableBase">
-    <defName>NymphEggIncubationThought_Honorable</defName>
-    <hediff>NymphEggIncubation</hediff>
+    <defName>CourtesanEggIncubationThought_Honorable</defName>
+    <hediff>CourtesanEggIncubation</hediff>
   </ThoughtDef>
 
   <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology" ParentName="EggIncubationThoughtAbhorrentBase">
-    <defName>NymphEggIncubationThought_Abhorrent</defName>
-    <hediff>NymphEggIncubation</hediff>
+    <defName>CourtesanEggIncubationThought_Abhorrent</defName>
+    <hediff>CourtesanEggIncubation</hediff>
   </ThoughtDef>
 
   <ThoughtDef ParentName="EggIncubationThoughtLikedBase">
-    <defName>NymphEggIncubationThoughtLiked</defName>
-    <hediff>NymphEggIncubation</hediff>
+    <defName>CourtesanEggIncubationThoughtLiked</defName>
+    <hediff>CourtesanEggIncubation</hediff>
   </ThoughtDef>
 
   <!-- Baron egg incubation thoughts -->
@@ -283,26 +283,26 @@
     <hediff>RogueEggIncubation</hediff>
   </ThoughtDef>
 
-  <!-- Knight egg incubation thoughts -->
+  <!-- Chevalier egg incubation thoughts -->
 
   <ThoughtDef ParentName="EggIncubationThoughtBase">
-    <defName>KnightEggIncubationThought</defName>
-    <hediff>KnightEggIncubation</hediff>
+    <defName>ChevalierEggIncubationThought</defName>
+    <hediff>ChevalierEggIncubation</hediff>
   </ThoughtDef>
 
   <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology" ParentName="EggIncubationThoughtHonorableBase">
-    <defName>KnightEggIncubationThought_Honorable</defName>
-    <hediff>KnightEggIncubation</hediff>
+    <defName>ChevalierEggIncubationThought_Honorable</defName>
+    <hediff>ChevalierEggIncubation</hediff>
   </ThoughtDef>
 
   <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology" ParentName="EggIncubationThoughtAbhorrentBase">
-    <defName>KnightEggIncubationThought_Abhorrent</defName>
-    <hediff>KnightEggIncubation</hediff>
+    <defName>ChevalierEggIncubationThought_Abhorrent</defName>
+    <hediff>ChevalierEggIncubation</hediff>
   </ThoughtDef>
 
   <ThoughtDef ParentName="EggIncubationThoughtLikedBase">
-    <defName>KnightEggIncubationThoughtLiked</defName>
-    <hediff>KnightEggIncubation</hediff>
+    <defName>ChevalierEggIncubationThoughtLiked</defName>
+    <hediff>ChevalierEggIncubation</hediff>
   </ThoughtDef>
 
   <!-- Servant egg incubation thoughts -->

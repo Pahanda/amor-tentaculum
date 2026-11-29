@@ -6,11 +6,12 @@
     <race>TentacleSpawner</race>
 		<defaultFactionDef>Tentacles</defaultFactionDef>
     <combatPower>100</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
     <ecoSystemWeight>0.25</ecoSystemWeight>
     <lifeStages>
       <li>
         <bodyGraphicData>
-          <texPath>Things/Pawns/Matron/Matron</texPath>
+          <texPath>Things/Pawns/Spawner/Spawner</texPath>
           <drawSize>2.0</drawSize>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
@@ -20,7 +21,7 @@
       </li>
       <li>
         <bodyGraphicData>
-          <texPath>Things/Pawns/Matron/Matron</texPath>
+          <texPath>Things/Pawns/Spawner/Spawner</texPath>
           <drawSize>2.6</drawSize>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>

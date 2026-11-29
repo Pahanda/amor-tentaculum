@@ -8,9 +8,9 @@
 	<AmorBaronessXenotype.description>A human Host that has been genetically modified into an Amor Baroness. Carries Amor Squirmer tentacles and can transfer them to other Hosts.</AmorBaronessXenotype.description>
 	<AmorBaronessXenotype.descriptionShort>A female Host who carries Amor Squirmer tentacles for other Hosts.</AmorBaronessXenotype.descriptionShort>
 
-	<AmorNymphXenotype.label>Amor Nymph</AmorNymphXenotype.label>
-	<AmorNymphXenotype.description>A human Host that has been genetically modified into an Amor Nymph. Uses Amor Squirmers to subdue hostile pawns and calm allies in a mental break.</AmorNymphXenotype.description>
-	<AmorNymphXenotype.descriptionShort>A female Host who subdues enemies and placates allies.</AmorNymphXenotype.descriptionShort>
+	<AmorCourtesanXenotype.label>Amor Courtesan</AmorCourtesanXenotype.label>
+	<AmorCourtesanXenotype.description>A human Host that has been genetically modified into an Amor Courtesan. Uses Amor Squirmers to subdue hostile pawns and calm allies in a mental break.</AmorCourtesanXenotype.description>
+	<AmorCourtesanXenotype.descriptionShort>A female Host who subdues enemies and placates allies.</AmorCourtesanXenotype.descriptionShort>
 
 	<AmorBaronXenotype.label>Amor Baron</AmorBaronXenotype.label>
 	<AmorBaronXenotype.description>A human Host that has been genetically modified into an Amor Baron. Acts as a defender for the colony, and mobile storage for Amor Squirmer tentacles.</AmorBaronXenotype.description>
@@ -20,9 +20,9 @@
 	<AmorRogueXenotype.description>A human Host that has been genetically modified into an Amor Rogue. Uses Amor Squirmers to temporarily turn invisible and ambush enemies.</AmorRogueXenotype.description>
 	<AmorRogueXenotype.descriptionShort>A male Host who stalks and ambushes enemies.</AmorRogueXenotype.descriptionShort>
 
-	<AmorKnightXenotype.label>Amor Knight</AmorKnightXenotype.label>
-	<AmorKnightXenotype.description>A human Host that has been genetically modified into an Amor Knight. Acts as the primary fighter, storing and using Amor Squirmers to excel at close-quarters combat.</AmorKnightXenotype.description>
-	<AmorKnightXenotype.descriptionShort>A male Host who subdues enemies through sheer strengh.</AmorKnightXenotype.descriptionShort>
+	<AmorChevalierXenotype.label>Amor Chevalier</AmorChevalierXenotype.label>
+	<AmorChevalierXenotype.description>A human Host that has been genetically modified into an Amor Chevalier. Acts as the primary fighter, storing and using Amor Squirmers to excel at close-quarters combat.</AmorChevalierXenotype.description>
+	<AmorChevalierXenotype.descriptionShort>A male Host who subdues enemies through sheer strengh.</AmorChevalierXenotype.descriptionShort>
 
 	<AmorServantXenotype.label>Amor Servant</AmorServantXenotype.label>
 	<AmorServantXenotype.description>A human Host that has been genetically modified into an Amor Servant. Acts as the primary worker, specializing in crafting-related work.</AmorServantXenotype.description>

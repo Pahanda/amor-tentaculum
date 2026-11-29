@@ -61,7 +61,7 @@
 		</comps>
 	</ThingDef>
 
-	<ThingDef ParentName="ArmorSmithableBase">
+	<ThingDef ParentName="ArmorMachineableBase">
 		<defName>TentacleResinPlating</defName>
 		<generateCommonality>0</generateCommonality>
 		<tradeability>Sellable</tradeability>
@@ -71,14 +71,20 @@
 				<li>Smithing</li>
 				<li>ATGearBasic</li>
 			</researchPrerequisites>
+			<recipeUsers>
+				<li>ElectricSmithy</li>
+				<li>FueledSmithy</li>
+			</recipeUsers>
 			<unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
+			<effectWorking>Smith</effectWorking>
+			<soundWorking>Recipe_Smith</soundWorking>
 			<displayPriority>220</displayPriority>
 		</recipeMaker>
 		<graphicData>
-			<texPath>Things/Items/Apparel/ResinPlatingUI</texPath>
+			<texPath>Things/Items/Apparel/ResinPlating</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>0.90</drawSize>
 		</graphicData>
@@ -145,12 +151,18 @@
 
 	<ThingDef ParentName="ArmorHelmetMakeableBase">
 		<defName>TentacleResinHelmet</defName>
+		<generateCommonality>0</generateCommonality>
+		<tradeability>Sellable</tradeability>
 		<techLevel>Industrial</techLevel>
 		<recipeMaker>
 			<researchPrerequisites>
 				<li>Smithing</li>
 				<li>ATGearBasic</li>
 			</researchPrerequisites>
+			<recipeUsers>
+				<li>ElectricSmithy</li>
+				<li>FueledSmithy</li>
+			</recipeUsers>
 			<unfinishedThingDef>UnfinishedMetallicTechArmor</unfinishedThingDef>
 			<skillRequirements>
 				<Crafting>5</Crafting>
@@ -158,8 +170,9 @@
 			<displayPriority>205</displayPriority>
 		</recipeMaker>
 		<graphicData>
-			<texPath>Things/Items/Apparel/ResinHelmet_south</texPath>
+			<texPath>Things/Items/Apparel/ResinHelmet</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>0.8</drawSize>
 		</graphicData>
 		<uiIconScale>1.4</uiIconScale>
 		<statBases>

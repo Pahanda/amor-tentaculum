@@ -12,6 +12,7 @@
 		<defName>RJWGenes_AmorTentacleInfestedFemaleGenitalia</defName>
 		<displayCategory>HiddenTentacleGenes</displayCategory>
 		<iconPath>UI/Genes/Gene_InfestedVagina</iconPath>
+		<selectionWeight>0</selectionWeight>
 		<modExtensions>
 			<li Class="RJW_Genes.GenitaliaTypeExtension">
 				<penis>Penis</penis>
@@ -29,6 +30,7 @@
 		<geneClass>EBSGFramework.HediffAdder</geneClass>
 		<iconPath>UI/Genes/Gene_Queen</iconPath>
 		<displayOrderInCategory>0.1</displayOrderInCategory>
+		<selectionWeight>0</selectionWeight>
 		<abilities>
 			<li>TentacleIngest</li>
 			<li>TentacleExpel</li>
@@ -106,6 +108,7 @@
 		<geneClass>EBSGFramework.HediffAdder</geneClass>
 		<iconPath>UI/Genes/Gene_Baroness</iconPath>
 		<displayOrderInCategory>0.1</displayOrderInCategory>
+		<selectionWeight>0</selectionWeight>
 		<abilities>
 			<li>TentacleIngest</li>
 			<li>TentacleExpel</li>
@@ -167,11 +170,12 @@
 	</GeneDef>
 
 	<GeneDef>
-		<defName>AmorNymphHostBody</defName>
+		<defName>AmorCourtesanHostBody</defName>
 		<displayCategory>HiddenTentacleGenes</displayCategory>
 		<geneClass>EBSGFramework.HediffAdder</geneClass>
-		<iconPath>UI/Genes/Gene_Nymph</iconPath>
+		<iconPath>UI/Genes/Gene_Courtesan</iconPath>
 		<displayOrderInCategory>0.1</displayOrderInCategory>
+		<selectionWeight>0</selectionWeight>
 		<abilities>
 			<li>TentacleIngest</li>
 			<li>TentacleExpel</li>
@@ -183,7 +187,7 @@
 			<li Class="EBSGFramework.EBSGExtension">
 				<hediffsToApply>
 					<li>
-						<hediff>AmorNymphHost</hediff>
+						<hediff>AmorCourtesanHost</hediff>
 						<onlyIfNew>true</onlyIfNew>
 						<severity>0.01</severity>
 					</li>
@@ -240,6 +244,7 @@
 		<defName>RJWGenes_AmorTentacleInfestedMaleGenitalia</defName>
 		<displayCategory>HiddenTentacleGenes</displayCategory>
 		<iconPath>UI/Genes/Gene_InfestedPenis</iconPath>
+		<selectionWeight>0</selectionWeight>
 		<modExtensions>
 			<li Class="RJW_Genes.GenitaliaTypeExtension">
 				<penis>TentacleHostPenis</penis>
@@ -257,6 +262,7 @@
 		<geneClass>EBSGFramework.HediffAdder</geneClass>
 		<iconPath>UI/Genes/Gene_Baron</iconPath>
 		<displayOrderInCategory>0.1</displayOrderInCategory>
+		<selectionWeight>0</selectionWeight>
 		<abilities>
 			<li>TentacleIngest</li>
 			<li>TentacleExpel</li>
@@ -309,6 +315,7 @@
 		<geneClass>EBSGFramework.HediffAdder</geneClass>
 		<iconPath>UI/Genes/Gene_Rogue</iconPath>
 		<displayOrderInCategory>0.1</displayOrderInCategory>
+		<selectionWeight>0</selectionWeight>
 		<abilities>
 			<li>TentacleIngest</li>
 			<li>TentacleExpel</li>
@@ -356,11 +363,12 @@
 	</GeneDef>
 
 	<GeneDef>
-		<defName>AmorKnightHostBody</defName>
+		<defName>AmorChevalierHostBody</defName>
 		<displayCategory>HiddenTentacleGenes</displayCategory>
 		<geneClass>EBSGFramework.HediffAdder</geneClass>
-		<iconPath>UI/Genes/Gene_Knight</iconPath>
+		<iconPath>UI/Genes/Gene_Chevalier</iconPath>
 		<displayOrderInCategory>0.1</displayOrderInCategory>
+		<selectionWeight>0</selectionWeight>
 		<abilities>
 			<li>TentacleIngest</li>
 			<li>TentacleExpel</li>
@@ -371,7 +379,7 @@
 			<li Class="EBSGFramework.EBSGExtension">
 				<hediffsToApply>
 					<li>
-						<hediff>AmorKnightHost</hediff>
+						<hediff>AmorChevalierHost</hediff>
 						<onlyIfNew>true</onlyIfNew>
 						<severity>0.01</severity>
 					</li>
@@ -413,6 +421,7 @@
 		<geneClass>EBSGFramework.HediffAdder</geneClass>
 		<iconPath>UI/Genes/Gene_Servant</iconPath>
 		<displayOrderInCategory>0.1</displayOrderInCategory>
+		<selectionWeight>0</selectionWeight>
 		<abilities>
 			<li>TentacleIngest</li>
 			<li>TentacleExpel</li>

@@ -7,6 +7,7 @@
 		<defaultFactionDef>Tentacles</defaultFactionDef>
     <forceNoDeathNotification>true</forceNoDeathNotification>
     <combatPower>5</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
     <ecoSystemWeight>0.75</ecoSystemWeight>
     <lifeStages>
       <li>

@@ -5,6 +5,7 @@
     <descriptionHyperlinks>
       <RecipeDef>InstallUterineIncubator</RecipeDef>
     </descriptionHyperlinks>
+    <tradeability>Sellable</tradeability>
     <statBases>
       <WorkToMake>26000</WorkToMake>
       <MarketValue>925</MarketValue>
@@ -75,6 +76,7 @@
     <descriptionHyperlinks>
       <RecipeDef>InstallTAnusEnhance</RecipeDef>
     </descriptionHyperlinks>
+    <tradeability>Sellable</tradeability>
     <statBases>
       <WorkToMake>26000</WorkToMake>
       <MarketValue>925</MarketValue>
@@ -147,6 +149,7 @@
     <descriptionHyperlinks>
       <RecipeDef>InstallTStomachEnhance</RecipeDef>
     </descriptionHyperlinks>
+    <tradeability>Sellable</tradeability>
     <statBases>
       <WorkToMake>26000</WorkToMake>
       <MarketValue>925</MarketValue>

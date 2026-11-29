@@ -83,9 +83,9 @@
 		<soundInteract>Wood_Drop</soundInteract>
 		<soundDrop>Wood_Drop</soundDrop>
 		<stackLimit>75</stackLimit>
-		<tradeability>Sellable</tradeability>
 		<generateCommonality>0</generateCommonality>
 		<generateAllowChance>0</generateAllowChance>
+		<tradeability>Sellable</tradeability>
 		<statBases>
 			<MarketValue>1.2</MarketValue>
 			<MaxHitPoints>150</MaxHitPoints>
@@ -150,11 +150,11 @@
 		<stackLimit>75</stackLimit>
 		<useHitPoints>false</useHitPoints>
 		<healthAffectsPrice>false</healthAffectsPrice>
-		<tradeability>Sellable</tradeability>
 		<generateCommonality>0</generateCommonality>
 		<generateAllowChance>0</generateAllowChance>
+		<tradeability>Sellable</tradeability>
 		<statBases>
-			<MarketValue>6.5</MarketValue>
+			<MarketValue>5.5</MarketValue>
 			<Mass>0.2</Mass>
 			<StuffPower_Armor_Sharp>0.57</StuffPower_Armor_Sharp>
 			<StuffPower_Armor_Blunt>0.57</StuffPower_Armor_Blunt>
@@ -182,7 +182,7 @@
 			<soundMeleeHitBlunt>MeleeHit_Metal_Blunt</soundMeleeHitBlunt>
 			<soundImpactMelee>Pawn_Melee_Punch_HitBuilding_Metal</soundImpactMelee>
 			<statFactors>
-				<MaxHitPoints>2</MaxHitPoints>
+				<MaxHitPoints>1.9</MaxHitPoints>
 				<Beauty>0.2</Beauty>
 				<Flammability>0</Flammability>
 				<WorkToMake>2.5</WorkToMake>
@@ -203,6 +203,9 @@
 			<drawSize>0.85</drawSize>
 		</graphicData>
 		<healthAffectsPrice>false</healthAffectsPrice>
+		<generateCommonality>0</generateCommonality>
+		<generateAllowChance>0</generateAllowChance>
+		<tradeability>None</tradeability>
 		<statBases>
 			<MaxHitPoints>100</MaxHitPoints>
 			<MarketValue>200</MarketValue>

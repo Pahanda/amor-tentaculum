@@ -61,16 +61,16 @@
 	<TentacleCollarNumb.label>numbed</TentacleCollarNumb.label>
 	<TentacleCollarNumb.description>The secretions from the Tentacle Collar are numbing the wearer's body, making them more pliant and susceptible to control.</TentacleCollarNumb.description>
 
-	<!-- Nymph hediffs -->
+	<!-- Courtesan hediffs -->
 
 	<NymphFilthyMind.label>salacious thoughts</NymphFilthyMind.label>
-	<NymphFilthyMind.description>The Nymph's tentacles have filled this persons mind with filthy imagery.</NymphFilthyMind.description>
+	<NymphFilthyMind.description>The Courtesan's tentacles have filled this persons mind with filthy imagery.</NymphFilthyMind.description>
 	<NymphFilthyMind.stages.0.label>distracting</NymphFilthyMind.stages.0.label>
 	<NymphFilthyMind.stages.1.label>intrusive</NymphFilthyMind.stages.1.label>
 	<NymphFilthyMind.stages.2.label>obsessive</NymphFilthyMind.stages.2.label>
 
-	<NymphSeduction.label>nymph's kiss</NymphSeduction.label>
-	<NymphSeduction.description>The Nymph's tentacles have put this persons body into a weakened state.</NymphSeduction.description>
+	<NymphSeduction.label>courtesan's kiss</NymphSeduction.label>
+	<NymphSeduction.description>The Courtesan's tentacles have put this persons body into a weakened state.</NymphSeduction.description>
 
 
 	<!-- Brood Egg incubation -->
@@ -173,8 +173,8 @@
 	<TentacleLimbVagina.stages.4.label>powerful</TentacleLimbVagina.stages.4.label>
 	<TentacleLimbVagina.comps.HediffComp_VerbGiver.tools.tentaclespike.label>tentacle spike</TentacleLimbVagina.comps.HediffComp_VerbGiver.tools.tentaclespike.label>
 
-	<NymphSeduction.label>nymph's kiss</NymphSeduction.label>
-	<NymphSeduction.description>The Nymph's tentacles have left the pawn weak and incapacitated.</NymphSeduction.description>
+	<NymphSeduction.label>courtesan's kiss</NymphSeduction.label>
+	<NymphSeduction.description>The Courtesan's tentacles have left the pawn weak and incapacitated.</NymphSeduction.description>
 
 	<!-- Host incubation failure -->
 
@@ -190,11 +190,11 @@
 	<BaronessEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} rejecting host</BaronessEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterLabel>
 	<BaronessEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} is rejecting their implanted Amor Host egg!</BaronessEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterText>
 
-	<NymphEggIncubationFailure.label>Nymph Egg rejection</NymphEggIncubationFailure.label>
-	<NymphEggIncubationFailure.labelNoun>rejection</NymphEggIncubationFailure.labelNoun>
-	<NymphEggIncubationFailure.description>The Amor Nymph egg is rejecting this host body. It will result in a slow and painful death...</NymphEggIncubationFailure.description>
-	<NymphEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} rejecting host</NymphEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterLabel>
-	<NymphEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} is rejecting their implanted Amor Host egg!</NymphEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterText>
+	<CourtesanEggIncubationFailure.label>Courtesan Egg rejection</CourtesanEggIncubationFailure.label>
+	<CourtesanEggIncubationFailure.labelNoun>rejection</CourtesanEggIncubationFailure.labelNoun>
+	<CourtesanEggIncubationFailure.description>The Amor Courtesan egg is rejecting this host body. It will result in a slow and painful death...</CourtesanEggIncubationFailure.description>
+	<CourtesanEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} rejecting host</CourtesanEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterLabel>
+	<CourtesanEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} is rejecting their implanted Amor Host egg!</CourtesanEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterText>
 
 	<BaronEggIncubationFailure.label>Baron Egg rejection</BaronEggIncubationFailure.label>
 	<BaronEggIncubationFailure.labelNoun>rejection</BaronEggIncubationFailure.labelNoun>
@@ -208,11 +208,11 @@
 	<RogueEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} rejecting host</RogueEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterLabel>
 	<RogueEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} is rejecting their implanted Amor Host egg!</RogueEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterText>
 
-	<KnightEggIncubationFailure.label>Knight Egg rejection</KnightEggIncubationFailure.label>
-	<KnightEggIncubationFailure.labelNoun>rejection</KnightEggIncubationFailure.labelNoun>
-	<KnightEggIncubationFailure.description>The Amor Knight egg is rejecting this host body. It will result in a slow and painful death...</KnightEggIncubationFailure.description>
-	<KnightEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} rejecting host</KnightEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterLabel>
-	<KnightEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} is rejecting their implanted Amor Host egg!</KnightEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterText>
+	<ChevalierEggIncubationFailure.label>Chevalier Egg rejection</ChevalierEggIncubationFailure.label>
+	<ChevalierEggIncubationFailure.labelNoun>rejection</ChevalierEggIncubationFailure.labelNoun>
+	<ChevalierEggIncubationFailure.description>The Amor Chevalier egg is rejecting this host body. It will result in a slow and painful death...</ChevalierEggIncubationFailure.description>
+	<ChevalierEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} rejecting host</ChevalierEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterLabel>
+	<ChevalierEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} is rejecting their implanted Amor Host egg!</ChevalierEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterText>
 
 	<ServantEggIncubationFailure.label>Servant Egg rejection</ServantEggIncubationFailure.label>
 	<ServantEggIncubationFailure.labelNoun>rejection</ServantEggIncubationFailure.labelNoun>
@@ -234,11 +234,11 @@
 	<BaronessEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} incubation failure</BaronessEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterLabel>
 	<BaronessEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} was unable to incubate a second Amor Host egg type. They will be in pain for a while, but will recover.</BaronessEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterText>
 
-	<NymphEggOverrideFailure.label>Nymph incubation failure</NymphEggOverrideFailure.label>
-	<NymphEggOverrideFailure.labelNoun>failure</NymphEggOverrideFailure.labelNoun>
-	<NymphEggOverrideFailure.description>The attempt to implant an Amor Nymph egg failed, as this pawn already is an Amor Host. This will cause them pain for a few days, but they will recover.</NymphEggOverrideFailure.description>
-	<NymphEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} incubation failure</NymphEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterLabel>
-	<NymphEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} was unable to incubate a second Amor Host egg type. They will be in pain for a while, but will recover.</NymphEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterText>
+	<CourtesanEggOverrideFailure.label>Courtesan incubation failure</CourtesanEggOverrideFailure.label>
+	<CourtesanEggOverrideFailure.labelNoun>failure</CourtesanEggOverrideFailure.labelNoun>
+	<CourtesanEggOverrideFailure.description>The attempt to implant an Amor Courtesan egg failed, as this pawn already is an Amor Host. This will cause them pain for a few days, but they will recover.</CourtesanEggOverrideFailure.description>
+	<CourtesanEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} incubation failure</CourtesanEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterLabel>
+	<CourtesanEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} was unable to incubate a second Amor Host egg type. They will be in pain for a while, but will recover.</CourtesanEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterText>
 
 	<BaronEggOverrideFailure.label>Baron incubation failure</BaronEggOverrideFailure.label>
 	<BaronEggOverrideFailure.labelNoun>failure</BaronEggOverrideFailure.labelNoun>
@@ -252,11 +252,11 @@
 	<RogueEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} incubation failure</RogueEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterLabel>
 	<RogueEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} was unable to incubate a second Amor Host egg type. They will be in pain for a while, but will recover.</RogueEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterText>
 
-	<KnightEggOverrideFailure.label>Knight incubation failure</KnightEggOverrideFailure.label>
-	<KnightEggOverrideFailure.labelNoun>failure</KnightEggOverrideFailure.labelNoun>
-	<KnightEggOverrideFailure.description>The attempt to implant an Amor Knight egg failed, as this pawn already is an Amor Host. This will cause them pain for a few days, but they will recover.</KnightEggOverrideFailure.description>
-	<KnightEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} incubation failure</KnightEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterLabel>
-	<KnightEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} was unable to incubate a second Amor Host egg type. They will be in pain for a while, but will recover.</KnightEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterText>
+	<ChevalierEggOverrideFailure.label>Chevalier incubation failure</ChevalierEggOverrideFailure.label>
+	<ChevalierEggOverrideFailure.labelNoun>failure</ChevalierEggOverrideFailure.labelNoun>
+	<ChevalierEggOverrideFailure.description>The attempt to implant an Amor Chevalier egg failed, as this pawn already is an Amor Host. This will cause them pain for a few days, but they will recover.</ChevalierEggOverrideFailure.description>
+	<ChevalierEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} incubation failure</ChevalierEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterLabel>
+	<ChevalierEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} was unable to incubate a second Amor Host egg type. They will be in pain for a while, but will recover.</ChevalierEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterText>
 
 	<ServantEggOverrideFailure.label>Servant incubation failure</ServantEggOverrideFailure.label>
 	<ServantEggOverrideFailure.labelNoun>failure</ServantEggOverrideFailure.labelNoun>
@@ -288,16 +288,16 @@
 	<BaronessEggIncubation.stages.3.label>growing</BaronessEggIncubation.stages.3.label>
 	<BaronessEggIncubation.stages.4.label>nearly grown</BaronessEggIncubation.stages.4.label>
 
-	<NymphEggIncubation.label>Nymph egg incubation</NymphEggIncubation.label>
-	<NymphEggIncubation.labelNoun>incubation</NymphEggIncubation.labelNoun>
-	<NymphEggIncubation.description>An Amor Nymph egg is incubating within the host. The tentacle will not only grow, but gradually transform the host into an Amor Nymph. The incubation process takes approximately 10 days (with default multipliers).</NymphEggIncubation.description>
-	<NymphEggIncubation.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} implanted</NymphEggIncubation.comps.HediffComp_MessageAfterTicks.letterLabel>
-	<NymphEggIncubation.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} has been implanted with an Amor Host egg!</NymphEggIncubation.comps.HediffComp_MessageAfterTicks.letterText>
-	<NymphEggIncubation.stages.0.label>incubating egg</NymphEggIncubation.stages.0.label>
-	<NymphEggIncubation.stages.1.label>hatched</NymphEggIncubation.stages.1.label>
-	<NymphEggIncubation.stages.2.label>larva</NymphEggIncubation.stages.2.label>
-	<NymphEggIncubation.stages.3.label>growing</NymphEggIncubation.stages.3.label>
-	<NymphEggIncubation.stages.4.label>nearly grown</NymphEggIncubation.stages.4.label>
+	<CourtesanEggIncubation.label>Courtesan egg incubation</CourtesanEggIncubation.label>
+	<CourtesanEggIncubation.labelNoun>incubation</CourtesanEggIncubation.labelNoun>
+	<CourtesanEggIncubation.description>An Amor Courtesan egg is incubating within the host. The tentacle will not only grow, but gradually transform the host into an Amor Courtesan. The incubation process takes approximately 10 days (with default multipliers).</CourtesanEggIncubation.description>
+	<CourtesanEggIncubation.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} implanted</CourtesanEggIncubation.comps.HediffComp_MessageAfterTicks.letterLabel>
+	<CourtesanEggIncubation.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} has been implanted with an Amor Host egg!</CourtesanEggIncubation.comps.HediffComp_MessageAfterTicks.letterText>
+	<CourtesanEggIncubation.stages.0.label>incubating egg</CourtesanEggIncubation.stages.0.label>
+	<CourtesanEggIncubation.stages.1.label>hatched</CourtesanEggIncubation.stages.1.label>
+	<CourtesanEggIncubation.stages.2.label>larva</CourtesanEggIncubation.stages.2.label>
+	<CourtesanEggIncubation.stages.3.label>growing</CourtesanEggIncubation.stages.3.label>
+	<CourtesanEggIncubation.stages.4.label>nearly grown</CourtesanEggIncubation.stages.4.label>
 
 	<BaronEggIncubation.label>Baron egg incubation</BaronEggIncubation.label>
 	<BaronEggIncubation.labelNoun>incubation</BaronEggIncubation.labelNoun>
@@ -321,16 +321,16 @@
 	<RogueEggIncubation.stages.3.label>growing</RogueEggIncubation.stages.3.label>
 	<RogueEggIncubation.stages.4.label>nearly grown</RogueEggIncubation.stages.4.label>
 
-	<KnightEggIncubation.label>Knight egg incubation</KnightEggIncubation.label>
-	<KnightEggIncubation.labelNoun>incubation</KnightEggIncubation.labelNoun>
-	<KnightEggIncubation.description>An Amor Knight egg is incubating within the host. The tentacle will not only grow, but gradually transform the host into an Amor Knight. The incubation process takes approximately 8 days (with default multipliers).</KnightEggIncubation.description>
-	<KnightEggIncubation.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} implanted</KnightEggIncubation.comps.HediffComp_MessageAfterTicks.letterLabel>
-	<KnightEggIncubation.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} has been implanted with an Amor Host egg!</KnightEggIncubation.comps.HediffComp_MessageAfterTicks.letterText>
-	<KnightEggIncubation.stages.0.label>incubating egg</KnightEggIncubation.stages.0.label>
-	<KnightEggIncubation.stages.1.label>hatched</KnightEggIncubation.stages.1.label>
-	<KnightEggIncubation.stages.2.label>larva</KnightEggIncubation.stages.2.label>
-	<KnightEggIncubation.stages.3.label>growing</KnightEggIncubation.stages.3.label>
-	<KnightEggIncubation.stages.4.label>nearly grown</KnightEggIncubation.stages.4.label>
+	<ChevalierEggIncubation.label>Chevalier egg incubation</ChevalierEggIncubation.label>
+	<ChevalierEggIncubation.labelNoun>incubation</ChevalierEggIncubation.labelNoun>
+	<ChevalierEggIncubation.description>An Amor Chevalier egg is incubating within the host. The tentacle will not only grow, but gradually transform the host into an Amor Chevalier. The incubation process takes approximately 8 days (with default multipliers).</ChevalierEggIncubation.description>
+	<ChevalierEggIncubation.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} implanted</ChevalierEggIncubation.comps.HediffComp_MessageAfterTicks.letterLabel>
+	<ChevalierEggIncubation.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} has been implanted with an Amor Host egg!</ChevalierEggIncubation.comps.HediffComp_MessageAfterTicks.letterText>
+	<ChevalierEggIncubation.stages.0.label>incubating egg</ChevalierEggIncubation.stages.0.label>
+	<ChevalierEggIncubation.stages.1.label>hatched</ChevalierEggIncubation.stages.1.label>
+	<ChevalierEggIncubation.stages.2.label>larva</ChevalierEggIncubation.stages.2.label>
+	<ChevalierEggIncubation.stages.3.label>growing</ChevalierEggIncubation.stages.3.label>
+	<ChevalierEggIncubation.stages.4.label>nearly grown</ChevalierEggIncubation.stages.4.label>
 
 	<ServantEggIncubation.label>Servant egg incubation</ServantEggIncubation.label>
 	<ServantEggIncubation.labelNoun>incubation</ServantEggIncubation.labelNoun>
@@ -357,11 +357,11 @@
 	<BaronessTransform.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} is in a coma</BaronessTransform.comps.HediffComp_MessageAfterTicks.letterLabel>
 	<BaronessTransform.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} has entered a coma while their genetics are rewritten to become an Amor Host.</BaronessTransform.comps.HediffComp_MessageAfterTicks.letterText>
 
-	<NymphTransform.label>genetic transformation</NymphTransform.label>
-	<NymphTransform.labelNoun>genetic transformation</NymphTransform.labelNoun>
-	<NymphTransform.description>The Amor Nymph egg has finished growing and is now rewriting the Host's genetic code to suit the needs of the hive. This is a delicate process, and the Host will be in a state similar to a Xenogermination Coma for approximately two days (with default multipliers) while the process finishes.</NymphTransform.description>
-	<NymphTransform.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} is in a coma</NymphTransform.comps.HediffComp_MessageAfterTicks.letterLabel>
-	<NymphTransform.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} has entered a coma while their genetics are rewritten to become an Amor Host.</NymphTransform.comps.HediffComp_MessageAfterTicks.letterText>
+	<CourtesanTransform.label>genetic transformation</CourtesanTransform.label>
+	<CourtesanTransform.labelNoun>genetic transformation</CourtesanTransform.labelNoun>
+	<CourtesanTransform.description>The Amor Courtesan egg has finished growing and is now rewriting the Host's genetic code to suit the needs of the hive. This is a delicate process, and the Host will be in a state similar to a Xenogermination Coma for approximately two days (with default multipliers) while the process finishes.</CourtesanTransform.description>
+	<CourtesanTransform.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} is in a coma</CourtesanTransform.comps.HediffComp_MessageAfterTicks.letterLabel>
+	<CourtesanTransform.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} has entered a coma while their genetics are rewritten to become an Amor Host.</CourtesanTransform.comps.HediffComp_MessageAfterTicks.letterText>
 
 	<BaronTransform.label>genetic transformation</BaronTransform.label>
 	<BaronTransform.labelNoun>genetic transformation</BaronTransform.labelNoun>
@@ -375,11 +375,11 @@
 	<RogueTransform.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} is in a coma</RogueTransform.comps.HediffComp_MessageAfterTicks.letterLabel>
 	<RogueTransform.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} has entered a coma while their genetics are rewritten to become an Amor Host.</RogueTransform.comps.HediffComp_MessageAfterTicks.letterText>
 
-	<KnightTransform.label>genetic transformation</KnightTransform.label>
-	<KnightTransform.labelNoun>genetic transformation</KnightTransform.labelNoun>
-	<KnightTransform.description>The Amor Knight egg has finished growing and is now rewriting the Host's genetic code to suit the needs of the hive. This is a delicate process, and the Host will be in a state similar to a Xenogermination Coma for approximatly two days (with default multipliers) while the process finishes.</KnightTransform.description>
-	<KnightTransform.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} is in a coma</KnightTransform.comps.HediffComp_MessageAfterTicks.letterLabel>
-	<KnightTransform.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} has entered a coma while their genetics are rewritten to become an Amor Host.</KnightTransform.comps.HediffComp_MessageAfterTicks.letterText>
+	<ChevalierTransform.label>genetic transformation</ChevalierTransform.label>
+	<ChevalierTransform.labelNoun>genetic transformation</ChevalierTransform.labelNoun>
+	<ChevalierTransform.description>The Amor Chevalier egg has finished growing and is now rewriting the Host's genetic code to suit the needs of the hive. This is a delicate process, and the Host will be in a state similar to a Xenogermination Coma for approximatly two days (with default multipliers) while the process finishes.</ChevalierTransform.description>
+	<ChevalierTransform.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} is in a coma</ChevalierTransform.comps.HediffComp_MessageAfterTicks.letterLabel>
+	<ChevalierTransform.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} has entered a coma while their genetics are rewritten to become an Amor Host.</ChevalierTransform.comps.HediffComp_MessageAfterTicks.letterText>
 
 	<ServantTransform.label>genetic transformation</ServantTransform.label>
 	<ServantTransform.labelNoun>genetic transformation</ServantTransform.labelNoun>
@@ -404,12 +404,12 @@
 	<AmorBaronessHost.stages.1.label>adapting</AmorBaronessHost.stages.1.label>
 	<AmorBaronessHost.stages.2.label>empowered</AmorBaronessHost.stages.2.label>
 
-	<AmorNymphHost.label>Amor Nymph</AmorNymphHost.label>
-	<AmorNymphHost.labelNoun>Nymph</AmorNymphHost.labelNoun>
-	<AmorNymphHost.description>The Amor Nymph is permanently infested. As she becomes accustomed to the infestation, her body adapts to grow more alluring.</AmorNymphHost.description>
-	<AmorNymphHost.stages.0.label>fresh</AmorNymphHost.stages.0.label>
-	<AmorNymphHost.stages.1.label>adapting</AmorNymphHost.stages.1.label>
-	<AmorNymphHost.stages.2.label>seductive</AmorNymphHost.stages.2.label>
+	<AmorCourtesanHost.label>Amor Courtesan</AmorCourtesanHost.label>
+	<AmorCourtesanHost.labelNoun>Courtesan</AmorCourtesanHost.labelNoun>
+	<AmorCourtesanHost.description>The Amor Courtesan is permanently infested. As she becomes accustomed to the infestation, her body adapts to grow more alluring.</AmorCourtesanHost.description>
+	<AmorCourtesanHost.stages.0.label>fresh</AmorCourtesanHost.stages.0.label>
+	<AmorCourtesanHost.stages.1.label>adapting</AmorCourtesanHost.stages.1.label>
+	<AmorCourtesanHost.stages.2.label>seductive</AmorCourtesanHost.stages.2.label>
 
 	<AmorBaronHost.label>Amor Baron</AmorBaronHost.label>
 	<AmorBaronHost.labelNoun>Baron</AmorBaronHost.labelNoun>
@@ -425,12 +425,12 @@
 	<AmorRogueHost.stages.1.label>adapting</AmorRogueHost.stages.1.label>
 	<AmorRogueHost.stages.2.label>cunning</AmorRogueHost.stages.2.label>
 
-	<AmorKnightHost.label>Amor Knight</AmorKnightHost.label>
-	<AmorKnightHost.labelNoun>Knight</AmorKnightHost.labelNoun>
-	<AmorKnightHost.description>The Amor Knight is permanently infested. As he becomes accustomed to the infestation, his body adapts to grow more powerful.</AmorKnightHost.description>
-	<AmorKnightHost.stages.0.label>fresh</AmorKnightHost.stages.0.label>
-	<AmorKnightHost.stages.1.label>adapting</AmorKnightHost.stages.1.label>
-	<AmorKnightHost.stages.2.label>mighty</AmorKnightHost.stages.2.label>
+	<AmorChevalierHost.label>Amor Chevalier</AmorChevalierHost.label>
+	<AmorChevalierHost.labelNoun>Chevalier</AmorChevalierHost.labelNoun>
+	<AmorChevalierHost.description>The Amor Chevalier is permanently infested. As he becomes accustomed to the infestation, his body adapts to grow more powerful.</AmorChevalierHost.description>
+	<AmorChevalierHost.stages.0.label>fresh</AmorChevalierHost.stages.0.label>
+	<AmorChevalierHost.stages.1.label>adapting</AmorChevalierHost.stages.1.label>
+	<AmorChevalierHost.stages.2.label>mighty</AmorChevalierHost.stages.2.label>
 
 	<AmorServantHost.label>Amor Servant</AmorServantHost.label>
 	<AmorServantHost.labelNoun>Servant</AmorServantHost.labelNoun>

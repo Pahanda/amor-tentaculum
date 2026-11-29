@@ -6,6 +6,7 @@
     <race>TentacleStriker</race>
 		<defaultFactionDef>Tentacles</defaultFactionDef>
     <combatPower>25</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
     <ecoSystemWeight>0.4</ecoSystemWeight>
     <lifeStages>
       <li>

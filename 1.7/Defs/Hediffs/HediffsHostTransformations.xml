@@ -79,12 +79,12 @@
 	</HediffDef>
 
 	<HediffDef ParentName="HostTransformBase">
-		<defName>NymphTransform</defName>
+		<defName>CourtesanTransform</defName>
 		<comps>
 			<li Class="EBSGFramework.HediffCompProperties_CreateOtherHediffs">
 				<hediffSets>
 					<li>
-						<hediffDef>NymphEggIncubation</hediffDef>
+						<hediffDef>CourtesanEggIncubation</hediffDef>
 						<validSeverity>0~0.2</validSeverity>
 						<severityPerDay>-200</severityPerDay>
 						<initialSeverity>-1</initialSeverity>
@@ -93,7 +93,7 @@
 			</li>
 			<li Class="EBSGFramework.HediffCompProperties_AlterXenotype">
 				<xenotypes>
-					<AmorNymphXenotype>1</AmorNymphXenotype>
+					<AmorCourtesanXenotype>1</AmorCourtesanXenotype>
 				</xenotypes>
 				<severities>1</severities>
 				<setXenotype>False</setXenotype>
@@ -150,12 +150,12 @@
 	</HediffDef>
 
 	<HediffDef ParentName="HostTransformBase">
-		<defName>KnightTransform</defName>
+		<defName>ChevalierTransform</defName>
 		<comps>
 			<li Class="EBSGFramework.HediffCompProperties_CreateOtherHediffs">
 				<hediffSets>
 					<li>
-						<hediffDef>KnightEggIncubation</hediffDef>
+						<hediffDef>ChevalierEggIncubation</hediffDef>
 						<validSeverity>0~0.2</validSeverity>
 						<severityPerDay>-200</severityPerDay>
 						<initialSeverity>-1</initialSeverity>
@@ -164,7 +164,7 @@
 			</li>
 			<li Class="EBSGFramework.HediffCompProperties_AlterXenotype">
 				<xenotypes>
-					<AmorKnightXenotype>1</AmorKnightXenotype>
+					<AmorChevalierXenotype>1</AmorChevalierXenotype>
 				</xenotypes>
 				<severities>1</severities>
 				<setXenotype>False</setXenotype>
