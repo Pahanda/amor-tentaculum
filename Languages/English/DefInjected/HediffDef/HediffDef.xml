@@ -190,6 +190,12 @@
 	<BaronessEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} rejecting host</BaronessEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterLabel>
 	<BaronessEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} is rejecting their implanted Amor Host egg!</BaronessEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterText>
 
+	<GovernessEggIncubationFailure.label>Governess Egg rejection</GovernessEggIncubationFailure.label>
+	<GovernessEggIncubationFailure.labelNoun>rejection</GovernessEggIncubationFailure.labelNoun>
+	<GovernessEggIncubationFailure.description>The Amor Governess egg is rejecting this host body. It will result in a slow and painful death...</GovernessEggIncubationFailure.description>
+	<GovernessEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} rejecting host</GovernessEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterLabel>
+	<GovernessEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} is rejecting their implanted Amor Host egg!</GovernessEggIncubationFailure.comps.HediffComp_MessageAfterTicks.letterText>
+
 	<CourtesanEggIncubationFailure.label>Courtesan Egg rejection</CourtesanEggIncubationFailure.label>
 	<CourtesanEggIncubationFailure.labelNoun>rejection</CourtesanEggIncubationFailure.labelNoun>
 	<CourtesanEggIncubationFailure.description>The Amor Courtesan egg is rejecting this host body. It will result in a slow and painful death...</CourtesanEggIncubationFailure.description>
@@ -233,6 +239,12 @@
 	<BaronessEggOverrideFailure.description>The attempt to implant an Amor Baroness egg failed, as this pawn already is an Amor Host. This will cause them pain for a few days, but they will recover.</BaronessEggOverrideFailure.description>
 	<BaronessEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} incubation failure</BaronessEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterLabel>
 	<BaronessEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} was unable to incubate a second Amor Host egg type. They will be in pain for a while, but will recover.</BaronessEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterText>
+
+	<GovernessEggOverrideFailure.label>Governess incubation failure</GovernessEggOverrideFailure.label>
+	<GovernessEggOverrideFailure.labelNoun>failure</GovernessEggOverrideFailure.labelNoun>
+	<GovernessEggOverrideFailure.description>The attempt to implant an Amor Governess egg failed, as this pawn already is an Amor Host. This will cause them pain for a few days, but they will recover.</GovernessEggOverrideFailure.description>
+	<GovernessEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} incubation failure</GovernessEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterLabel>
+	<GovernessEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} was unable to incubate a second Amor Host egg type. They will be in pain for a while, but will recover.</GovernessEggOverrideFailure.comps.HediffComp_MessageAfterTicks.letterText>
 
 	<CourtesanEggOverrideFailure.label>Courtesan incubation failure</CourtesanEggOverrideFailure.label>
 	<CourtesanEggOverrideFailure.labelNoun>failure</CourtesanEggOverrideFailure.labelNoun>
@@ -287,6 +299,17 @@
 	<BaronessEggIncubation.stages.2.label>larva</BaronessEggIncubation.stages.2.label>
 	<BaronessEggIncubation.stages.3.label>growing</BaronessEggIncubation.stages.3.label>
 	<BaronessEggIncubation.stages.4.label>nearly grown</BaronessEggIncubation.stages.4.label>
+
+	<GovernessEggIncubation.label>Governess egg incubation</GovernessEggIncubation.label>
+	<GovernessEggIncubation.labelNoun>incubation</GovernessEggIncubation.labelNoun>
+	<GovernessEggIncubation.description>An Amor Governess egg is incubating within the host. The tentacle will not only grow, but gradually transform the host into an Amor Governess. The incubation process takes approximately 10 days (with default multipliers).</GovernessEggIncubation.description>
+	<GovernessEggIncubation.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} implanted</GovernessEggIncubation.comps.HediffComp_MessageAfterTicks.letterLabel>
+	<GovernessEggIncubation.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} has been implanted with an Amor Host egg!</GovernessEggIncubation.comps.HediffComp_MessageAfterTicks.letterText>
+	<GovernessEggIncubation.stages.0.label>incubating egg</GovernessEggIncubation.stages.0.label>
+	<GovernessEggIncubation.stages.1.label>hatched</GovernessEggIncubation.stages.1.label>
+	<GovernessEggIncubation.stages.2.label>larva</GovernessEggIncubation.stages.2.label>
+	<GovernessEggIncubation.stages.3.label>growing</GovernessEggIncubation.stages.3.label>
+	<GovernessEggIncubation.stages.4.label>nearly grown</GovernessEggIncubation.stages.4.label>
 
 	<CourtesanEggIncubation.label>Courtesan egg incubation</CourtesanEggIncubation.label>
 	<CourtesanEggIncubation.labelNoun>incubation</CourtesanEggIncubation.labelNoun>
@@ -357,6 +380,12 @@
 	<BaronessTransform.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} is in a coma</BaronessTransform.comps.HediffComp_MessageAfterTicks.letterLabel>
 	<BaronessTransform.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} has entered a coma while their genetics are rewritten to become an Amor Host.</BaronessTransform.comps.HediffComp_MessageAfterTicks.letterText>
 
+	<GovernessTransform.label>genetic transformation</GovernessTransform.label>
+	<GovernessTransform.labelNoun>genetic transformation</GovernessTransform.labelNoun>
+	<GovernessTransform.description>The Amor Governess egg has finished growing and is now rewriting the Host's genetic code to suit the needs of the hive. This is a delicate process, and the Host will be in a state similar to a Xenogermination Coma for approximatly two days (with default multipliers) while the process finishes.</GovernessTransform.description>
+	<GovernessTransform.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} is in a coma</GovernessTransform.comps.HediffComp_MessageAfterTicks.letterLabel>
+	<GovernessTransform.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} has entered a coma while their genetics are rewritten to become an Amor Host.</GovernessTransform.comps.HediffComp_MessageAfterTicks.letterText>
+
 	<CourtesanTransform.label>genetic transformation</CourtesanTransform.label>
 	<CourtesanTransform.labelNoun>genetic transformation</CourtesanTransform.labelNoun>
 	<CourtesanTransform.description>The Amor Courtesan egg has finished growing and is now rewriting the Host's genetic code to suit the needs of the hive. This is a delicate process, and the Host will be in a state similar to a Xenogermination Coma for approximately two days (with default multipliers) while the process finishes.</CourtesanTransform.description>
@@ -403,6 +432,13 @@
 	<AmorBaronessHost.stages.0.label>fresh</AmorBaronessHost.stages.0.label>
 	<AmorBaronessHost.stages.1.label>adapting</AmorBaronessHost.stages.1.label>
 	<AmorBaronessHost.stages.2.label>empowered</AmorBaronessHost.stages.2.label>
+
+	<AmorGovernessHost.label>Amor Governess</AmorGovernessHost.label>
+	<AmorGovernessHost.labelNoun>Governess</AmorGovernessHost.labelNoun>
+	<AmorGovernessHost.description>The Amor Governess is permanently infested. As she becomes accustomed to the infestation, her body adapts to grow more warm and nurturing.</AmorGovernessHost.description>
+	<AmorGovernessHost.stages.0.label>fresh</AmorGovernessHost.stages.0.label>
+	<AmorGovernessHost.stages.1.label>adapting</AmorGovernessHost.stages.1.label>
+	<AmorGovernessHost.stages.2.label>nurturing</AmorGovernessHost.stages.2.label>
 
 	<AmorCourtesanHost.label>Amor Courtesan</AmorCourtesanHost.label>
 	<AmorCourtesanHost.labelNoun>Courtesan</AmorCourtesanHost.labelNoun>

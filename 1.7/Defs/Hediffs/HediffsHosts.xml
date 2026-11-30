@@ -179,6 +179,84 @@
 	</HediffDef>
 
 	<HediffDef>
+		<defName>AmorGovernessHost</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(203,120,227)</defaultLabelColor>
+		<scenarioCanAdd>true</scenarioCanAdd>
+		<maxSeverity>1</maxSeverity>
+		<isBad>false</isBad>
+		<tendable>false</tendable>
+		<comps>
+			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
+				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
+				<baseSeverityPerDay>0.01</baseSeverityPerDay>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<minSeverity>0.01</minSeverity>
+				<restFallFactor>1.2</restFallFactor>
+				<hungerRateFactorOffset>0.3</hungerRateFactorOffset>
+				<statOffsets>
+					<TStorage>0.1</TStorage>
+					<SexFrequency>0.2</SexFrequency>
+					<ArmorRating_Sharp>0.15</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.3</ArmorRating_Heat>
+					<ComfyTemperatureMin>-9</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.1</VacuumResistance>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.01</offset>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>0.2</minSeverity>
+				<restFallFactor>1.25</restFallFactor>
+				<hungerRateFactorOffset>0.45</hungerRateFactorOffset>
+				<statOffsets>
+					<TStorage>0.3</TStorage>
+					<SexFrequency>0.35</SexFrequency>
+					<ArmorRating_Sharp>0.2</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.35</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.4</ArmorRating_Heat>
+					<ComfyTemperatureMin>-13</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.2</VacuumResistance>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.03</offset>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>0.6</minSeverity>
+				<restFallFactor>1.3</restFallFactor>
+				<hungerRateFactorOffset>0.6</hungerRateFactorOffset>
+				<statOffsets>
+					<TStorage>0.5</TStorage>
+					<SexFrequency>0.5</SexFrequency>
+					<ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.5</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.5</ArmorRating_Heat>
+					<ComfyTemperatureMin>-17</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.3</VacuumResistance>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.05</offset>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<HediffDef>
 		<defName>AmorCourtesanHost</defName>
 		<hediffClass>HediffWithComps</hediffClass>
 		<defaultLabelColor>(203,120,227)</defaultLabelColor>

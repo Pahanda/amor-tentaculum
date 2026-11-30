@@ -8,6 +8,10 @@
 	<AmorBaronessXenotype.description>A human Host that has been genetically modified into an Amor Baroness. Carries Amor Squirmer tentacles and can transfer them to other Hosts.</AmorBaronessXenotype.description>
 	<AmorBaronessXenotype.descriptionShort>A female Host who carries Amor Squirmer tentacles for other Hosts.</AmorBaronessXenotype.descriptionShort>
 
+	<AmorGovernessXenotype.label>Amor Governess</AmorGovernessXenotype.label>
+	<AmorGovernessXenotype.description>A human Host that has been genetically modified into an Amor Governess. Carries Amor Squirmer tentacles and can transfer them to other Hosts. Specialized for child rearing and intellectual tasks.</AmorGovernessXenotype.description>
+	<AmorGovernessXenotype.descriptionShort>A female Host who excels at childcare and research tasks.</AmorGovernessXenotype.descriptionShort>
+
 	<AmorCourtesanXenotype.label>Amor Courtesan</AmorCourtesanXenotype.label>
 	<AmorCourtesanXenotype.description>A human Host that has been genetically modified into an Amor Courtesan. Uses Amor Squirmers to subdue hostile pawns and calm allies in a mental break.</AmorCourtesanXenotype.description>
 	<AmorCourtesanXenotype.descriptionShort>A female Host who subdues enemies and placates allies.</AmorCourtesanXenotype.descriptionShort>

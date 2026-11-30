@@ -217,6 +217,28 @@
     <hediff>BaronessEggIncubation</hediff>
   </ThoughtDef>
 
+	<!-- Governess egg incubation thoughts -->
+
+	<ThoughtDef ParentName="EggIncubationThoughtBase">
+		<defName>GovernessEggIncubationThought</defName>
+		<hediff>GovernessEggIncubation</hediff>
+	</ThoughtDef>
+
+	<ThoughtDef MayRequire="Ludeon.RimWorld.Ideology" ParentName="EggIncubationThoughtHonorableBase">
+		<defName>GovernessEggIncubationThought_Honorable</defName>
+		<hediff>GovernessEggIncubation</hediff>
+	</ThoughtDef>
+
+	<ThoughtDef MayRequire="Ludeon.RimWorld.Ideology" ParentName="EggIncubationThoughtAbhorrentBase">
+		<defName>GovernessEggIncubationThought_Abhorrent</defName>
+		<hediff>GovernessEggIncubation</hediff>
+	</ThoughtDef>
+
+	<ThoughtDef ParentName="EggIncubationThoughtLikedBase">
+		<defName>GovernessEggIncubationThoughtLiked</defName>
+		<hediff>GovernessEggIncubation</hediff>
+	</ThoughtDef>
+
   <!-- Courtesan egg incubation thoughts -->
 
   <ThoughtDef ParentName="EggIncubationThoughtBase">

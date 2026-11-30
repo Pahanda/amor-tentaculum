@@ -78,6 +78,7 @@
 | Ideology | Memes | Tentacles | ![](../Textures/Ideo/Memes/AmorTentacle_Meme.png) | `Textures/Ideo/Memes` | |
 | Biotech | Gene | Queen | ![](../Textures/UI/Genes/Gene_Queen.png) | `Textures/UI/Genes` | |
 | Biotech | Gene | Baroness | ![](../Textures/UI/Genes/Gene_Baroness.png) | `Textures/UI/Genes` | |
+| Biotech | Gene | Governess | NYI | `Textures/UI/Genes` | |
 | Biotech | Gene | Courtesan | ![](../Textures/UI/Genes/Gene_Courtesan.png) | `Textures/UI/Genes` | |
 | Biotech | Gene | Baron | ![](../Textures/UI/Genes/Gene_Baron.png) | `Textures/UI/Genes` | |
 | Biotech | Gene | Rogue | ![](../Textures/UI/Genes/Gene_Rogue.png) | `Textures/UI/Genes` | |
