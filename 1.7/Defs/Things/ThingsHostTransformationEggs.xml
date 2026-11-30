@@ -41,17 +41,17 @@
 							<hediffConditionals>
 								<!--<li>QueenEggIncubation</li>-->
 								<li>BaronessEggIncubation</li>
-								<li>NymphEggIncubation</li>
+								<li>CourtesanEggIncubation</li>
 								<li>RogueEggIncubation</li>
 								<li>BaronEggIncubation</li>
-								<li>KnightEggIncubation</li>
+								<li>ChevalierEggIncubation</li>
 								<li>ServantEggIncubation</li>
 								<!--<li>QueenTransform</li>-->
 								<li>BaronessTransform</li>
-								<li>NymphTransform</li>
+								<li>CourtesanTransform</li>
 								<li>RogueTransform</li>
 								<li>BaronTransform</li>
-								<li>KnightTransform</li>
+								<li>ChevalierTransform</li>
 								<li>ServantTransform</li>
 								<li>TentacleStorage</li>
 							</hediffConditionals>
@@ -69,17 +69,17 @@
 							<hediffConditionals>
 								<!--<li>QueenEggIncubation</li>-->
 								<li>BaronessEggIncubation</li>
-								<li>NymphEggIncubation</li>
+								<li>CourtesanEggIncubation</li>
 								<li>RogueEggIncubation</li>
 								<li>BaronEggIncubation</li>
-								<li>KnightEggIncubation</li>
+								<li>ChevalierEggIncubation</li>
 								<li>ServantEggIncubation</li>
 								<li>QueenTransform</li>
 								<li>BaronessTransform</li>
-								<li>NymphTransform</li>
+								<li>CourtesanTransform</li>
 								<li>RogueTransform</li>
 								<li>BaronTransform</li>
-								<li>KnightTransform</li>
+								<li>ChevalierTransform</li>
 								<li>ServantTransform</li>
 								<li>TentacleStorage</li>
 							</hediffConditionals>
@@ -171,17 +171,17 @@
 							<hediffConditionals>
 								<li>QueenEggIncubation</li>
 								<!--<li>BaronessEggIncubation</li>-->
-								<li>NymphEggIncubation</li>
+								<li>CourtesanEggIncubation</li>
 								<li>RogueEggIncubation</li>
 								<li>BaronEggIncubation</li>
-								<li>KnightEggIncubation</li>
+								<li>ChevalierEggIncubation</li>
 								<li>ServantEggIncubation</li>
 								<li>QueenTransform</li>
 								<!--<li>BaronessTransform</li>-->
-								<li>NymphTransform</li>
+								<li>CourtesanTransform</li>
 								<li>RogueTransform</li>
 								<li>BaronTransform</li>
-								<li>KnightTransform</li>
+								<li>ChevalierTransform</li>
 								<li>ServantTransform</li>
 								<li>TentacleStorage</li>
 							</hediffConditionals>
@@ -199,17 +199,17 @@
 							<hediffConditionals>
 								<li>QueenEggIncubation</li>
 								<!--<li>BaronessEggIncubation</li>-->
-								<li>NymphEggIncubation</li>
+								<li>CourtesanEggIncubation</li>
 								<li>RogueEggIncubation</li>
 								<li>BaronEggIncubation</li>
-								<li>KnightEggIncubation</li>
+								<li>ChevalierEggIncubation</li>
 								<li>ServantEggIncubation</li>
 								<li>QueenTransform</li>
 								<li>BaronessTransform</li>
-								<li>NymphTransform</li>
+								<li>CourtesanTransform</li>
 								<li>RogueTransform</li>
 								<li>BaronTransform</li>
-								<li>KnightTransform</li>
+								<li>ChevalierTransform</li>
 								<li>ServantTransform</li>
 								<li>TentacleStorage</li>
 							</hediffConditionals>
@@ -238,7 +238,7 @@
 			</outcomeDoers>
 		</ingestible>
 		<recipeMaker>
-			<researchPrerequisite>ATHostIntermediate</researchPrerequisite>
+			<researchPrerequisite>ATHostAdvanced</researchPrerequisite>
 			<recipeUsers>
 				<li>TentacleWorkbench</li>
 			</recipeUsers>
@@ -259,10 +259,10 @@
 		</comps>
 	</ThingDef>
 
-	<!-- Nymph-->
+	<!-- Courtesan-->
 
 	<ThingDef ParentName="MakeableDrugPillBase">
-		<defName>AmorNymphEgg</defName>
+		<defName>AmorCourtesanEgg</defName>
 		<possessionCount>10</possessionCount>
 		<graphicData>
 			<texPath>Things/Items/StartEgg</texPath>
@@ -295,22 +295,22 @@
 				<li Class="AmorTentaculum.IngestionOutcomeDoer_ConditionalGiveHediff">
 					<conditionalSets>
 						<li>
-							<hediff>NymphEggIncubation</hediff>
+							<hediff>CourtesanEggIncubation</hediff>
 							<severity>0.001</severity>
 							<hediffConditionals>
 								<li>QueenEggIncubation</li>
 								<li>BaronessEggIncubation</li>
-								<!--<li>NymphEggIncubation</li>-->
+								<!--<li>CourtesanEggIncubation</li>-->
 								<li>RogueEggIncubation</li>
 								<li>BaronEggIncubation</li>
-								<li>KnightEggIncubation</li>
+								<li>ChevalierEggIncubation</li>
 								<li>ServantEggIncubation</li>
 								<li>QueenTransform</li>
 								<li>BaronessTransform</li>
-								<!--<li>NymphTransform</li>-->
+								<!--<li>CourtesanTransform</li>-->
 								<li>RogueTransform</li>
 								<li>BaronTransform</li>
-								<li>KnightTransform</li>
+								<li>ChevalierTransform</li>
 								<li>ServantTransform</li>
 								<li>TentacleStorage</li>
 							</hediffConditionals>
@@ -323,22 +323,22 @@
 							<genderComparator>none</genderComparator>
 						</li>
 						<li>
-							<hediff>NymphEggOverrideFailure</hediff>
+							<hediff>CourtesanEggOverrideFailure</hediff>
 							<severity>0.01</severity>
 							<hediffConditionals>
 								<li>QueenEggIncubation</li>
 								<li>BaronessEggIncubation</li>
-								<!--<li>NymphEggIncubation</li>-->
+								<!--<li>CourtesanEggIncubation</li>-->
 								<li>RogueEggIncubation</li>
 								<li>BaronEggIncubation</li>
-								<li>KnightEggIncubation</li>
+								<li>ChevalierEggIncubation</li>
 								<li>ServantEggIncubation</li>
 								<li>QueenTransform</li>
 								<li>BaronessTransform</li>
-								<li>NymphTransform</li>
+								<li>CourtesanTransform</li>
 								<li>RogueTransform</li>
 								<li>BaronTransform</li>
-								<li>KnightTransform</li>
+								<li>ChevalierTransform</li>
 								<li>ServantTransform</li>
 								<li>TentacleStorage</li>
 							</hediffConditionals>
@@ -351,7 +351,7 @@
 							<genderComparator>none</genderComparator>
 						</li>
 						<li>
-							<hediff>NymphEggIncubationFailure</hediff>
+							<hediff>CourtesanEggIncubationFailure</hediff>
 							<severity>0.01</severity>
 							<hediffConditionals />
 							<hediffComparator>none</hediffComparator>
@@ -367,7 +367,7 @@
 			</outcomeDoers>
 		</ingestible>
 		<recipeMaker>
-			<researchPrerequisite>ATHostAdvanced</researchPrerequisite>
+			<researchPrerequisite>ATHostIntermediate</researchPrerequisite>
 			<recipeUsers>
 				<li>TentacleWorkbench</li>
 			</recipeUsers>
@@ -429,17 +429,17 @@
 							<hediffConditionals>
 								<li>QueenEggIncubation</li>
 								<li>BaronessEggIncubation</li>
-								<li>NymphEggIncubation</li>
+								<li>CourtesanEggIncubation</li>
 								<li>RogueEggIncubation</li>
 								<!--<li>BaronEggIncubation</li>-->
-								<li>KnightEggIncubation</li>
+								<li>ChevalierEggIncubation</li>
 								<li>ServantEggIncubation</li>
 								<li>QueenTransform</li>
 								<li>BaronessTransform</li>
-								<li>NymphTransform</li>
+								<li>CourtesanTransform</li>
 								<li>RogueTransform</li>
 								<!--<li>BaronTransform</li>-->
-								<li>KnightTransform</li>
+								<li>ChevalierTransform</li>
 								<li>ServantTransform</li>
 								<li>TentacleStorage</li>
 							</hediffConditionals>
@@ -457,17 +457,17 @@
 							<hediffConditionals>
 								<li>QueenEggIncubation</li>
 								<li>BaronessEggIncubation</li>
-								<li>NymphEggIncubation</li>
+								<li>CourtesanEggIncubation</li>
 								<li>RogueEggIncubation</li>
 								<!--<li>BaronEggIncubation</li>-->
-								<li>KnightEggIncubation</li>
+								<li>ChevalierEggIncubation</li>
 								<li>ServantEggIncubation</li>
 								<li>QueenTransform</li>
 								<li>BaronessTransform</li>
-								<li>NymphTransform</li>
+								<li>CourtesanTransform</li>
 								<li>RogueTransform</li>
 								<li>BaronTransform</li>
-								<li>KnightTransform</li>
+								<li>ChevalierTransform</li>
 								<li>ServantTransform</li>
 								<li>TentacleStorage</li>
 							</hediffConditionals>
@@ -496,7 +496,7 @@
 			</outcomeDoers>
 		</ingestible>
 		<recipeMaker>
-			<researchPrerequisite>ATHostIntermediate</researchPrerequisite>
+			<researchPrerequisite>ATHostAdvanced</researchPrerequisite>
 			<recipeUsers>
 				<li>TentacleWorkbench</li>
 			</recipeUsers>
@@ -558,17 +558,17 @@
 							<hediffConditionals>
 								<li>QueenEggIncubation</li>
 								<li>BaronessEggIncubation</li>
-								<li>NymphEggIncubation</li>
+								<li>CourtesanEggIncubation</li>
 								<!--<li>RogueEggIncubation</li>-->
 								<li>BaronEggIncubation</li>
-								<li>KnightEggIncubation</li>
+								<li>ChevalierEggIncubation</li>
 								<li>ServantEggIncubation</li>
 								<li>QueenTransform</li>
 								<li>BaronessTransform</li>
-								<li>NymphTransform</li>
+								<li>CourtesanTransform</li>
 								<!--<li>RogueTransform</li>-->
 								<li>BaronTransform</li>
-								<li>KnightTransform</li>
+								<li>ChevalierTransform</li>
 								<li>ServantTransform</li>
 								<li>TentacleStorage</li>
 							</hediffConditionals>
@@ -586,17 +586,17 @@
 							<hediffConditionals>
 								<li>QueenEggIncubation</li>
 								<li>BaronessEggIncubation</li>
-								<li>NymphEggIncubation</li>
+								<li>CourtesanEggIncubation</li>
 								<!--<li>RogueEggIncubation</li>-->
 								<li>BaronEggIncubation</li>
-								<li>KnightEggIncubation</li>
+								<li>ChevalierEggIncubation</li>
 								<li>ServantEggIncubation</li>
 								<li>QueenTransform</li>
 								<li>BaronessTransform</li>
-								<li>NymphTransform</li>
+								<li>CourtesanTransform</li>
 								<li>RogueTransform</li>
 								<li>BaronTransform</li>
-								<li>KnightTransform</li>
+								<li>ChevalierTransform</li>
 								<li>ServantTransform</li>
 								<li>TentacleStorage</li>
 							</hediffConditionals>
@@ -646,10 +646,10 @@
 		</comps>
 	</ThingDef>
 
-	<!-- Knight-->
+	<!-- Chevalier-->
 
 	<ThingDef ParentName="MakeableDrugPillBase">
-		<defName>AmorKnightEgg</defName>
+		<defName>AmorChevalierEgg</defName>
 		<possessionCount>10</possessionCount>
 		<graphicData>
 			<texPath>Things/Items/StartEgg</texPath>
@@ -682,22 +682,22 @@
 				<li Class="AmorTentaculum.IngestionOutcomeDoer_ConditionalGiveHediff">
 					<conditionalSets>
 						<li>
-							<hediff>KnightEggIncubation</hediff>
+							<hediff>ChevalierEggIncubation</hediff>
 							<severity>0.001</severity>
 							<hediffConditionals>
 								<li>QueenEggIncubation</li>
 								<li>BaronessEggIncubation</li>
-								<li>NymphEggIncubation</li>
+								<li>CourtesanEggIncubation</li>
 								<li>RogueEggIncubation</li>
 								<li>BaronEggIncubation</li>
-								<!--<li>KnightEggIncubation</li>-->
+								<!--<li>ChevalierEggIncubation</li>-->
 								<li>ServantEggIncubation</li>
 								<li>QueenTransform</li>
 								<li>BaronessTransform</li>
-								<li>NymphTransform</li>
+								<li>CourtesanTransform</li>
 								<li>RogueTransform</li>
 								<li>BaronTransform</li>
-								<!--<li>KnightTransform</li>-->
+								<!--<li>ChevalierTransform</li>-->
 								<li>ServantTransform</li>
 								<li>TentacleStorage</li>
 							</hediffConditionals>
@@ -710,22 +710,22 @@
 							<genderComparator>none</genderComparator>
 						</li>
 						<li>
-							<hediff>KnightEggOverrideFailure</hediff>
+							<hediff>ChevalierEggOverrideFailure</hediff>
 							<severity>0.01</severity>
 							<hediffConditionals>
 								<li>QueenEggIncubation</li>
 								<li>BaronessEggIncubation</li>
-								<li>NymphEggIncubation</li>
+								<li>CourtesanEggIncubation</li>
 								<li>RogueEggIncubation</li>
 								<li>BaronEggIncubation</li>
-								<!--<li>KnightEggIncubation</li>-->
+								<!--<li>ChevalierEggIncubation</li>-->
 								<li>ServantEggIncubation</li>
 								<li>QueenTransform</li>
 								<li>BaronessTransform</li>
-								<li>NymphTransform</li>
+								<li>CourtesanTransform</li>
 								<li>RogueTransform</li>
 								<li>BaronTransform</li>
-								<li>KnightTransform</li>
+								<li>ChevalierTransform</li>
 								<li>ServantTransform</li>
 								<li>TentacleStorage</li>
 							</hediffConditionals>
@@ -738,7 +738,7 @@
 							<genderComparator>none</genderComparator>
 						</li>
 						<li>
-							<hediff>KnightEggIncubationFailure</hediff>
+							<hediff>ChevalierEggIncubationFailure</hediff>
 							<severity>0.01</severity>
 							<hediffConditionals />
 							<hediffComparator>none</hediffComparator>
@@ -816,17 +816,17 @@
 							<hediffConditionals>
 								<li>QueenEggIncubation</li>
 								<li>BaronessEggIncubation</li>
-								<li>NymphEggIncubation</li>
+								<li>CourtesanEggIncubation</li>
 								<li>RogueEggIncubation</li>
 								<li>BaronEggIncubation</li>
-								<li>KnightEggIncubation</li>
+								<li>ChevalierEggIncubation</li>
 								<!--<li>ServantEggIncubation</li>-->
 								<li>QueenTransform</li>
 								<li>BaronessTransform</li>
-								<li>NymphTransform</li>
+								<li>CourtesanTransform</li>
 								<li>RogueTransform</li>
 								<li>BaronTransform</li>
-								<li>KnightTransform</li>
+								<li>ChevalierTransform</li>
 								<!--<li>ServantTransform</li>-->
 								<li>TentacleStorage</li>
 							</hediffConditionals>
@@ -844,17 +844,17 @@
 							<hediffConditionals>
 								<li>QueenEggIncubation</li>
 								<li>BaronessEggIncubation</li>
-								<li>NymphEggIncubation</li>
+								<li>CourtesanEggIncubation</li>
 								<li>RogueEggIncubation</li>
 								<li>BaronEggIncubation</li>
-								<li>KnightEggIncubation</li>
+								<li>ChevalierEggIncubation</li>
 								<!--<li>ServantEggIncubation</li>-->
 								<li>QueenTransform</li>
 								<li>BaronessTransform</li>
-								<li>NymphTransform</li>
+								<li>CourtesanTransform</li>
 								<li>RogueTransform</li>
 								<li>BaronTransform</li>
-								<li>KnightTransform</li>
+								<li>ChevalierTransform</li>
 								<li>ServantTransform</li>
 								<li>TentacleStorage</li>
 							</hediffConditionals>
@@ -883,7 +883,7 @@
 			</outcomeDoers>
 		</ingestible>
 		<recipeMaker>
-			<researchPrerequisite>ATHostIntermediate</researchPrerequisite>
+			<researchPrerequisite>ATHostBasic</researchPrerequisite>
 			<recipeUsers>
 				<li>TentacleWorkbench</li>
 			</recipeUsers>

@@ -90,20 +90,20 @@ When constructed for your own colony, will act as a powerful offensive fighter -
 Research Tier: Basic
 A male host specialized for labor and crafting.  Minimal combat potential, but can be used to store Amor Squirmers for use by other host pawns.
 
-### Amor Baron
+### Amor Chevalier
 Research Tier: Intermediate
-
-A male host specialized for defense, providing buffs to other host and tentacle pawns.  Can act as supplementary storage for Amor Squirmers.  Uses stored Amor Squirmers to power its abilities.
-
-### Amor Knight
-Research Tier: Advanced
 
 A male host specialized for melee combat, at the cost of intelligence and work proficiency.  Uses stored Amor Squirmers to power its abilities.
 
 ### Amor Rogue
-Research Tier: Advanced
+Research Tier: Intermediate
 
 A male host specialized for stealth and reconnaissance.  Minimal combat potential, but naturally difficult to see and can become mostly invisible for a short time.  Uses stored Amor Squirmers to power its abilities.
+
+### Amor Baron
+Research Tier: Advanced
+
+A male host specialized for defense, providing buffs to other host and tentacle pawns.  Can act as supplementary storage for Amor Squirmers.  Uses stored Amor Squirmers to power its abilities.
 
 ## Female Hosts
 
@@ -112,15 +112,21 @@ Research Tier: Core
 
 The strongest of the female host types.  Grows and lays Amor Brood Mother eggs to help the hive reproduce. She also produces Tentacle Slime, which is a key crafting material.  This Host type provides the foundational materials for growing your colony - protect her at all costs!
 
-### Amor Baroness
+### Amor Governess
 Research Tier: Intermediate
+
+A female host specialized for research and administrative tasks.
+
+### Amor Courtesan
+Research Tier: Intermediate
+
+A female host specialized for seducing and placating other pawns.  Can infect hostile pawns with various debuffs and temporarily stun/down them for ease of capture.  Can also snap friendly pawns out of a mental break.
+
+### Amor Baroness
+Research Tier: Advanced
 
 A female host specialized to carry Amor Squirmers for use by other host pawns.
 
-### Amor Nymph
-Research Tier: Advanced
-
-A female host specialized for seducing and placating other pawns.  Can infect hostile pawns with various debuffs and temporarily stun/down them for ease of capture.  Can also snap friendly pawns out of a mental break.
 
 # Resources
 
@@ -241,11 +247,11 @@ A large tentacle, curled tightly around the wearer's neck, intended to use in co
 ### Tentacle Bodysuit
 A bodysuit crafted from soft flesh and plasteel.  Provides good protection against all types of damage as well as fire and vaccuum resistance.
 
-### Resin Cuirass
-A chestpiece forged from hard tentacle resin.  Provides excellent protection against blunt and sharp damage, but is heavy and will slow down the wearer.
+### Resin Plating
+A chestpiece forged from hard tentacle resin.  Provides excellent protection against blunt and heat damage, while weighing less than Flak vests.
 
 ### Resin Helmet
-A helmet forged from hard tentacle resin.  Provides excellent protection against blunt and sharp damage.
+A helmet forged from hard tentacle resin.  Provides excellent protection against blunt and heat damage.
 
 ### Powered Tentacle Armor
 A full-body suit of powered armor with a full neural interface connecting to the tentacles within the host.  Provides superior protection against all damage types.  Sealed against vaccuum and toxic environments and heavily resistant to fire.  Has auxillary storage for Amor Squirmers that can be transferred to the host should they run low.
@@ -273,7 +279,7 @@ A plasteel implant that stretches the host's anus, allowing more capacity for Am
 ### Stomach Storage Implant
 An advanced implant that replaces the host's stomach completely. The Amor Squirmer tentacles that live there will handle the host's digestive processes, which frees up room for additional Amor Squirmer storage capacity.
 
-### Uterine Growth Implant (Queen)
+### Uterine Incubator (Queen)
 Increases the incubation rate of Amor Brood Mother eggs.  Only works on Amor Queens.
 
 ## Misc Implants
@@ -299,23 +305,89 @@ Usable by Amor Larvae.  Allows the player to choose what type of tentacle the Am
 
 # Host Abilities
 
+## Ingest Tentacle
+Research Tier: None
+
+Targets an Amor Squirmer and converts it into one stored Tentacle resource.
+
+## Expel Tentacle
+Research Tier: None
+
+Releases stored Tentacles as Amor Squirmers.
+
+## Transfer Tentacle
+Research Tier: None
+
+Targets another Host to transfer stored Tentacles.
+
 ## Slime Spray
 Research Tier: None
 
-Usable by most Host pawn types.
+Ejects a conical spray of Tentacle Slime from the host's mouth, which covers a large area.  It does some damage to what it strikes, but also puts out fires.
 
-Ejects a conical spray of Tentacle Slime from the host's mouth, which covers a large area.  It does some damage to what it strikes, but also puts out fires.  It may also trigger uncontrolled sexual urges.
+## Slime Spray
+Research Tier: None
 
-## Seduction Kiss
+Ejects a conical spray of Tentacle Slime from the host's mouth, which covers a large area.  It does some damage to what it strikes, but also puts out fires.
+
+
+## Slime Spray
+Research Tier: None
+
+Ejects a conical spray of Tentacle Slime from the host's mouth, which covers a large area.  It does some damage to what it strikes, but also puts out fires.
+
+## Squirmer Assistance
+Research Tier: None
+
+Usable by Amor Servants.
+
+Periodically consumes Tentacles to boost work speed.  Stays active until manually deactivated or the amount stored Tentacles reaches one.
+
+## Tentacle Jump
+Research Tier: None
+
+Usable by Amor Rogues.
+
+Consumes stored Tentacles to maintain initiate a longjump.  Is medium ranged with a small cooldown.
+
+## Tentacle Invisibility
+Research Tier: None
+
+Usable by Amor Rogues.
+
+Periodically consumes Tentacles to maintain invisibility.  Stays active until manually deactivated or the amount stored Tentacles reaches one.
+
+## Incubate Amor Brood Mother Egg
+Research Tier: None
+
+Usable by Amor Queens.
+
+Begins the process of incubating a giant egg inside the Queen.  It will grow and apply increasing penalties until its birth.
+
+## Summon Drone
+Research Tier: None
+
+Usable by Amor Queens.
+
+Consumes stored Tentacles to birth a draftable Amor drone on the spot.  The tentacle can be used as a disposable fighter until it dies or expires.
+
+## Placating Kiss
 Research Tier: None
 
 Usable by Amor Nymphs.
 
-Approaches the target pawn and attempts to seduce them.  If successful, the target will be temporarily non-hostile (if it was hostile) and its Resistance and Willpower values will be significantly reduced.  Can be used to cancel mental breaks, make prisoners more recruitable, or more nefarious deeds.
+Consumes stored Tentacles to approach and seduce a target.  Ends any ongoing mental break while also applying a consciousness penalty.
+
+## Placating Kiss
+Research Tier: None
+
+Usable by Amor Nymphs.
+
+Consumes stored Tentacles to approach and placate a target.  Ends any ongoing mental break while also applying a consciousness penalty.
 
 ## Hyper Regeneration
 Research Tier: Boss (Defender)
 
-Usable by all Host pawn types, but requires defeating and studying an Amor Defender gland.
+Unlockable by all Host pawn types, but requires defeating and studying an Amor Defender larva.
 
-Puts the pawn into a short-term coma (cap consciousness) but gives them an extremely rapid regeneration effect that can regrow missing limbs and heal scars.
+Consumes stored Tentacles to put the pawn into a short-term coma and apply an extremely rapid regeneration effect that can regrow missing limbs and heal scars.

@@ -1,6 +1,8 @@
 <Defs>
 	<ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
 		<defName>TentacleWhip</defName>
+		<generateCommonality>0</generateCommonality>
+		<tradeability>Sellable</tradeability>
 		<possessionCount>1</possessionCount>
 		<graphicData>
 			<texPath>Things/Items/MeleeWeapons/TentacleWhip</texPath>
@@ -55,6 +57,8 @@
 
 	<ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
 		<defName>ResinSword</defName>
+		<generateCommonality>0</generateCommonality>
+		<tradeability>Sellable</tradeability>
 		<possessionCount>1</possessionCount>
 		<graphicData>
 			<texPath>Things/Items/MeleeWeapons/ResinSword</texPath>
@@ -119,6 +123,8 @@
 
 	<ThingDef ParentName="BaseMeleeWeapon_Sharp_Quality">
 		<defName>ResinScimitar</defName>
+		<generateCommonality>0</generateCommonality>
+		<tradeability>Sellable</tradeability>
 		<possessionCount>1</possessionCount>
 		<graphicData>
 			<texPath>Things/Items/MeleeWeapons/ResinScimitar</texPath>

@@ -6,6 +6,7 @@
     <race>TentacleBroodMother</race>
 		<defaultFactionDef>Tentacles</defaultFactionDef>
     <combatPower>255</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
     <ecoSystemWeight>0.25</ecoSystemWeight>
     <lifeStages>
       <li>

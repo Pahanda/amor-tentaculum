@@ -179,7 +179,7 @@
 	</HediffDef>
 
 	<HediffDef>
-		<defName>AmorNymphHost</defName>
+		<defName>AmorCourtesanHost</defName>
 		<hediffClass>HediffWithComps</hediffClass>
 		<defaultLabelColor>(203,120,227)</defaultLabelColor>
 		<scenarioCanAdd>true</scenarioCanAdd>
@@ -403,7 +403,7 @@
 	</HediffDef>
 
 	<HediffDef>
-		<defName>AmorKnightHost</defName>
+		<defName>AmorChevalierHost</defName>
 		<hediffClass>HediffWithComps</hediffClass>
 		<defaultLabelColor>(203,120,227)</defaultLabelColor>
 		<scenarioCanAdd>true</scenarioCanAdd>

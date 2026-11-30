@@ -140,7 +140,7 @@
 				<thought>BaronessEggIncubationThought_Abhorrent</thought>
 			</li>
 			<li Class="PreceptComp_SituationalThought">
-				<thought>NymphEggIncubationThought_Abhorrent</thought>
+				<thought>CourtesanEggIncubationThought_Abhorrent</thought>
 			</li>
 			<li Class="PreceptComp_SituationalThought">
 				<thought>BaronEggIncubationThought_Abhorrent</thought>
@@ -149,7 +149,7 @@
 				<thought>RogueEggIncubationThought_Abhorrent</thought>
 			</li>
 			<li Class="PreceptComp_SituationalThought">
-				<thought>KnightEggIncubationThought_Abhorrent</thought>
+				<thought>ChevalierEggIncubationThought_Abhorrent</thought>
 			</li>
 			<li Class="PreceptComp_SituationalThought">
 				<thought>ServantEggIncubationThought_Abhorrent</thought>
@@ -202,7 +202,7 @@
 				<thought>BaronessEggIncubationThought_Honorable</thought>
 			</li>
 			<li Class="PreceptComp_SituationalThought">
-				<thought>NymphEggIncubationThought_Honorable</thought>
+				<thought>CourtesanEggIncubationThought_Honorable</thought>
 			</li>
 			<li Class="PreceptComp_SituationalThought">
 				<thought>BaronEggIncubationThought_Honorable</thought>
@@ -211,7 +211,7 @@
 				<thought>RogueEggIncubationThought_Honorable</thought>
 			</li>
 			<li Class="PreceptComp_SituationalThought">
-				<thought>KnightEggIncubationThought_Honorable</thought>
+				<thought>ChevalierEggIncubationThought_Honorable</thought>
 			</li>
 			<li Class="PreceptComp_SituationalThought">
 				<thought>ServantEggIncubationThought_Honorable</thought>

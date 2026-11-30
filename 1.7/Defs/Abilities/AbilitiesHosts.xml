@@ -8,7 +8,7 @@
 
 	<AbilityDef ParentName="AbilityTouchBase">
 		<defName>TentacleIngest</defName>
-		<iconPath>Abilities/ButtVore</iconPath>
+		<iconPath>Abilities/TentacleIngest</iconPath>
 		<category>Tentacle</category>
 		<targetRequired>True</targetRequired>
 		<stunTargetWhileCasting>true</stunTargetWhileCasting>
@@ -18,7 +18,7 @@
 		<verbProperties>
 			<verbClass>Verb_CastAbilityTouch</verbClass>
 			<drawAimPie>false</drawAimPie>
-			<range>1</range>
+			<range>0</range>
 			<warmupTime>2</warmupTime>
 			<soundCast>AcidSpray_Resolve</soundCast>
 			<targetParams>
@@ -66,7 +66,7 @@
 
 	<AbilityDef ParentName="AbilityTouchBase">
 		<defName>TentacleExpel</defName>
-		<iconPath>Abilities/ButtVore</iconPath>
+		<iconPath>Abilities/TentacleExpel</iconPath>
 		<category>Tentacle</category>
 		<cooldownTicksRange>5</cooldownTicksRange>
 		<hostile>false</hostile>
@@ -113,7 +113,7 @@
 		<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
 		<verbProperties>
 			<verbClass>Verb_CastAbilityTouch</verbClass>
-			<range>5</range>
+			<range>0</range>
 			<warmupTime>2</warmupTime>
 			<requireLineOfSight>True</requireLineOfSight>
 			<targetParams>
@@ -148,7 +148,7 @@
 
 	<AbilityDef>
 		<defName>IncubateAmorBroodMotherEgg</defName>
-		<iconPath>Abilities/OviVag</iconPath>
+		<iconPath>Abilities/BirthEgg</iconPath>
 		<jobDef>CastAbilityOnThing</jobDef>
 		<targetRequired>False</targetRequired>
 		<canUseAoeToGetTargets>False</canUseAoeToGetTargets>
@@ -223,7 +223,7 @@
 
 	<AbilityDef>
 		<defName>BirthAmorBroodMotherEgg</defName>
-		<iconPath>Abilities/OviVag</iconPath>
+		<iconPath>Abilities/BirthEgg</iconPath>
 		<jobDef>CastAbilityOnThing</jobDef>
 		<targetRequired>False</targetRequired>
 		<canUseAoeToGetTargets>False</canUseAoeToGetTargets>
@@ -464,7 +464,7 @@
 		<defName>AmorTentacleJump</defName>
 		<iconPath>UI/Abilities/Longjump</iconPath>
 		<category>Tentacle</category>
-		<cooldownTicksRange>60</cooldownTicksRange>
+		<cooldownTicksRange>300</cooldownTicksRange>
 		<hostile>false</hostile>
 		<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
 		<verbProperties>
@@ -472,7 +472,7 @@
 			<violent>false</violent>
 			<forceNormalTimeSpeed>false</forceNormalTimeSpeed>
 			<warmupTime>0.5</warmupTime>
-			<range>19.9</range>
+			<range>11.9</range>
 			<requireLineOfSight>true</requireLineOfSight>
 			<soundCast>Longjump_Jump</soundCast>
 			<soundLanding>Longjump_Land</soundLanding>
@@ -502,7 +502,7 @@
 		<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
 		<verbProperties>
 			<verbClass>Verb_CastAbility</verbClass>
-			<range>1.9</range>
+			<range>0</range>
 			<warmupTime>1</warmupTime>
 			<drawAimPie>false</drawAimPie>
 			<requireLineOfSight>false</requireLineOfSight>

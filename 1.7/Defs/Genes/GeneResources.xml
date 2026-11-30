@@ -43,6 +43,18 @@
 		</modExtensions>
 	</GeneDef>
 
+	<StatDef>
+		<defName>TStorage</defName>
+		<label>max brood</label>
+		<description>How many tentacles a host body can store.</description>
+		<offsetLabel>brood offset</offsetLabel>
+		<category>BasicsPawn</category>
+		<showOnDefaultValue>false</showOnDefaultValue>
+		<defaultBaseValue>0</defaultBaseValue>
+		<minValue>0</minValue>
+		<toStringStyle>FloatTwo</toStringStyle>
+	</StatDef>
+
 	<!-- This is the CRAVING hediff, applied when the resource runs out.  In our case, this is fatal - but can be corrected, in time. -->
 	<HediffDef>
 		<defName>NoTentacles</defName>

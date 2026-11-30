@@ -30,6 +30,7 @@
   <ThingDef ParentName="BodyPartProstheticBase">
     <defName>IndoWorm</defName>
     <descriptionHyperlinks><RecipeDef>InstallIndoWorm</RecipeDef></descriptionHyperlinks>
+    <tradeability>Sellable</tradeability>
    <graphicData>
       <texPath>Things/Items/BrainLarve/WLarvae</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -93,6 +94,7 @@
   <ThingDef ParentName="BodyPartProstheticBase">
     <defName>BreedWorm</defName>
     <descriptionHyperlinks><RecipeDef>InstallBreedWorm</RecipeDef></descriptionHyperlinks>
+    <tradeability>Sellable</tradeability>
    <graphicData>
       <texPath>Things/Items/BrainLarve/WLarvae</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -183,6 +185,7 @@
   <ThingDef ParentName="BodyPartProstheticBase">
     <defName>FeedWorm</defName>
     <descriptionHyperlinks><RecipeDef>InstallFeedWorm</RecipeDef></descriptionHyperlinks>
+    <tradeability>Sellable</tradeability>
     <thingSetMakerTags>
       <li>RewardStandardLowFreq</li>
     </thingSetMakerTags>

@@ -5,7 +5,7 @@
     <defName>TentacleStinger</defName>
     <tradeability>None</tradeability>
     <statBases>
-      <MoveSpeed>4.5</MoveSpeed>
+      <MoveSpeed>4.2</MoveSpeed>
       <MarketValue>120</MarketValue>
       <ComfyTemperatureMin>0</ComfyTemperatureMin>
       <ComfyTemperatureMax>90</ComfyTemperatureMax>
@@ -23,6 +23,8 @@
       </li>
     </tools>
     <comps>
+      <li Class="VEF.AnimalBehaviours.CompProperties_Floating">
+      </li>
       <li Class="VEF.AnimalBehaviours.CompProperties_FixedGender">
         <gender>Male</gender>
       </li>
@@ -44,6 +46,7 @@
       <manhunterOnDamageChance>0.5</manhunterOnDamageChance>
       <nameOnTameChance>1</nameOnTameChance>
       <lifeExpectancy>3</lifeExpectancy>
+      <herdMigrationAllowed>false</herdMigrationAllowed>
       <lifeStageAges>
         <li>
           <def>AnimalJuvenile</def>

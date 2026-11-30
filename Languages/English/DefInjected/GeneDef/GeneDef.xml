@@ -15,8 +15,8 @@
 	<AmorBaronessHostBody.label>Amor Baroness</AmorBaronessHostBody.label>
 	<AmorBaronessHostBody.description>Carriers of this gene have a body that has been turned into a holding vessel for Amor Squirmer tentacles. They can efficiently store and transfer tentacles to other Hosts.</AmorBaronessHostBody.description>
 
-	<AmorNymphHostBody.label>Amor Nymph</AmorNymphHostBody.label>
-	<AmorNymphHostBody.description>Carriers of this gene have a body that has been turned into a holding vessel for Amor Squirmer tentacles. They can seduce and incapacitate hostile pawns and placate allies in a mental break.</AmorNymphHostBody.description>
+	<AmorCourtesanHostBody.label>Amor Courtesan</AmorCourtesanHostBody.label>
+	<AmorCourtesanHostBody.description>Carriers of this gene have a body that has been turned into a holding vessel for Amor Squirmer tentacles. They can seduce and incapacitate hostile pawns and placate allies in a mental break.</AmorCourtesanHostBody.description>
 
 	<AmorBaronHostBody.label>Amor Baron</AmorBaronHostBody.label>
 	<AmorBaronHostBody.description>Carriers of this gene have a body that has been turned into a holding vessel for Amor Squirmer tentacles. They can protect the colony with defensive buffs and auras.</AmorBaronHostBody.description>
@@ -24,8 +24,8 @@
 	<AmorRogueHostBody.label>Amor Rogue</AmorRogueHostBody.label>
 	<AmorRogueHostBody.description>Carriers of this gene have a body that has been turned into a holding vessel for Amor Squirmer tentacles. They can defend the colony by utilising temporary invisibility.</AmorRogueHostBody.description>
 
-	<AmorKnightHostBody.label>Amor Knight</AmorKnightHostBody.label>
-	<AmorKnightHostBody.description>Carriers of this gene have a body that has been turned into a holding vessel for Amor Squirmer tentacles. They can fight for the colony using advanced martial prowess. </AmorKnightHostBody.description>
+	<AmorChevalierHostBody.label>Amor Chevalier</AmorChevalierHostBody.label>
+	<AmorChevalierHostBody.description>Carriers of this gene have a body that has been turned into a holding vessel for Amor Squirmer tentacles. They can fight for the colony using advanced martial prowess. </AmorChevalierHostBody.description>
 
 	<AmorServantHostBody.label>Amor Servant</AmorServantHostBody.label>
 	<AmorServantHostBody.description>Carriers of this gene have a body that has been turned into a holding vessel for Amor Squirmer tentacles. They can support the colony by efficiently performing menial labor.</AmorServantHostBody.description>

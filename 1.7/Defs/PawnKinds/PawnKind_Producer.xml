@@ -6,6 +6,7 @@
     <race>TentacleProducer</race>
 		<defaultFactionDef>Tentacles</defaultFactionDef>
     <combatPower>8</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
     <ecoSystemWeight>1</ecoSystemWeight>
     <lifeStages>
       <li>
