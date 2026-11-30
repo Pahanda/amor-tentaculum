@@ -181,8 +181,8 @@
 			<Mass>1.3</Mass>
 			<Flammability>0</Flammability>
 			<ArmorRating_Sharp>0.56</ArmorRating_Sharp>
-			<ArmorRating_Blunt>0.42</ArmorRating_Blunt>
-			<ArmorRating_Heat>0.54</ArmorRating_Heat>
+			<ArmorRating_Blunt>0.44</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.58</ArmorRating_Heat>
 			<Insulation_Cold>0.5</Insulation_Cold>
 			<Insulation_Heat>2</Insulation_Heat>
 			<EquipDelay>1.5</EquipDelay>

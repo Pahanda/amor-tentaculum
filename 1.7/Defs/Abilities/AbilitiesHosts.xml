@@ -108,7 +108,7 @@
 		<defName>TentacleTransfer</defName>
 		<iconPath>Abilities/TentacleTransfer</iconPath>
 		<category>Tentacle</category>
-		<cooldownTicksRange>0</cooldownTicksRange>
+		<cooldownTicksRange>5</cooldownTicksRange>
 		<hostile>false</hostile>
 		<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
 		<verbProperties>
