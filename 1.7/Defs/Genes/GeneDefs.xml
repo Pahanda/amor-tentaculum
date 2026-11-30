@@ -170,6 +170,73 @@
 	</GeneDef>
 
 	<GeneDef>
+		<defName>AmorGovernessHostBody</defName>
+		<displayCategory>HiddenTentacleGenes</displayCategory>
+		<geneClass>EBSGFramework.HediffAdder</geneClass>
+		<iconPath>UI/Genes/Gene_Governess</iconPath>
+		<displayOrderInCategory>0.1</displayOrderInCategory>
+		<selectionWeight>0</selectionWeight>
+		<abilities>
+			<li>TentacleIngest</li>
+			<li>TentacleExpel</li>
+			<li>TentacleTransfer</li>
+		</abilities>
+		<modExtensions>
+			<li Class="EBSGFramework.EBSGExtension">
+				<hediffsToApply>
+					<li>
+						<hediff>AmorGovernessHost</hediff>
+						<onlyIfNew>true</onlyIfNew>
+						<severity>0.01</severity>
+					</li>
+					<li>
+						<hediff>TentacleStorage</hediff>
+						<onlyIfNew>true</onlyIfNew>
+						<severity>1</severity>
+					</li>
+					<li>
+						<hediff>TentacleInfestedStomach</hediff>
+						<severity>1</severity>
+						<bodyParts>
+							<li>Stomach</li>
+						</bodyParts>
+					</li>
+					<li>
+						<hediff>TentacleInfestedAnus</hediff>
+						<severity>1</severity>
+						<bodyParts>
+							<li>Anus</li>
+						</bodyParts>
+					</li>
+					<li>
+						<hediff>TentacleInfestedVagina</hediff>
+						<severity>1</severity>
+						<bodyParts>
+							<li>Genitals</li>
+						</bodyParts>
+					</li>
+					<li>
+						<hediff>TentacleLimbAnus</hediff>
+						<onlyIfNew>true</onlyIfNew>
+						<severity>1</severity>
+						<bodyParts>
+							<li>Anus</li>
+						</bodyParts>
+					</li>
+					<li>
+						<hediff>TentacleLimbVagina</hediff>
+						<onlyIfNew>true</onlyIfNew>
+						<severity>1</severity>
+						<bodyParts>
+							<li>Genitals</li>
+						</bodyParts>
+					</li>
+				</hediffsToApply>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+	<GeneDef>
 		<defName>AmorCourtesanHostBody</defName>
 		<displayCategory>HiddenTentacleGenes</displayCategory>
 		<geneClass>EBSGFramework.HediffAdder</geneClass>

@@ -12,10 +12,11 @@ internal static class AmorHostPresenceUtility
     {
         "AmorQueenHost",
         "AmorBaronessHost",
-        "AmorNymphHost",
+        "AmorGovernessHost",
+        "AmorCourtesanHost",
         "AmorBaronHost",
         "AmorRogueHost",
-        "AmorKnightHost",
+        "AmorChevalierHost",
         "AmorServantHost"
     };
 

@@ -41,6 +41,7 @@
 							<hediffConditionals>
 								<!--<li>QueenEggIncubation</li>-->
 								<li>BaronessEggIncubation</li>
+								<li>GovernessEggIncubation</li>
 								<li>CourtesanEggIncubation</li>
 								<li>RogueEggIncubation</li>
 								<li>BaronEggIncubation</li>
@@ -48,6 +49,7 @@
 								<li>ServantEggIncubation</li>
 								<!--<li>QueenTransform</li>-->
 								<li>BaronessTransform</li>
+								<li>GovernessTransform</li>
 								<li>CourtesanTransform</li>
 								<li>RogueTransform</li>
 								<li>BaronTransform</li>
@@ -69,6 +71,7 @@
 							<hediffConditionals>
 								<!--<li>QueenEggIncubation</li>-->
 								<li>BaronessEggIncubation</li>
+								<li>GovernessEggIncubation</li>
 								<li>CourtesanEggIncubation</li>
 								<li>RogueEggIncubation</li>
 								<li>BaronEggIncubation</li>
@@ -76,6 +79,7 @@
 								<li>ServantEggIncubation</li>
 								<li>QueenTransform</li>
 								<li>BaronessTransform</li>
+								<li>GovernessTransform</li>
 								<li>CourtesanTransform</li>
 								<li>RogueTransform</li>
 								<li>BaronTransform</li>
@@ -171,6 +175,7 @@
 							<hediffConditionals>
 								<li>QueenEggIncubation</li>
 								<!--<li>BaronessEggIncubation</li>-->
+								<li>GovernessEggIncubation</li>
 								<li>CourtesanEggIncubation</li>
 								<li>RogueEggIncubation</li>
 								<li>BaronEggIncubation</li>
@@ -178,6 +183,7 @@
 								<li>ServantEggIncubation</li>
 								<li>QueenTransform</li>
 								<!--<li>BaronessTransform</li>-->
+								<li>GovernessTransform</li>
 								<li>CourtesanTransform</li>
 								<li>RogueTransform</li>
 								<li>BaronTransform</li>
@@ -199,6 +205,7 @@
 							<hediffConditionals>
 								<li>QueenEggIncubation</li>
 								<!--<li>BaronessEggIncubation</li>-->
+								<li>GovernessEggIncubation</li>
 								<li>CourtesanEggIncubation</li>
 								<li>RogueEggIncubation</li>
 								<li>BaronEggIncubation</li>
@@ -206,6 +213,7 @@
 								<li>ServantEggIncubation</li>
 								<li>QueenTransform</li>
 								<li>BaronessTransform</li>
+								<li>GovernessTransform</li>
 								<li>CourtesanTransform</li>
 								<li>RogueTransform</li>
 								<li>BaronTransform</li>
@@ -239,6 +247,139 @@
 		</ingestible>
 		<recipeMaker>
 			<researchPrerequisite>ATHostAdvanced</researchPrerequisite>
+			<recipeUsers>
+				<li>TentacleWorkbench</li>
+			</recipeUsers>
+			<soundWorking>Recipe_Drug</soundWorking>
+		</recipeMaker>
+		<techHediffsTags>
+			<li>Industrial</li>
+		</techHediffsTags>
+		<costList>
+			<HumpShroom>5</HumpShroom>
+			<TentacleSlime>25</TentacleSlime>
+			<SoftResin>10</SoftResin>
+		</costList>
+		<comps>
+			<li Class="CompProperties_Drug">
+				<listOrder>1000</listOrder>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!-- Governess-->
+
+	<ThingDef ParentName="MakeableDrugPillBase">
+		<defName>AmorGovernessEgg</defName>
+		<possessionCount>10</possessionCount>
+		<graphicData>
+			<texPath>Things/Items/StartEgg</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+			<color>(256,256,256)</color>
+			<drawSize>(1.2, 1.2)</drawSize>
+		</graphicData>
+		<socialPropernessMatters>false</socialPropernessMatters>
+		<rotatable>false</rotatable>
+		<stackLimit>10</stackLimit>
+		<uiIconScale>0.75</uiIconScale>
+		<tradeability>Sellable</tradeability>
+		<statBases>
+			<WorkToMake>500</WorkToMake>
+			<MarketValue>600</MarketValue>
+			<Mass>0.04</Mass>
+		</statBases>
+		<ingestible>
+			<drugCategory>Medical</drugCategory>
+			<foodType>Processed</foodType>
+			<baseIngestTicks>720</baseIngestTicks>
+			<ingestSound>Recipe_Surgery</ingestSound>
+			<ingestEffectEat>EatVegetarian</ingestEffectEat>
+			<ingestHoldUsesTable>false</ingestHoldUsesTable>
+			<ingestCommandString>Insert {0}</ingestCommandString>
+			<ingestReportString>Inserting {0}.</ingestReportString>
+			<ingestReportStringEat>Inserting {0}.</ingestReportStringEat>
+			<useEatingSpeedStat>false</useEatingSpeedStat>
+			<outcomeDoers>
+				<li Class="AmorTentaculum.IngestionOutcomeDoer_ConditionalGiveHediff">
+					<conditionalSets>
+						<li>
+							<hediff>GovernessEggIncubation</hediff>
+							<severity>0.001</severity>
+							<hediffConditionals>
+								<li>QueenEggIncubation</li>
+								<li>BaronessEggIncubation</li>
+								<!--<li>GovernessEggIncubation</li>-->
+								<li>CourtesanEggIncubation</li>
+								<li>RogueEggIncubation</li>
+								<li>BaronEggIncubation</li>
+								<li>ChevalierEggIncubation</li>
+								<li>ServantEggIncubation</li>
+								<li>QueenTransform</li>
+								<li>BaronessTransform</li>
+								<!--<li>GovernessTransform</li>-->
+								<li>CourtesanTransform</li>
+								<li>RogueTransform</li>
+								<li>BaronTransform</li>
+								<li>ChevalierTransform</li>
+								<li>ServantTransform</li>
+								<li>TentacleStorage</li>
+							</hediffConditionals>
+							<hediffComparator>none</hediffComparator>
+							<genderConditionals>
+								<li>HasPenis</li>
+								<li>Male</li>
+								<li>Trap</li>
+							</genderConditionals>
+							<genderComparator>none</genderComparator>
+						</li>
+						<li>
+							<hediff>GovernessEggOverrideFailure</hediff>
+							<severity>0.01</severity>
+							<hediffConditionals>
+								<li>QueenEggIncubation</li>
+								<li>BaronessEggIncubation</li>
+								<!--<li>GovernessEggIncubation</li>-->
+								<li>CourtesanEggIncubation</li>
+								<li>RogueEggIncubation</li>
+								<li>BaronEggIncubation</li>
+								<li>ChevalierEggIncubation</li>
+								<li>ServantEggIncubation</li>
+								<li>QueenTransform</li>
+								<li>BaronessTransform</li>
+								<li>GovernessTransform</li>
+								<li>CourtesanTransform</li>
+								<li>RogueTransform</li>
+								<li>BaronTransform</li>
+								<li>ChevalierTransform</li>
+								<li>ServantTransform</li>
+								<li>TentacleStorage</li>
+							</hediffConditionals>
+							<hediffComparator>atLeastOne</hediffComparator>
+							<genderConditionals>
+								<li>HasPenis</li>
+								<li>Male</li>
+								<li>Trap</li>
+							</genderConditionals>
+							<genderComparator>none</genderComparator>
+						</li>
+						<li>
+							<hediff>GovernessEggIncubationFailure</hediff>
+							<severity>0.01</severity>
+							<hediffConditionals />
+							<hediffComparator>none</hediffComparator>
+							<genderConditionals>
+								<li>HasPenis</li>
+								<li>Male</li>
+								<li>Trap</li>
+							</genderConditionals>
+							<genderComparator>any</genderComparator>
+						</li>
+					</conditionalSets>
+				</li>
+			</outcomeDoers>
+		</ingestible>
+		<recipeMaker>
+			<researchPrerequisite>ATHostBasic</researchPrerequisite>
 			<recipeUsers>
 				<li>TentacleWorkbench</li>
 			</recipeUsers>
@@ -300,6 +441,7 @@
 							<hediffConditionals>
 								<li>QueenEggIncubation</li>
 								<li>BaronessEggIncubation</li>
+								<li>GovernessEggIncubation</li>
 								<!--<li>CourtesanEggIncubation</li>-->
 								<li>RogueEggIncubation</li>
 								<li>BaronEggIncubation</li>
@@ -307,6 +449,7 @@
 								<li>ServantEggIncubation</li>
 								<li>QueenTransform</li>
 								<li>BaronessTransform</li>
+								<li>GovernessTransform</li>
 								<!--<li>CourtesanTransform</li>-->
 								<li>RogueTransform</li>
 								<li>BaronTransform</li>
@@ -328,6 +471,7 @@
 							<hediffConditionals>
 								<li>QueenEggIncubation</li>
 								<li>BaronessEggIncubation</li>
+								<li>GovernessEggIncubation</li>
 								<!--<li>CourtesanEggIncubation</li>-->
 								<li>RogueEggIncubation</li>
 								<li>BaronEggIncubation</li>
@@ -335,6 +479,7 @@
 								<li>ServantEggIncubation</li>
 								<li>QueenTransform</li>
 								<li>BaronessTransform</li>
+								<li>GovernessTransform</li>
 								<li>CourtesanTransform</li>
 								<li>RogueTransform</li>
 								<li>BaronTransform</li>
@@ -429,6 +574,7 @@
 							<hediffConditionals>
 								<li>QueenEggIncubation</li>
 								<li>BaronessEggIncubation</li>
+								<li>GovernessEggIncubation</li>
 								<li>CourtesanEggIncubation</li>
 								<li>RogueEggIncubation</li>
 								<!--<li>BaronEggIncubation</li>-->
@@ -436,6 +582,7 @@
 								<li>ServantEggIncubation</li>
 								<li>QueenTransform</li>
 								<li>BaronessTransform</li>
+								<li>GovernessTransform</li>
 								<li>CourtesanTransform</li>
 								<li>RogueTransform</li>
 								<!--<li>BaronTransform</li>-->
@@ -457,6 +604,7 @@
 							<hediffConditionals>
 								<li>QueenEggIncubation</li>
 								<li>BaronessEggIncubation</li>
+								<li>GovernessEggIncubation</li>
 								<li>CourtesanEggIncubation</li>
 								<li>RogueEggIncubation</li>
 								<!--<li>BaronEggIncubation</li>-->
@@ -464,6 +612,7 @@
 								<li>ServantEggIncubation</li>
 								<li>QueenTransform</li>
 								<li>BaronessTransform</li>
+								<li>GovernessTransform</li>
 								<li>CourtesanTransform</li>
 								<li>RogueTransform</li>
 								<li>BaronTransform</li>
@@ -558,6 +707,7 @@
 							<hediffConditionals>
 								<li>QueenEggIncubation</li>
 								<li>BaronessEggIncubation</li>
+								<li>GovernessEggIncubation</li>
 								<li>CourtesanEggIncubation</li>
 								<!--<li>RogueEggIncubation</li>-->
 								<li>BaronEggIncubation</li>
@@ -565,6 +715,7 @@
 								<li>ServantEggIncubation</li>
 								<li>QueenTransform</li>
 								<li>BaronessTransform</li>
+								<li>GovernessTransform</li>
 								<li>CourtesanTransform</li>
 								<!--<li>RogueTransform</li>-->
 								<li>BaronTransform</li>
@@ -586,6 +737,7 @@
 							<hediffConditionals>
 								<li>QueenEggIncubation</li>
 								<li>BaronessEggIncubation</li>
+								<li>GovernessEggIncubation</li>
 								<li>CourtesanEggIncubation</li>
 								<!--<li>RogueEggIncubation</li>-->
 								<li>BaronEggIncubation</li>
@@ -593,6 +745,7 @@
 								<li>ServantEggIncubation</li>
 								<li>QueenTransform</li>
 								<li>BaronessTransform</li>
+								<li>GovernessTransform</li>
 								<li>CourtesanTransform</li>
 								<li>RogueTransform</li>
 								<li>BaronTransform</li>
@@ -687,6 +840,7 @@
 							<hediffConditionals>
 								<li>QueenEggIncubation</li>
 								<li>BaronessEggIncubation</li>
+								<li>GovernessEggIncubation</li>
 								<li>CourtesanEggIncubation</li>
 								<li>RogueEggIncubation</li>
 								<li>BaronEggIncubation</li>
@@ -694,6 +848,7 @@
 								<li>ServantEggIncubation</li>
 								<li>QueenTransform</li>
 								<li>BaronessTransform</li>
+								<li>GovernessTransform</li>
 								<li>CourtesanTransform</li>
 								<li>RogueTransform</li>
 								<li>BaronTransform</li>
@@ -715,6 +870,7 @@
 							<hediffConditionals>
 								<li>QueenEggIncubation</li>
 								<li>BaronessEggIncubation</li>
+								<li>GovernessEggIncubation</li>
 								<li>CourtesanEggIncubation</li>
 								<li>RogueEggIncubation</li>
 								<li>BaronEggIncubation</li>
@@ -722,6 +878,7 @@
 								<li>ServantEggIncubation</li>
 								<li>QueenTransform</li>
 								<li>BaronessTransform</li>
+								<li>GovernessTransform</li>
 								<li>CourtesanTransform</li>
 								<li>RogueTransform</li>
 								<li>BaronTransform</li>
@@ -816,6 +973,7 @@
 							<hediffConditionals>
 								<li>QueenEggIncubation</li>
 								<li>BaronessEggIncubation</li>
+								<li>GovernessEggIncubation</li>
 								<li>CourtesanEggIncubation</li>
 								<li>RogueEggIncubation</li>
 								<li>BaronEggIncubation</li>
@@ -823,6 +981,7 @@
 								<!--<li>ServantEggIncubation</li>-->
 								<li>QueenTransform</li>
 								<li>BaronessTransform</li>
+								<li>GovernessTransform</li>
 								<li>CourtesanTransform</li>
 								<li>RogueTransform</li>
 								<li>BaronTransform</li>
@@ -844,6 +1003,7 @@
 							<hediffConditionals>
 								<li>QueenEggIncubation</li>
 								<li>BaronessEggIncubation</li>
+								<li>GovernessEggIncubation</li>
 								<li>CourtesanEggIncubation</li>
 								<li>RogueEggIncubation</li>
 								<li>BaronEggIncubation</li>
@@ -851,6 +1011,7 @@
 								<!--<li>ServantEggIncubation</li>-->
 								<li>QueenTransform</li>
 								<li>BaronessTransform</li>
+								<li>GovernessTransform</li>
 								<li>CourtesanTransform</li>
 								<li>RogueTransform</li>
 								<li>BaronTransform</li>

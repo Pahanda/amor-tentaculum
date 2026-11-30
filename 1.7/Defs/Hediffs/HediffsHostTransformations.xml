@@ -79,6 +79,29 @@
 	</HediffDef>
 
 	<HediffDef ParentName="HostTransformBase">
+		<defName>GovernessTransform</defName>
+		<comps>
+			<li Class="EBSGFramework.HediffCompProperties_CreateOtherHediffs">
+				<hediffSets>
+					<li>
+						<hediffDef>GovernessEggIncubation</hediffDef>
+						<validSeverity>0~0.2</validSeverity>
+						<severityPerDay>-200</severityPerDay>
+						<initialSeverity>-1</initialSeverity>
+					</li>
+				</hediffSets>
+			</li>
+			<li Class="EBSGFramework.HediffCompProperties_AlterXenotype">
+				<xenotypes>
+					<AmorGovernessXenotype>1</AmorGovernessXenotype>
+				</xenotypes>
+				<severities>1</severities>
+				<setXenotype>False</setXenotype>
+			</li>
+		</comps>
+	</HediffDef>
+
+	<HediffDef ParentName="HostTransformBase">
 		<defName>CourtesanTransform</defName>
 		<comps>
 			<li Class="EBSGFramework.HediffCompProperties_CreateOtherHediffs">

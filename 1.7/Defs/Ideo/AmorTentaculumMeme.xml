@@ -136,8 +136,11 @@
 			<li Class="PreceptComp_SituationalThought">
 				<thought>QueenEggIncubationThought_Abhorrent</thought>
 			</li>
-					<li Class="PreceptComp_SituationalThought">
+			<li Class="PreceptComp_SituationalThought">
 				<thought>BaronessEggIncubationThought_Abhorrent</thought>
+			</li>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>GovernessEggIncubationThought_Abhorrent</thought>
 			</li>
 			<li Class="PreceptComp_SituationalThought">
 				<thought>CourtesanEggIncubationThought_Abhorrent</thought>
@@ -198,8 +201,11 @@
 			<li Class="PreceptComp_SituationalThought">
 				<thought>QueenEggIncubationThought_Honorable</thought>
 			</li>
-					<li Class="PreceptComp_SituationalThought">
+			<li Class="PreceptComp_SituationalThought">
 				<thought>BaronessEggIncubationThought_Honorable</thought>
+			</li>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>GovernessEggIncubationThought_Honorable</thought>
 			</li>
 			<li Class="PreceptComp_SituationalThought">
 				<thought>CourtesanEggIncubationThought_Honorable</thought>
