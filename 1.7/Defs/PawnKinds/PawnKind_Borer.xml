@@ -6,6 +6,7 @@
     <race>TentacleBorer</race>
 		<defaultFactionDef>Tentacles</defaultFactionDef>
     <combatPower>75</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
     <ecoSystemWeight>0.5</ecoSystemWeight>
     <lifeStages>
       <li>

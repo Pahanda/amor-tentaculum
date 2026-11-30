@@ -6,6 +6,7 @@
     <race>TentacleStinger</race>
 		<defaultFactionDef>Tentacles</defaultFactionDef>
     <combatPower>45</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
     <ecoSystemWeight>0.4</ecoSystemWeight>
     <abilities>
       <li>StingerLatch</li>

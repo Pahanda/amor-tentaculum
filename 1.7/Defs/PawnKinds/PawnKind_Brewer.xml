@@ -6,6 +6,7 @@
     <race>TentacleBrewer</race>
 		<defaultFactionDef>Tentacles</defaultFactionDef>
     <combatPower>120</combatPower>
+    <canArriveManhunter>false</canArriveManhunter>
     <ecoSystemWeight>0.1</ecoSystemWeight>
     <lifeStages>
       <li>

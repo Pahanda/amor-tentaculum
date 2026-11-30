@@ -3,6 +3,7 @@
   <!-- Tentaculum race: TentacleProducer -->
   <ThingDef ParentName="AnimalThingBase">
     <defName>TentacleProducer</defName>
+    <tradeability>Sellable</tradeability>
     <statBases>
       <MoveSpeed>2</MoveSpeed>
       <MarketValue>300</MarketValue>
@@ -53,6 +54,7 @@
       <manhunterOnTameFailChance>0</manhunterOnTameFailChance>
       <manhunterOnDamageChance>0</manhunterOnDamageChance>
       <nameOnTameChance>1</nameOnTameChance>
+      <herdMigrationAllowed>false</herdMigrationAllowed>
       <gestationPeriodDays>6.66</gestationPeriodDays>
       <lifeExpectancy>22</lifeExpectancy>
       <lifeStageAges>

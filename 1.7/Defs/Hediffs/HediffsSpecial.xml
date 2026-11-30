@@ -75,7 +75,7 @@
 		</comps>
 	</HediffDef>
 
-	<!-- This hediff is applied to a pawn targeted by the Nymphs SeducingKiss ability. -->
+	<!-- This hediff is applied to a pawn targeted by the Courtesans SeducingKiss ability. -->
 	<HediffDef>
 		<defName>NymphSeduction</defName>
 		<hediffClass>HediffWithComps</hediffClass>
@@ -110,7 +110,7 @@
 		</comps>
 	</HediffDef>
 
-	<!-- This hediff is applied to a pawn targeted by the Nymphs PlacatingKiss ability. -->
+	<!-- This hediff is applied to a pawn targeted by the Courtesans PlacatingKiss ability. -->
 	<HediffDef>
 		<defName>NymphFilthyMind</defName>
 		<hediffClass>HediffWithComps</hediffClass>

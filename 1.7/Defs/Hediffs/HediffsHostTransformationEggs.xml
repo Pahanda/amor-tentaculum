@@ -56,8 +56,8 @@
 		<defName>BaronessEggIncubationFailure</defName>
 	</HediffDef>
 
-	<HediffDef Name="NymphEggIncubationFailure" ParentName="EggIncubationFailureBase">
-		<defName>NymphEggIncubationFailure</defName>
+	<HediffDef Name="CourtesanEggIncubationFailure" ParentName="EggIncubationFailureBase">
+		<defName>CourtesanEggIncubationFailure</defName>
 	</HediffDef>
 
 	<HediffDef Name="BaronEggIncubationFailure" ParentName="EggIncubationFailureBase">
@@ -68,8 +68,8 @@
 		<defName>RogueEggIncubationFailure</defName>
 	</HediffDef>
 
-	<HediffDef Name="KnightEggIncubationFailure" ParentName="EggIncubationFailureBase">
-		<defName>KnightEggIncubationFailure</defName>
+	<HediffDef Name="ChevalierEggIncubationFailure" ParentName="EggIncubationFailureBase">
+		<defName>ChevalierEggIncubationFailure</defName>
 	</HediffDef>
 
 	<HediffDef Name="ServantEggIncubationFailure" ParentName="EggIncubationFailureBase">
@@ -109,8 +109,8 @@
 		<defName>BaronessEggOverrideFailure</defName>
 	</HediffDef>
 
-	<HediffDef Name="NymphEggOverrideFailure" ParentName="HostTypeOverrideFailureBase">
-		<defName>NymphEggOverrideFailure</defName>
+	<HediffDef Name="CourtesanEggOverrideFailure" ParentName="HostTypeOverrideFailureBase">
+		<defName>CourtesanEggOverrideFailure</defName>
 	</HediffDef>
 
 	<HediffDef Name="BaronEggOverrideFailure" ParentName="HostTypeOverrideFailureBase">
@@ -121,8 +121,8 @@
 		<defName>RogueEggOverrideFailure</defName>
 	</HediffDef>
 	
-	<HediffDef Name="KnightEggOverrideFailure" ParentName="HostTypeOverrideFailureBase">
-		<defName>KnightEggOverrideFailure</defName>
+	<HediffDef Name="ChevalierEggOverrideFailure" ParentName="HostTypeOverrideFailureBase">
+		<defName>ChevalierEggOverrideFailure</defName>
 	</HediffDef>
 	
 	<HediffDef Name="ServantEggOverrideFailure" ParentName="HostTypeOverrideFailureBase">
@@ -381,8 +381,8 @@
 		</stages>
 	</HediffDef>
 
-	<HediffDef Name="NymphEggIncubation" ParentName="EggIncubationBase">
-		<defName>NymphEggIncubation</defName>
+	<HediffDef Name="CourtesanEggIncubation" ParentName="EggIncubationBase">
+		<defName>CourtesanEggIncubation</defName>
 		<comps>
 			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
 				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
@@ -391,7 +391,7 @@
 			<li Class="EBSGFramework.HediffCompProperties_CreateOtherHediffs">
 				<hediffSets>
 					<li>
-						<hediffDef>NymphTransform</hediffDef>
+						<hediffDef>CourtesanTransform</hediffDef>
 						<validSeverity>1.48~1.51</validSeverity>
 						<severityPerDay>0</severityPerDay>
 						<initialSeverity>0.1</initialSeverity>
@@ -711,8 +711,8 @@
 		</stages>
 	</HediffDef>
 
-	<HediffDef Name="KnightEggIncubation" ParentName="EggIncubationBase">
-		<defName>KnightEggIncubation</defName>
+	<HediffDef Name="ChevalierEggIncubation" ParentName="EggIncubationBase">
+		<defName>ChevalierEggIncubation</defName>
 		<comps>
 			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
 				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
@@ -721,7 +721,7 @@
 			<li Class="EBSGFramework.HediffCompProperties_CreateOtherHediffs">
 				<hediffSets>
 					<li>
-						<hediffDef>KnightTransform</hediffDef>
+						<hediffDef>ChevalierTransform</hediffDef>
 						<validSeverity>1.48~1.51</validSeverity>
 						<severityPerDay>0</severityPerDay>
 						<initialSeverity>0.1</initialSeverity>

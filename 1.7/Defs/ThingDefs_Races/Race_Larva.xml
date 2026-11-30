@@ -38,9 +38,9 @@
       <body>SmallTentacleSnake</body>
       <predator>false</predator>
       <baseBodySize>0.07</baseBodySize>
-      <baseHungerRate>0.02</baseHungerRate>
+      <baseHungerRate>0.005</baseHungerRate>
       <baseHealthScale>0.5</baseHealthScale>
-      <foodType>CarnivoreAnimal</foodType>
+      <foodType>VegetarianRoughAnimal</foodType>
       <leatherDef>TentacleLeather</leatherDef>
       <useMeatFrom>TentacleBroodMother</useMeatFrom>
       <trainability>None</trainability>
@@ -48,6 +48,7 @@
       <manhunterOnTameFailChance>0</manhunterOnTameFailChance>
       <manhunterOnDamageChance>0.50</manhunterOnDamageChance>
       <nameOnTameChance>0</nameOnTameChance>
+      <herdMigrationAllowed>false</herdMigrationAllowed>
       <lifeExpectancy>10</lifeExpectancy>
       <lifeStageAges>
         <li>

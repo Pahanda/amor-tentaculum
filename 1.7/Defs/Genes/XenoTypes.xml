@@ -31,13 +31,13 @@
 	</XenotypeDef>
 
 	<XenotypeDef>
-		<defName>AmorNymphXenotype</defName>
+		<defName>AmorCourtesanXenotype</defName>
 		<iconPath>TexturesOld/Xenotype-host</iconPath>
 		<inheritable>false</inheritable>
 		<chanceToUseNameMaker>0</chanceToUseNameMaker>
 		<factionlessGenerationWeight>0</factionlessGenerationWeight>
 		<genes>
-			<li>AmorNymphHostBody</li>
+			<li>AmorCourtesanHostBody</li>
 			<li>RJWGenes_AmorTentacleInfestedFemaleGenitalia</li>
 			<li>HostTentacleNeed</li>
 			<li>rjw_genes_female_only</li>
@@ -76,13 +76,13 @@
 	</XenotypeDef>
 
 	<XenotypeDef>
-		<defName>AmorKnightXenotype</defName>
+		<defName>AmorChevalierXenotype</defName>
 		<iconPath>TexturesOld/Xenotype-host</iconPath>
 		<inheritable>false</inheritable>
 		<chanceToUseNameMaker>0</chanceToUseNameMaker>
 		<factionlessGenerationWeight>0</factionlessGenerationWeight>
 		<genes>
-			<li>AmorKnightHostBody</li>
+			<li>AmorChevalierHostBody</li>
 			<li>RJWGenes_AmorTentacleInfestedMaleGenitalia</li>
 			<li>HostTentacleNeed</li>
 			<li>rjw_genes_male_only</li>
