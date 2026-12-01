@@ -24,12 +24,14 @@
       </li>
     </tools>
     <comps>
+      <li Class="AmorTentaculum.CompProperties_HunterRangedWeapon" />
       <li Class="VEF.AnimalBehaviours.CompProperties_Draftable" />
       <li Class="VEF.AnimalBehaviours.CompProperties_FixedGender">
         <gender>Female</gender>
       </li>
     </comps>
     <race>
+      <intelligence>ToolUser</intelligence>
       <body>HunterBody</body>
       <predator>true</predator>
       <maxPreyBodySize>2.5</maxPreyBodySize>

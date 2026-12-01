@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThinkTreeDef>
+    <defName>AmorHunterCombat</defName>
+    <insertTag>Animal_PreMain</insertTag>
+    <thinkRoot Class="ThinkNode_ConditionalPawnKind">
+      <pawnKind>TentacleHunter</pawnKind>
+      <subNodes>
+        <li Class="AmorTentaculum.JobGiver_AmorHunterFight">
+          <targetAcquireRadius>12</targetAcquireRadius>
+          <targetKeepRadius>12</targetKeepRadius>
+        </li>
+      </subNodes>
+    </thinkRoot>
+  </ThinkTreeDef>
+</Defs>
