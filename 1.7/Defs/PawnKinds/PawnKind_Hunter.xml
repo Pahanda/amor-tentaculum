@@ -8,6 +8,10 @@
     <combatPower>120</combatPower>
     <canArriveManhunter>false</canArriveManhunter>
     <ecoSystemWeight>0.3</ecoSystemWeight>
+    <weaponMoney>9999~9999</weaponMoney>
+    <weaponTags>
+      <li>AmorHunter</li>
+    </weaponTags>
     <lifeStages>
       <li>
         <bodyGraphicData>
