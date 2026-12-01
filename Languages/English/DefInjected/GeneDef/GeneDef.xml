@@ -12,23 +12,50 @@
 	<AmorQueenHostBody.label>Amor Queen</AmorQueenHostBody.label>
 	<AmorQueenHostBody.description>Carriers of this gene have a body that has been turned into a holding vessel for Amor Squirmer tentacles and a breeding nest for Amor Brood Mother eggs. They also secrete Tentacle Slime.</AmorQueenHostBody.description>
 
+	<AmorQueenHostSkills.label>Amor Queen Skills</AmorQueenHostSkills.label>
+	<AmorQueenHostSkills.description>Amor Queens are adapted as a Host for certain tasks. They are just a little better at everything.</AmorQueenHostSkills.description>
+	
 	<AmorBaronessHostBody.label>Amor Baroness</AmorBaronessHostBody.label>
 	<AmorBaronessHostBody.description>Carriers of this gene have a body that has been turned into a holding vessel for Amor Squirmer tentacles. They can efficiently store and transfer tentacles to other Hosts.</AmorBaronessHostBody.description>
+
+	<AmorBaronessHostSkills.label>Amor Baroness Skills</AmorBaronessHostSkills.label>
+	<AmorBaronessHostSkills.description>Amor Baronesses are adapted as a Host for certain tasks. They receive a small bonus to their Shooting skill.</AmorBaronessHostSkills.description>
+
+	<AmorGovernessHostBody.label>Amor Governess</AmorGovernessHostBody.label>
+	<AmorGovernessHostBody.description>Carriers of this gene have a body that has been turned into a holding vessel for Amor Squirmer tentacles. They are specialized for Research and Childcare tasks, and are essential for growing your colony.</AmorGovernessHostBody.description>
+
+	<AmorGovernessHostSkills.label>Amor Governess Skills</AmorGovernessHostSkills.label>
+	<AmorGovernessHostSkills.description>Amor Governesses are adapted as a Host for certain tasks. They receive a small bonus to their Intellectual and Social skills.</AmorGovernessHostSkills.description>
 
 	<AmorCourtesanHostBody.label>Amor Courtesan</AmorCourtesanHostBody.label>
 	<AmorCourtesanHostBody.description>Carriers of this gene have a body that has been turned into a holding vessel for Amor Squirmer tentacles. They can seduce and incapacitate hostile pawns and placate allies in a mental break.</AmorCourtesanHostBody.description>
 
+	<AmorCourtesanHostSkills.label>Amor Courtesan Skills</AmorCourtesanHostSkills.label>
+	<AmorCourtesanHostSkills.description>Amor Courtesans are adapted as a Host for certain tasks. They receive a small bonus to their Sex skill and a large bonus to their Social skill.</AmorCourtesanHostSkills.description>
+
 	<AmorBaronHostBody.label>Amor Baron</AmorBaronHostBody.label>
 	<AmorBaronHostBody.description>Carriers of this gene have a body that has been turned into a holding vessel for Amor Squirmer tentacles. They can protect the colony with defensive buffs and auras.</AmorBaronHostBody.description>
+
+	<AmorBaronHostSkills.label>Amor Baron Skills</AmorBaronHostSkills.label>
+	<AmorBaronHostSkills.description>Amor Barons are adapted as a Host for certain tasks. They receive a small bonus to their Melee and Medicine skills.</AmorBaronHostSkills.description>
 
 	<AmorRogueHostBody.label>Amor Rogue</AmorRogueHostBody.label>
 	<AmorRogueHostBody.description>Carriers of this gene have a body that has been turned into a holding vessel for Amor Squirmer tentacles. They can defend the colony by utilising temporary invisibility.</AmorRogueHostBody.description>
 
+	<AmorRogueHostSkills.label>Amor Rogue Skills</AmorRogueHostSkills.label>
+	<AmorRogueHostSkills.description>Amor Rogues are adapted as a Host for certain tasks. They receive a small bonus to their Melee and Social skills.</AmorRogueHostSkills.description>
+
 	<AmorChevalierHostBody.label>Amor Chevalier</AmorChevalierHostBody.label>
 	<AmorChevalierHostBody.description>Carriers of this gene have a body that has been turned into a holding vessel for Amor Squirmer tentacles. They can fight for the colony using advanced martial prowess. </AmorChevalierHostBody.description>
 
+	<AmorChevalierHostSkills.label>Amor Chevalier Skills</AmorChevalierHostSkills.label>
+	<AmorChevalierHostSkills.description>Amor Chevaliers are adapted as a Host for certain tasks. They receive a large bonus to their Melee skill.</AmorChevalierHostSkills.description>
+
 	<AmorServantHostBody.label>Amor Servant</AmorServantHostBody.label>
 	<AmorServantHostBody.description>Carriers of this gene have a body that has been turned into a holding vessel for Amor Squirmer tentacles. They can support the colony by efficiently performing menial labor.</AmorServantHostBody.description>
+
+	<AmorServantHostSkills.label>Amor Servant Skills</AmorServantHostSkills.label>
+	<AmorServantHostSkills.description>Amor Servants are adapted as a Host for certain tasks. They incur a penalty to their Intellectual skill and lose all passion for it.</AmorServantHostSkills.description>
 
 	<!-- Striker -->
 	<TStrip.description>An Amor Striker is latched onto the victim. Clothing may be stripped when the grab occurs.</TStrip.description>

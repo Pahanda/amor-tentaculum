@@ -30,7 +30,7 @@
   <ThingStyleDef ParentName="IdeoColumnStyleBase">
     <defName>Tent_Column</defName>
     <graphicData>
-		<texPath>Ideo/Sculp/Tent_Colum</texPath>
+		<texPath>Ideo/Sculp/TentaclePillar</texPath>
 		<graphicClass>Graphic_Single</graphicClass>
 		<drawSize>1.0</drawSize>
     </graphicData>

@@ -10,6 +10,7 @@
 		<factionlessGenerationWeight>0</factionlessGenerationWeight>
 		<genes>
 			<li>AmorQueenHostBody</li>
+			<li>AmorQueenHostSkills</li>
 			<li>RJWGenes_AmorTentacleInfestedFemaleGenitalia</li>
 			<li>HostTentacleNeed</li>
 			<li>rjw_genes_female_only</li>
@@ -24,6 +25,22 @@
 		<factionlessGenerationWeight>0</factionlessGenerationWeight>
 		<genes>
 			<li>AmorBaronessHostBody</li>
+			<li>AmorBaronessHostSkills</li>
+			<li>RJWGenes_AmorTentacleInfestedFemaleGenitalia</li>
+			<li>HostTentacleNeed</li>
+			<li>rjw_genes_female_only</li>
+		</genes>
+	</XenotypeDef>
+
+	<XenotypeDef>
+		<defName>AmorGovernessXenotype</defName>
+		<iconPath>TexturesOld/Xenotype-host</iconPath>
+		<inheritable>false</inheritable>
+		<chanceToUseNameMaker>0</chanceToUseNameMaker>
+		<factionlessGenerationWeight>0</factionlessGenerationWeight>
+		<genes>
+			<li>AmorGovernessHostBody</li>
+			<li>AmorGovernessHostSkills</li>
 			<li>RJWGenes_AmorTentacleInfestedFemaleGenitalia</li>
 			<li>HostTentacleNeed</li>
 			<li>rjw_genes_female_only</li>
@@ -38,12 +55,12 @@
 		<factionlessGenerationWeight>0</factionlessGenerationWeight>
 		<genes>
 			<li>AmorCourtesanHostBody</li>
+			<li>AmorCourtesanHostSkills</li>
 			<li>RJWGenes_AmorTentacleInfestedFemaleGenitalia</li>
 			<li>HostTentacleNeed</li>
 			<li>rjw_genes_female_only</li>
 		</genes>
 	</XenotypeDef>
-
 
 	<!-- Male Hosts-->
 
@@ -55,6 +72,7 @@
 		<factionlessGenerationWeight>0</factionlessGenerationWeight>
 		<genes>
 			<li>AmorBaronHostBody</li>
+			<li>AmorBaronHostSkills</li>
 			<li>RJWGenes_AmorTentacleInfestedMaleGenitalia</li>
 			<li>HostTentacleNeed</li>
 			<li>rjw_genes_male_only</li>
@@ -69,6 +87,7 @@
 		<factionlessGenerationWeight>0</factionlessGenerationWeight>
 		<genes>
 			<li>AmorRogueHostBody</li>
+			<li>AmorRogueHostSkills</li>
 			<li>RJWGenes_AmorTentacleInfestedMaleGenitalia</li>
 			<li>HostTentacleNeed</li>
 			<li>rjw_genes_male_only</li>
@@ -83,6 +102,7 @@
 		<factionlessGenerationWeight>0</factionlessGenerationWeight>
 		<genes>
 			<li>AmorChevalierHostBody</li>
+			<li>AmorChevalierHostSkills</li>
 			<li>RJWGenes_AmorTentacleInfestedMaleGenitalia</li>
 			<li>HostTentacleNeed</li>
 			<li>rjw_genes_male_only</li>
@@ -97,6 +117,7 @@
 		<factionlessGenerationWeight>0</factionlessGenerationWeight>
 		<genes>
 			<li>AmorServantHostBody</li>
+			<li>AmorServantHostSkills</li>
 			<li>RJWGenes_AmorTentacleInfestedMaleGenitalia</li>
 			<li>HostTentacleNeed</li>
 			<li>rjw_genes_male_only</li>
