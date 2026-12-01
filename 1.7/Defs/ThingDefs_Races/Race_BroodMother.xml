@@ -94,7 +94,6 @@
       <leatherDef>TentacleLeather</leatherDef>
       <meatLabel>tentacle meat</meatLabel>
       <trainability>Advanced</trainability>
-      <petness>0.05</petness>
       <manhunterOnTameFailChance>0.10</manhunterOnTameFailChance>
       <manhunterOnDamageChance>0.50</manhunterOnDamageChance>
       <nameOnTameChance>1</nameOnTameChance>

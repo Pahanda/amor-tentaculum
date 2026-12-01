@@ -113,6 +113,14 @@
 				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
 				<baseSeverityPerDay>0.01</baseSeverityPerDay>
 			</li>
+			<li Class="EBSGFramework.HediffCompProperties_TemporarySkillChange">
+				<skillChanges>
+					<li>
+						<skill>Shooting</skill>
+						<skillChange>2</skillChange>
+					</li>
+				</skillChanges>
+     			</li>
 		</comps>
 		<stages>
 			<li>
@@ -191,19 +199,31 @@
 				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
 				<baseSeverityPerDay>0.01</baseSeverityPerDay>
 			</li>
+			<li Class="EBSGFramework.HediffCompProperties_TemporarySkillChange">
+				<skillChanges>
+					<li>
+						<skill>Social</skill>
+						<skillChange>1</skillChange>
+					</li>
+					<li>
+						<skill>Intellectual</skill>
+						<skillChange>1</skillChange>
+					</li>
+				</skillChanges>
+     			</li>
 		</comps>
 		<stages>
 			<li>
 				<minSeverity>0.01</minSeverity>
-				<restFallFactor>1.2</restFallFactor>
-				<hungerRateFactorOffset>0.3</hungerRateFactorOffset>
+				<restFallFactor>1.1</restFallFactor>
+				<hungerRateFactorOffset>0.2</hungerRateFactorOffset>
 				<statOffsets>
-					<TStorage>0.1</TStorage>
+					<ResearchSpeed>0.15</ResearchSpeed>
 					<SexFrequency>0.2</SexFrequency>
-					<ArmorRating_Sharp>0.15</ArmorRating_Sharp>
-					<ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+					<ArmorRating_Sharp>0.1</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.2</ArmorRating_Blunt>
 					<ArmorRating_Heat>0.3</ArmorRating_Heat>
-					<ComfyTemperatureMin>-9</ComfyTemperatureMin>
+					<ComfyTemperatureMin>-8</ComfyTemperatureMin>
 					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.1</VacuumResistance>
 				</statOffsets>
 				<capMods>
@@ -215,41 +235,41 @@
 			</li>
 			<li>
 				<minSeverity>0.2</minSeverity>
-				<restFallFactor>1.25</restFallFactor>
-				<hungerRateFactorOffset>0.45</hungerRateFactorOffset>
+				<restFallFactor>1.15</restFallFactor>
+				<hungerRateFactorOffset>0.3</hungerRateFactorOffset>
 				<statOffsets>
-					<TStorage>0.3</TStorage>
-					<SexFrequency>0.35</SexFrequency>
-					<ArmorRating_Sharp>0.2</ArmorRating_Sharp>
-					<ArmorRating_Blunt>0.35</ArmorRating_Blunt>
-					<ArmorRating_Heat>0.4</ArmorRating_Heat>
-					<ComfyTemperatureMin>-13</ComfyTemperatureMin>
+					<ResearchSpeed>0.2</ResearchSpeed>
+					<SexFrequency>0.3</SexFrequency>
+					<ArmorRating_Sharp>0.15</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.3</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.35</ArmorRating_Heat>
+					<ComfyTemperatureMin>-11</ComfyTemperatureMin>
 					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.2</VacuumResistance>
 				</statOffsets>
 				<capMods>
 					<li>
 						<capacity>Moving</capacity>
-						<offset>-0.03</offset>
+						<offset>-0.02</offset>
 					</li>
 				</capMods>
 			</li>
 			<li>
 				<minSeverity>0.6</minSeverity>
-				<restFallFactor>1.3</restFallFactor>
-				<hungerRateFactorOffset>0.6</hungerRateFactorOffset>
+				<restFallFactor>1.2</restFallFactor>
+				<hungerRateFactorOffset>0.4</hungerRateFactorOffset>
 				<statOffsets>
-					<TStorage>0.5</TStorage>
-					<SexFrequency>0.5</SexFrequency>
-					<ArmorRating_Sharp>0.25</ArmorRating_Sharp>
-					<ArmorRating_Blunt>0.5</ArmorRating_Blunt>
-					<ArmorRating_Heat>0.5</ArmorRating_Heat>
-					<ComfyTemperatureMin>-17</ComfyTemperatureMin>
+					<ResearchSpeed>0.25</ResearchSpeed>
+					<SexFrequency>0.4</SexFrequency>
+					<ArmorRating_Sharp>0.2</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.4</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.45</ArmorRating_Heat>
+					<ComfyTemperatureMin>-14</ComfyTemperatureMin>
 					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.3</VacuumResistance>
 				</statOffsets>
 				<capMods>
 					<li>
 						<capacity>Moving</capacity>
-						<offset>-0.05</offset>
+						<offset>-0.03</offset>
 					</li>
 				</capMods>
 			</li>
@@ -269,6 +289,18 @@
 				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
 				<baseSeverityPerDay>0.01</baseSeverityPerDay>
 			</li>
+			<li Class="EBSGFramework.HediffCompProperties_TemporarySkillChange">
+				<skillChanges>
+					<li>
+						<skill MayRequire="rjw.sexperience">Sex</skill>
+						<skillChange>1</skillChange>
+					</li>
+					<li>
+						<skill>Social</skill>
+						<skillChange>2</skillChange>
+					</li>
+				</skillChanges>
+     			</li>
 		</comps>
 		<stages>
 			<li>
@@ -281,7 +313,7 @@
 					<ArmorRating_Sharp>0.15</ArmorRating_Sharp>
 					<ArmorRating_Blunt>0.2</ArmorRating_Blunt>
 					<ArmorRating_Heat>0.3</ArmorRating_Heat>
-					<ComfyTemperatureMin>-8</ComfyTemperatureMin>
+					<ComfyTemperatureMin>-7</ComfyTemperatureMin>
 					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.1</VacuumResistance>
 				</statOffsets>
 				<capMods>
@@ -321,7 +353,7 @@
 					<ArmorRating_Sharp>0.25</ArmorRating_Sharp>
 					<ArmorRating_Blunt>0.4</ArmorRating_Blunt>
 					<ArmorRating_Heat>0.5</ArmorRating_Heat>
-					<ComfyTemperatureMin>-14</ComfyTemperatureMin>
+					<ComfyTemperatureMin>-15</ComfyTemperatureMin>
 					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.3</VacuumResistance>
 				</statOffsets>
 				<capMods>
@@ -349,6 +381,18 @@
 				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
 				<baseSeverityPerDay>0.01</baseSeverityPerDay>
 			</li>
+			<li Class="EBSGFramework.HediffCompProperties_TemporarySkillChange">
+				<skillChanges>
+					<li>
+						<skill>Medicine</skill>
+						<skillChange>1</skillChange>
+					</li>
+					<li>
+						<skill>Melee</skill>
+						<skillChange>1</skillChange>
+					</li>
+				</skillChanges>
+     			</li>
 		</comps>
 		<stages>
 			<li>
@@ -430,6 +474,18 @@
 				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
 				<baseSeverityPerDay>0.01</baseSeverityPerDay>
 			</li>
+			<li Class="EBSGFramework.HediffCompProperties_TemporarySkillChange">
+				<skillChanges>
+					<li>
+						<skill>Melee</skill>
+						<skillChange>1</skillChange>
+					</li>
+					<li>
+						<skill>Social</skill>
+						<skillChange>1</skillChange>
+					</li>
+				</skillChanges>
+     			</li>
 		</comps>
 		<stages>
 			<li>
@@ -493,6 +549,14 @@
 				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
 				<baseSeverityPerDay>0.01</baseSeverityPerDay>
 			</li>
+			<li Class="EBSGFramework.HediffCompProperties_TemporarySkillChange">
+				<skillChanges>
+					<li>
+						<skill>Melee</skill>
+						<skillChange>2</skillChange>
+					</li>
+				</skillChanges>
+     			</li>
 		</comps>
 		<stages>
 			<li>
@@ -509,12 +573,6 @@
 					<ComfyTemperatureMin>-6</ComfyTemperatureMin>
 					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.1</VacuumResistance>
 				</statOffsets>
-				<capMods>
-					<li>
-						<capacity>Moving</capacity>
-						<offset>-0.01</offset>
-					</li>
-				</capMods>
 			</li>
 			<li>
 				<minSeverity>0.2</minSeverity>
@@ -533,7 +591,7 @@
 				<capMods>
 					<li>
 						<capacity>Moving</capacity>
-						<offset>-0.02</offset>
+						<offset>-0.01</offset>
 					</li>
 				</capMods>
 			</li>
@@ -554,7 +612,7 @@
 				<capMods>
 					<li>
 						<capacity>Moving</capacity>
-						<offset>-0.03</offset>
+						<offset>-0.02</offset>
 					</li>
 				</capMods>
 			</li>
@@ -574,6 +632,15 @@
 				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
 				<baseSeverityPerDay>0.01</baseSeverityPerDay>
 			</li>
+			<li Class="EBSGFramework.HediffCompProperties_TemporarySkillChange">
+				<skillChanges>
+					<li>
+						<skill>Intellectual</skill>
+						<skillChange>-2</skillChange>
+						<passionChange>-1</passionChange>
+					</li>
+				</skillChanges>
+     			</li>
 		</comps>
 		<stages>
 			<li>
@@ -589,12 +656,6 @@
 					<ComfyTemperatureMin>-5</ComfyTemperatureMin>
 					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.1</VacuumResistance>
 				</statOffsets>
-				<capMods>
-					<li>
-						<capacity>Moving</capacity>
-						<offset>-0.01</offset>
-					</li>
-				</capMods>
 			</li>
 			<li>
 				<minSeverity>0.2</minSeverity>
@@ -612,7 +673,7 @@
 				<capMods>
 					<li>
 						<capacity>Moving</capacity>
-						<offset>-0.02</offset>
+						<offset>-0.01</offset>
 					</li>
 				</capMods>
 			</li>
@@ -632,7 +693,7 @@
 				<capMods>
 					<li>
 						<capacity>Moving</capacity>
-						<offset>-0.03</offset>
+						<offset>-0.02</offset>
 					</li>
 				</capMods>
 			</li>

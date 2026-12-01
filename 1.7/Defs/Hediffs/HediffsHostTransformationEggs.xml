@@ -394,7 +394,7 @@
 		<comps>
 			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
 				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
-				<baseSeverityPerDay>0.15</baseSeverityPerDay>
+				<baseSeverityPerDay>0.1875</baseSeverityPerDay>
 			</li>
 			<li Class="EBSGFramework.HediffCompProperties_CreateOtherHediffs">
 				<hediffSets>
@@ -421,9 +421,9 @@
 			<li>
 				<minSeverity>0.6</minSeverity>
 				<restFallFactor>1.05</restFallFactor>
-				<hungerRateFactorOffset>0.25</hungerRateFactorOffset>
+				<hungerRateFactorOffset>0.15</hungerRateFactorOffset>
 				<statOffsets>
-					<Vulnerability>0.25</Vulnerability>
+					<Vulnerability>0.2</Vulnerability>
 				</statOffsets>
 				<hediffGivers>
 					<li Class="HediffGiver_Random">
@@ -440,10 +440,10 @@
 			<li>
 				<minSeverity>0.9</minSeverity>
 				<restFallFactor>1.1</restFallFactor>
-				<hungerRateFactorOffset>0.35</hungerRateFactorOffset>
+				<hungerRateFactorOffset>0.25</hungerRateFactorOffset>
 				<statOffsets>
-					<Vulnerability>0.35</Vulnerability>
-					<SexFrequency>0.3</SexFrequency>
+					<Vulnerability>0.3</Vulnerability>
+					<SexFrequency>0.2</SexFrequency>
 				</statOffsets>
 				<hediffGivers>
 					<li Class="HediffGiver_Random">
@@ -468,10 +468,10 @@
 			<li>
 				<minSeverity>1.3</minSeverity>
 				<restFallFactor>1.2</restFallFactor>
-				<hungerRateFactorOffset>0.45</hungerRateFactorOffset>
+				<hungerRateFactorOffset>0.35</hungerRateFactorOffset>
 				<statOffsets>
-					<Vulnerability>0.5</Vulnerability>
-					<SexFrequency>0.45</SexFrequency>
+					<Vulnerability>0.4</Vulnerability>
+					<SexFrequency>0.35</SexFrequency>
 				</statOffsets>
 				<hediffGivers>
 					<li Class="HediffGiver_Random">

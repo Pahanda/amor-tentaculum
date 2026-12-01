@@ -1,12 +1,32 @@
 <Defs>
 
+	<ThingDef Name="MakeableDrugHostEggBase" ParentName="DrugBase" Abstract="True">
+		<ingestible>
+			<drugCategory>Medical</drugCategory>
+			<foodType>Processed</foodType>
+			<baseIngestTicks>720</baseIngestTicks>
+			<ingestSound>Recipe_Surgery</ingestSound>
+			<ingestEffectEat>EatVegetarian</ingestEffectEat>
+			<ingestHoldUsesTable>false</ingestHoldUsesTable>
+			<ingestCommandString>Insert {0}</ingestCommandString>
+			<ingestReportString>Inserting {0}.</ingestReportString>
+			<ingestReportStringEat>Inserting {0}.</ingestReportStringEat>
+			<useEatingSpeedStat>false</useEatingSpeedStat>
+		</ingestible>
+		<recipeMaker>
+			<workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+			<workSkill>Intellectual</workSkill>
+			<effectWorking>Cook</effectWorking>
+			<soundWorking>Recipe_CookMeal</soundWorking>
+		</recipeMaker>
+	</ThingDef>
+
 	<!-- Queen-->
 
-	<ThingDef ParentName="MakeableDrugPillBase">
+	<ThingDef ParentName="MakeableDrugHostEggBase">
 		<defName>AmorQueenEgg</defName>
-		<possessionCount>10</possessionCount>
 		<graphicData>
-			<texPath>Things/Items/StartEgg</texPath>
+			<texPath>Things/Items/HostEggFemale</texPath>
 			<graphicClass>Graphic_StackCount</graphicClass>
 			<color>(256,256,256)</color>
 			<drawSize>(1.2, 1.2)</drawSize>
@@ -22,16 +42,6 @@
 			<Mass>0.04</Mass>
 		</statBases>
 		<ingestible>
-			<drugCategory>Medical</drugCategory>
-			<foodType>Processed</foodType>
-			<baseIngestTicks>720</baseIngestTicks>
-			<ingestSound>Recipe_Surgery</ingestSound>
-			<ingestEffectEat>EatVegetarian</ingestEffectEat>
-			<ingestHoldUsesTable>false</ingestHoldUsesTable>
-			<ingestCommandString>Insert {0}</ingestCommandString>
-			<ingestReportString>Inserting {0}.</ingestReportString>
-			<ingestReportStringEat>Inserting {0}.</ingestReportStringEat>
-			<useEatingSpeedStat>false</useEatingSpeedStat>
 			<outcomeDoers>
 				<li Class="AmorTentaculum.IngestionOutcomeDoer_ConditionalGiveHediff">
 					<conditionalSets>
@@ -114,7 +124,6 @@
 		<recipeMaker>
 			<researchPrerequisite>ATCore</researchPrerequisite>
 			<recipeUsers>
-				<li>DrugLab</li>
 				<li>TentacleWorkbench</li>
 			</recipeUsers>
 			<soundWorking>Recipe_Drug</soundWorking>
@@ -136,11 +145,10 @@
 
 	<!-- Baroness-->
 
-	<ThingDef ParentName="MakeableDrugPillBase">
+	<ThingDef ParentName="MakeableDrugHostEggBase">
 		<defName>AmorBaronessEgg</defName>
-		<possessionCount>10</possessionCount>
 		<graphicData>
-			<texPath>Things/Items/StartEgg</texPath>
+			<texPath>Things/Items/HostEggFemale</texPath>
 			<graphicClass>Graphic_StackCount</graphicClass>
 			<color>(256,256,256)</color>
 			<drawSize>(1.2, 1.2)</drawSize>
@@ -156,16 +164,6 @@
 			<Mass>0.04</Mass>
 		</statBases>
 		<ingestible>
-			<drugCategory>Medical</drugCategory>
-			<foodType>Processed</foodType>
-			<baseIngestTicks>720</baseIngestTicks>
-			<ingestSound>Recipe_Surgery</ingestSound>
-			<ingestEffectEat>EatVegetarian</ingestEffectEat>
-			<ingestHoldUsesTable>false</ingestHoldUsesTable>
-			<ingestCommandString>Insert {0}</ingestCommandString>
-			<ingestReportString>Inserting {0}.</ingestReportString>
-			<ingestReportStringEat>Inserting {0}.</ingestReportStringEat>
-			<useEatingSpeedStat>false</useEatingSpeedStat>
 			<outcomeDoers>
 				<li Class="AmorTentaculum.IngestionOutcomeDoer_ConditionalGiveHediff">
 					<conditionalSets>
@@ -269,11 +267,10 @@
 
 	<!-- Governess-->
 
-	<ThingDef ParentName="MakeableDrugPillBase">
+	<ThingDef ParentName="MakeableDrugHostEggBase">
 		<defName>AmorGovernessEgg</defName>
-		<possessionCount>10</possessionCount>
 		<graphicData>
-			<texPath>Things/Items/StartEgg</texPath>
+			<texPath>Things/Items/HostEggFemale</texPath>
 			<graphicClass>Graphic_StackCount</graphicClass>
 			<color>(256,256,256)</color>
 			<drawSize>(1.2, 1.2)</drawSize>
@@ -289,16 +286,6 @@
 			<Mass>0.04</Mass>
 		</statBases>
 		<ingestible>
-			<drugCategory>Medical</drugCategory>
-			<foodType>Processed</foodType>
-			<baseIngestTicks>720</baseIngestTicks>
-			<ingestSound>Recipe_Surgery</ingestSound>
-			<ingestEffectEat>EatVegetarian</ingestEffectEat>
-			<ingestHoldUsesTable>false</ingestHoldUsesTable>
-			<ingestCommandString>Insert {0}</ingestCommandString>
-			<ingestReportString>Inserting {0}.</ingestReportString>
-			<ingestReportStringEat>Inserting {0}.</ingestReportStringEat>
-			<useEatingSpeedStat>false</useEatingSpeedStat>
 			<outcomeDoers>
 				<li Class="AmorTentaculum.IngestionOutcomeDoer_ConditionalGiveHediff">
 					<conditionalSets>
@@ -402,11 +389,10 @@
 
 	<!-- Courtesan-->
 
-	<ThingDef ParentName="MakeableDrugPillBase">
+	<ThingDef ParentName="MakeableDrugHostEggBase">
 		<defName>AmorCourtesanEgg</defName>
-		<possessionCount>10</possessionCount>
 		<graphicData>
-			<texPath>Things/Items/StartEgg</texPath>
+			<texPath>Things/Items/HostEggFemale</texPath>
 			<graphicClass>Graphic_StackCount</graphicClass>
 			<color>(256,256,256)</color>
 			<drawSize>(1.2, 1.2)</drawSize>
@@ -422,16 +408,6 @@
 			<Mass>0.04</Mass>
 		</statBases>
 		<ingestible>
-			<drugCategory>Medical</drugCategory>
-			<foodType>Processed</foodType>
-			<baseIngestTicks>720</baseIngestTicks>
-			<ingestSound>Recipe_Surgery</ingestSound>
-			<ingestEffectEat>EatVegetarian</ingestEffectEat>
-			<ingestHoldUsesTable>false</ingestHoldUsesTable>
-			<ingestCommandString>Insert {0}</ingestCommandString>
-			<ingestReportString>Inserting {0}.</ingestReportString>
-			<ingestReportStringEat>Inserting {0}.</ingestReportStringEat>
-			<useEatingSpeedStat>false</useEatingSpeedStat>
 			<outcomeDoers>
 				<li Class="AmorTentaculum.IngestionOutcomeDoer_ConditionalGiveHediff">
 					<conditionalSets>
@@ -535,11 +511,10 @@
 
 	<!-- Baron-->
 
-	<ThingDef ParentName="MakeableDrugPillBase">
+	<ThingDef ParentName="MakeableDrugHostEggBase">
 		<defName>AmorBaronEgg</defName>
-		<possessionCount>10</possessionCount>
 		<graphicData>
-			<texPath>Things/Items/StartEgg</texPath>
+			<texPath>Things/Items/HostEggMale</texPath>
 			<graphicClass>Graphic_StackCount</graphicClass>
 			<color>(256,256,256)</color>
 			<drawSize>(1.2, 1.2)</drawSize>
@@ -555,16 +530,6 @@
 			<Mass>0.04</Mass>
 		</statBases>
 		<ingestible>
-			<drugCategory>Medical</drugCategory>
-			<foodType>Processed</foodType>
-			<baseIngestTicks>720</baseIngestTicks>
-			<ingestSound>Recipe_Surgery</ingestSound>
-			<ingestEffectEat>EatVegetarian</ingestEffectEat>
-			<ingestHoldUsesTable>false</ingestHoldUsesTable>
-			<ingestCommandString>Insert {0}</ingestCommandString>
-			<ingestReportString>Inserting {0}.</ingestReportString>
-			<ingestReportStringEat>Inserting {0}.</ingestReportStringEat>
-			<useEatingSpeedStat>false</useEatingSpeedStat>
 			<outcomeDoers>
 				<li Class="AmorTentaculum.IngestionOutcomeDoer_ConditionalGiveHediff">
 					<conditionalSets>
@@ -668,11 +633,10 @@
 
 	<!-- Rogue-->
 
-	<ThingDef ParentName="MakeableDrugPillBase">
+	<ThingDef ParentName="MakeableDrugHostEggBase">
 		<defName>AmorRogueEgg</defName>
-		<possessionCount>10</possessionCount>
 		<graphicData>
-			<texPath>Things/Items/StartEgg</texPath>
+			<texPath>Things/Items/HostEggMale</texPath>
 			<graphicClass>Graphic_StackCount</graphicClass>
 			<color>(256,256,256)</color>
 			<drawSize>(1.2, 1.2)</drawSize>
@@ -688,16 +652,6 @@
 			<Mass>0.04</Mass>
 		</statBases>
 		<ingestible>
-			<drugCategory>Medical</drugCategory>
-			<foodType>Processed</foodType>
-			<baseIngestTicks>720</baseIngestTicks>
-			<ingestSound>Recipe_Surgery</ingestSound>
-			<ingestEffectEat>EatVegetarian</ingestEffectEat>
-			<ingestHoldUsesTable>false</ingestHoldUsesTable>
-			<ingestCommandString>Insert {0}</ingestCommandString>
-			<ingestReportString>Inserting {0}.</ingestReportString>
-			<ingestReportStringEat>Inserting {0}.</ingestReportStringEat>
-			<useEatingSpeedStat>false</useEatingSpeedStat>
 			<outcomeDoers>
 				<li Class="AmorTentaculum.IngestionOutcomeDoer_ConditionalGiveHediff">
 					<conditionalSets>
@@ -801,11 +755,10 @@
 
 	<!-- Chevalier-->
 
-	<ThingDef ParentName="MakeableDrugPillBase">
+	<ThingDef ParentName="MakeableDrugHostEggBase">
 		<defName>AmorChevalierEgg</defName>
-		<possessionCount>10</possessionCount>
 		<graphicData>
-			<texPath>Things/Items/StartEgg</texPath>
+			<texPath>Things/Items/HostEggMale</texPath>
 			<graphicClass>Graphic_StackCount</graphicClass>
 			<color>(256,256,256)</color>
 			<drawSize>(1.2, 1.2)</drawSize>
@@ -821,16 +774,6 @@
 			<Mass>0.04</Mass>
 		</statBases>
 		<ingestible>
-			<drugCategory>Medical</drugCategory>
-			<foodType>Processed</foodType>
-			<baseIngestTicks>720</baseIngestTicks>
-			<ingestSound>Recipe_Surgery</ingestSound>
-			<ingestEffectEat>EatVegetarian</ingestEffectEat>
-			<ingestHoldUsesTable>false</ingestHoldUsesTable>
-			<ingestCommandString>Insert {0}</ingestCommandString>
-			<ingestReportString>Inserting {0}.</ingestReportString>
-			<ingestReportStringEat>Inserting {0}.</ingestReportStringEat>
-			<useEatingSpeedStat>false</useEatingSpeedStat>
 			<outcomeDoers>
 				<li Class="AmorTentaculum.IngestionOutcomeDoer_ConditionalGiveHediff">
 					<conditionalSets>
@@ -934,11 +877,10 @@
 
 	<!-- Servant-->
 
-	<ThingDef ParentName="MakeableDrugPillBase">
+	<ThingDef ParentName="MakeableDrugHostEggBase">
 		<defName>AmorServantEgg</defName>
-		<possessionCount>10</possessionCount>
 		<graphicData>
-			<texPath>Things/Items/StartEgg</texPath>
+			<texPath>Things/Items/HostEggMale</texPath>
 			<graphicClass>Graphic_StackCount</graphicClass>
 			<color>(256,256,256)</color>
 			<drawSize>(1.2, 1.2)</drawSize>
@@ -954,16 +896,6 @@
 			<Mass>0.04</Mass>
 		</statBases>
 		<ingestible>
-			<drugCategory>Medical</drugCategory>
-			<foodType>Processed</foodType>
-			<baseIngestTicks>720</baseIngestTicks>
-			<ingestSound>Recipe_Surgery</ingestSound>
-			<ingestEffectEat>EatVegetarian</ingestEffectEat>
-			<ingestHoldUsesTable>false</ingestHoldUsesTable>
-			<ingestCommandString>Insert {0}</ingestCommandString>
-			<ingestReportString>Inserting {0}.</ingestReportString>
-			<ingestReportStringEat>Inserting {0}.</ingestReportStringEat>
-			<useEatingSpeedStat>false</useEatingSpeedStat>
 			<outcomeDoers>
 				<li Class="AmorTentaculum.IngestionOutcomeDoer_ConditionalGiveHediff">
 					<conditionalSets>

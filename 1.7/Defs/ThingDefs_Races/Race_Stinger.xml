@@ -41,7 +41,6 @@
       <leatherDef>TentacleLeather</leatherDef>
       <useMeatFrom>TentacleBroodMother</useMeatFrom>
       <trainability>Intermediate</trainability>
-      <petness>0.05</petness>
       <manhunterOnTameFailChance>0.1</manhunterOnTameFailChance>
       <manhunterOnDamageChance>0.5</manhunterOnDamageChance>
       <nameOnTameChance>1</nameOnTameChance>
