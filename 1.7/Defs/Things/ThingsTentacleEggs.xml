@@ -27,7 +27,7 @@
 			<li>TentacleSquirmer</li>
 		</childrenDefs>
 		<selffertilized>true</selffertilized>
-		<UnFertEggDef>AmorSquirmerEggUnfert</UnFertEggDef>
+		<UnFertEggDef>AmorSquirmerEggFert</UnFertEggDef>
 		<FertEggDef>AmorSquirmerEggFert</FertEggDef>
 	</rjw.HediffDef_InsectEgg>
 

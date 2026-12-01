@@ -117,6 +117,8 @@
     <hasFertility>true</hasFertility>
     <hasPregnancy>false</hasPregnancy>
     <oviPregnancy>true</oviPregnancy>
+    <eggFertilizedDef>AmorSquirmerEggFert</eggFertilizedDef>
+    <eggUnfertilizedDef>AmorSquirmerEggFert</eggUnfertilizedDef>
     <ImplantEggs>true</ImplantEggs>
   </rjw.RaceGroupDef>
 </Defs>
