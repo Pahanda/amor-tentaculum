@@ -103,11 +103,88 @@
 	</GeneDef>
 
 	<GeneDef>
+		<defName>AmorQueenHostSkills</defName>
+		<geneClass>EBSGFramework.Gene_SkillChanging</geneClass>
+		<displayCategory>HiddenTentacleGenes</displayCategory>
+		<displayOrderInCategory>0.2</displayOrderInCategory>
+		<selectionWeight>0</selectionWeight>
+		<iconPath>UI/Genes/Gene_Queen</iconPath>
+		<exclusionTags>
+			<!--<li>AmorQueenHostSkills</li>-->
+			<li>AmorBaronessHostSkills</li>
+			<li>AmorGovernessHostSkills</li>
+			<li>AmorCourtesanHostSkills</li>
+			<li>AmorBaronHostSkills</li>
+			<li>AmorChevalierHostSkills</li>
+			<li>AmorRogueHostSkills</li>
+			<li>AmorServantHostSkills</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="EBSGFramework.EBSGExtension">
+				<skillChanges>
+					<li>
+						<skill>Animals</skill>
+						<skillChange>1</skillChange>
+					</li>
+					<li>
+						<skill>Artistic</skill>
+						<skillChange>1</skillChange>
+					</li>
+					<li>
+						<skill>Construction</skill>
+						<skillChange>1</skillChange>
+					</li>
+					<li>
+						<skill>Cooking</skill>
+						<skillChange>1</skillChange>
+					</li>
+					<li>
+						<skill>Crafting</skill>
+						<skillChange>1</skillChange>
+					</li>
+					<li>
+						<skill>Medicine</skill>
+						<skillChange>1</skillChange>
+					</li>
+					<li>
+						<skill>Melee</skill>
+						<skillChange>1</skillChange>
+					</li>
+					<li>
+						<skill>Mining</skill>
+						<skillChange>1</skillChange>
+					</li>
+					<li>
+						<skill>Intellectual</skill>
+						<skillChange>1</skillChange>
+					</li>
+					<li>
+						<skill>Plants</skill>
+						<skillChange>1</skillChange>
+					</li>
+					<li>
+						<skill>Sex</skill>
+						<skillChange>1</skillChange>
+					</li>
+					<li>
+						<skill>Shooting</skill>
+						<skillChange>1</skillChange>
+					</li>
+					<li>
+						<skill>Social</skill>
+						<skillChange>1</skillChange>
+					</li>
+				</skillChanges>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+	<GeneDef>
 		<defName>AmorBaronessHostBody</defName>
 		<displayCategory>HiddenTentacleGenes</displayCategory>
 		<geneClass>EBSGFramework.HediffAdder</geneClass>
 		<iconPath>UI/Genes/Gene_Baroness</iconPath>
-		<displayOrderInCategory>0.1</displayOrderInCategory>
+		<displayOrderInCategory>1.1</displayOrderInCategory>
 		<selectionWeight>0</selectionWeight>
 		<abilities>
 			<li>TentacleIngest</li>
@@ -170,11 +247,40 @@
 	</GeneDef>
 
 	<GeneDef>
+		<defName>AmorBaronessHostSkills</defName>
+		<geneClass>EBSGFramework.Gene_SkillChanging</geneClass>
+		<displayCategory>HiddenTentacleGenes</displayCategory>
+		<iconPath>UI/Genes/Gene_Baroness</iconPath>
+		<displayOrderInCategory>1.2</displayOrderInCategory>
+		<selectionWeight>0</selectionWeight>
+		<exclusionTags>
+			<li>AmorQueenHostSkills</li>
+			<!--<li>AmorBaronessHostSkills</li>-->
+			<li>AmorGovernessHostSkills</li>
+			<li>AmorCourtesanHostSkills</li>
+			<li>AmorBaronHostSkills</li>
+			<li>AmorChevalierHostSkills</li>
+			<li>AmorRogueHostSkills</li>
+			<li>AmorServantHostSkills</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="EBSGFramework.EBSGExtension">
+				<skillChanges>
+					<li>
+						<skill>Shooting</skill>
+						<skillChange>2</skillChange>
+					</li>
+				</skillChanges>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+	<GeneDef>
 		<defName>AmorGovernessHostBody</defName>
 		<displayCategory>HiddenTentacleGenes</displayCategory>
 		<geneClass>EBSGFramework.HediffAdder</geneClass>
 		<iconPath>UI/Genes/Gene_Governess</iconPath>
-		<displayOrderInCategory>0.1</displayOrderInCategory>
+		<displayOrderInCategory>2.1</displayOrderInCategory>
 		<selectionWeight>0</selectionWeight>
 		<abilities>
 			<li>TentacleIngest</li>
@@ -237,11 +343,44 @@
 	</GeneDef>
 
 	<GeneDef>
+		<defName>AmorGovernessHostSkills</defName>
+		<geneClass>EBSGFramework.Gene_SkillChanging</geneClass>
+		<displayCategory>HiddenTentacleGenes</displayCategory>
+		<displayOrderInCategory>2.2</displayOrderInCategory>
+		<selectionWeight>0</selectionWeight>
+		<iconPath>UI/Genes/Gene_Governess</iconPath>
+		<exclusionTags>
+			<li>AmorQueenHostSkills</li>
+			<li>AmorBaronessHostSkills</li>
+			<!--<li>AmorGovernessHostSkills</li>-->
+			<li>AmorCourtesanHostSkills</li>
+			<li>AmorBaronHostSkills</li>
+			<li>AmorChevalierHostSkills</li>
+			<li>AmorRogueHostSkills</li>
+			<li>AmorServantHostSkills</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="EBSGFramework.EBSGExtension">
+				<skillChanges>
+					<li>
+						<skill>Intellectual</skill>
+						<skillChange>1</skillChange>
+					</li>
+					<li>
+						<skill>Social</skill>
+						<skillChange>1</skillChange>
+					</li>
+				</skillChanges>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+	<GeneDef>
 		<defName>AmorCourtesanHostBody</defName>
 		<displayCategory>HiddenTentacleGenes</displayCategory>
 		<geneClass>EBSGFramework.HediffAdder</geneClass>
 		<iconPath>UI/Genes/Gene_Courtesan</iconPath>
-		<displayOrderInCategory>0.1</displayOrderInCategory>
+		<displayOrderInCategory>3.1</displayOrderInCategory>
 		<selectionWeight>0</selectionWeight>
 		<abilities>
 			<li>TentacleIngest</li>
@@ -305,6 +444,39 @@
 		</modExtensions>
 	</GeneDef>
 
+	<GeneDef>
+		<defName>AmorCourtesanHostSkills</defName>
+		<geneClass>EBSGFramework.Gene_SkillChanging</geneClass>
+		<displayCategory>HiddenTentacleGenes</displayCategory>
+		<displayOrderInCategory>3.2</displayOrderInCategory>
+		<selectionWeight>0</selectionWeight>
+		<iconPath>UI/Genes/Gene_Courtesan</iconPath>
+		<exclusionTags>
+			<li>AmorQueenHostSkills</li>
+			<li>AmorBaronessHostSkills</li>
+			<li>AmorGovernessHostSkills</li>
+			<!--<li>AmorCourtesanHostSkills</li>-->
+			<li>AmorBaronHostSkills</li>
+			<li>AmorChevalierHostSkills</li>
+			<li>AmorRogueHostSkills</li>
+			<li>AmorServantHostSkills</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="EBSGFramework.EBSGExtension">
+				<skillChanges>
+					<li>
+						<skill>Sex</skill>
+						<skillChange>1</skillChange>
+					</li>
+					<li>
+						<skill>Social</skill>
+						<skillChange>2</skillChange>
+					</li>
+				</skillChanges>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
 	<!-- Male Hosts-->
 
 	<GeneDef ParentName="GeneGenitalTypeBase">
@@ -328,7 +500,7 @@
 		<displayCategory>HiddenTentacleGenes</displayCategory>
 		<geneClass>EBSGFramework.HediffAdder</geneClass>
 		<iconPath>UI/Genes/Gene_Baron</iconPath>
-		<displayOrderInCategory>0.1</displayOrderInCategory>
+		<displayOrderInCategory>10.1</displayOrderInCategory>
 		<selectionWeight>0</selectionWeight>
 		<abilities>
 			<li>TentacleIngest</li>
@@ -377,11 +549,44 @@
 	</GeneDef>
 
 	<GeneDef>
+		<defName>AmorBaronHostSkills</defName>
+		<geneClass>EBSGFramework.Gene_SkillChanging</geneClass>
+		<displayCategory>HiddenTentacleGenes</displayCategory>
+		<displayOrderInCategory>10.2</displayOrderInCategory>
+		<selectionWeight>0</selectionWeight>
+		<iconPath>UI/Genes/Gene_Baron</iconPath>
+		<exclusionTags>
+			<li>AmorQueenHostSkills</li>
+			<li>AmorBaronessHostSkills</li>
+			<li>AmorGovernessHostSkills</li>
+			<li>AmorCourtesanHostSkills</li>
+			<!--<li>AmorBaronHostSkills</li>-->
+			<li>AmorChevalierHostSkills</li>
+			<li>AmorRogueHostSkills</li>
+			<li>AmorServantHostSkills</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="EBSGFramework.EBSGExtension">
+				<skillChanges>
+					<li>
+						<skill>Medicine</skill>
+						<skillChange>1</skillChange>
+					</li>
+					<li>
+						<skill>Melee</skill>
+						<skillChange>1</skillChange>
+					</li>
+				</skillChanges>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+	<GeneDef>
 		<defName>AmorRogueHostBody</defName>
 		<displayCategory>HiddenTentacleGenes</displayCategory>
 		<geneClass>EBSGFramework.HediffAdder</geneClass>
 		<iconPath>UI/Genes/Gene_Rogue</iconPath>
-		<displayOrderInCategory>0.1</displayOrderInCategory>
+		<displayOrderInCategory>11.1</displayOrderInCategory>
 		<selectionWeight>0</selectionWeight>
 		<abilities>
 			<li>TentacleIngest</li>
@@ -430,11 +635,44 @@
 	</GeneDef>
 
 	<GeneDef>
+		<defName>AmorRogueHostSkills</defName>
+		<geneClass>EBSGFramework.Gene_SkillChanging</geneClass>
+		<displayCategory>HiddenTentacleGenes</displayCategory>
+		<displayOrderInCategory>11.2</displayOrderInCategory>
+		<selectionWeight>0</selectionWeight>
+		<iconPath>UI/Genes/Gene_Rogue</iconPath>
+		<exclusionTags>
+			<li>AmorQueenHostSkills</li>
+			<li>AmorBaronessHostSkills</li>
+			<li>AmorGovernessHostSkills</li>
+			<li>AmorCourtesanHostSkills</li>
+			<li>AmorBaronHostSkills</li>
+			<li>AmorChevalierHostSkills</li>
+			<!--<li>AmorRogueHostSkills</li>-->
+			<li>AmorServantHostSkills</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="EBSGFramework.EBSGExtension">
+				<skillChanges>
+					<li>
+						<skill>Melee</skill>
+						<skillChange>1</skillChange>
+					</li>
+					<li>
+						<skill>Social</skill>
+						<skillChange>1</skillChange>
+					</li>
+				</skillChanges>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+	<GeneDef>
 		<defName>AmorChevalierHostBody</defName>
 		<displayCategory>HiddenTentacleGenes</displayCategory>
 		<geneClass>EBSGFramework.HediffAdder</geneClass>
 		<iconPath>UI/Genes/Gene_Chevalier</iconPath>
-		<displayOrderInCategory>0.1</displayOrderInCategory>
+		<displayOrderInCategory>12.1</displayOrderInCategory>
 		<selectionWeight>0</selectionWeight>
 		<abilities>
 			<li>TentacleIngest</li>
@@ -483,11 +721,40 @@
 	</GeneDef>
 
 	<GeneDef>
+		<defName>AmorChevalierHostSkills</defName>
+		<geneClass>EBSGFramework.Gene_SkillChanging</geneClass>
+		<displayCategory>HiddenTentacleGenes</displayCategory>
+		<displayOrderInCategory>12.2</displayOrderInCategory>
+		<selectionWeight>0</selectionWeight>
+		<iconPath>UI/Genes/Gene_Chevalier</iconPath>
+		<exclusionTags>
+			<li>AmorQueenHostSkills</li>
+			<li>AmorBaronessHostSkills</li>
+			<li>AmorGovernessHostSkills</li>
+			<li>AmorCourtesanHostSkills</li>
+			<li>AmorBaronHostSkills</li>
+			<!--<li>AmorChevalierHostSkills</li>-->
+			<li>AmorRogueHostSkills</li>
+			<li>AmorServantHostSkills</li>
+		</exclusionTags>
+		<modExtensions>
+			<li Class="EBSGFramework.EBSGExtension">
+				<skillChanges>
+					<li>
+						<skill>Melee</skill>
+						<skillChange>2</skillChange>
+					</li>
+				</skillChanges>
+			</li>
+		</modExtensions>
+	</GeneDef>
+
+	<GeneDef>
 		<defName>AmorServantHostBody</defName>
 		<displayCategory>HiddenTentacleGenes</displayCategory>
 		<geneClass>EBSGFramework.HediffAdder</geneClass>
 		<iconPath>UI/Genes/Gene_Servant</iconPath>
-		<displayOrderInCategory>0.1</displayOrderInCategory>
+		<displayOrderInCategory>13.1</displayOrderInCategory>
 		<selectionWeight>0</selectionWeight>
 		<abilities>
 			<li>TentacleIngest</li>
@@ -535,4 +802,34 @@
 		</modExtensions>
 	</GeneDef>
 
+	<GeneDef>
+		<defName>AmorServantHostSkills</defName>
+		<geneClass>EBSGFramework.Gene_SkillChanging</geneClass>
+		<displayCategory>HiddenTentacleGenes</displayCategory>
+		<displayOrderInCategory>13.2</displayOrderInCategory>
+		<selectionWeight>0</selectionWeight>
+		<iconPath>UI/Genes/Gene_Servant</iconPath>
+		<exclusionTags>
+			<li>AmorQueenHostSkills</li>
+			<li>AmorBaronessHostSkills</li>
+			<li>AmorGovernessHostSkills</li>
+			<li>AmorCourtesanHostSkills</li>
+			<li>AmorBaronHostSkills</li>
+			<li>AmorChevalierHostSkills</li>
+			<li>AmorRogueHostSkills</li>
+			<!--<li>AmorServantHostSkills</li>-->
+		</exclusionTags>
+		<modExtensions>
+			<li Class="EBSGFramework.EBSGExtension">
+				<skillChanges>
+					<li>
+						<skill>Intellectual</skill>
+						<skillChange>-2</skillChange>
+						<passionChange>-1</passionChange>
+					</li>
+				</skillChanges>
+			</li>
+		</modExtensions>
+	</GeneDef>
+	
 </Defs>
