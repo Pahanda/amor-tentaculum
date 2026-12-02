@@ -15,7 +15,7 @@ namespace AmorTentaculum
 
         protected override void DoIngestionOutcomeSpecial(Pawn pawn, Thing ingested, int ingestedCount)
         {
-
+            LogHelper.DebugLogMessage("Performing check for ingestion outcome conditional hediff.", "info");
             foreach (HediffSetConditional conditionalSet in conditionalSets)
             {
                 int hediffMatched = 0;
@@ -23,15 +23,12 @@ namespace AmorTentaculum
                 int sexMatched = 0;
                 int sexMatches = conditionalSet.genderConditionals.Count();
 
-                // Log.Message("Checking gender set of size "+sexMatches);
-
                 // Check for sex matches.
                 String pawnSex = rjw.GenderHelper.GetSex(pawn).ToString();
                 foreach (String checkSex in conditionalSet.genderConditionals)
                 {
                     if (checkSex == pawnSex)
                     {
-                        // Log.Message("Match found!");
                         sexMatched++;
                     }
                 }
@@ -56,27 +53,21 @@ namespace AmorTentaculum
                 }
                 if (sexBreakout)
                 {
-                    // Log.Message("Gender flags tripped; moving to next conditional set...");
+                    LogHelper.DebugLogMessage("NOT applying conditional hediff to pawn (reason: tripped gender flags).", "debug");
                     continue;
                 } else
                 {
-                    // Log.Message("Gender flags passed, continuing with this conditional set.");
                 }
-
-                // Log.Message("Checking hediff set of size " + hediffMatches);
-
+                
                 foreach (HediffDef checkHediff in conditionalSet.hediffConditionals)
                 {
                     Hediff matchTest = pawn.health.hediffSet.GetFirstHediffOfDef(checkHediff);
                     if (matchTest != null)
                     {
-                        // Log.Message("Match found!");
                         hediffMatched++;
                     }
                 }
 
-                Log.Message(hediffMatched + " of " + hediffMatches + " hediffs matched.");
-                
                 bool doApply = false;
                 switch (conditionalSet.hediffComparator)
                 {
@@ -108,19 +99,17 @@ namespace AmorTentaculum
                         break;
                 }
 
-                // Log.Message("Preparing hediff...");
-
                 Hediff hediffToApply = HediffMaker.MakeHediff(conditionalSet.hediff, pawn);
-                float effect = ((!(conditionalSet.severity > 0f)) ? conditionalSet.hediff.initialSeverity : conditionalSet.severity);
+                float effect = (!(conditionalSet.severity > 0f)) ? conditionalSet.hediff.initialSeverity : conditionalSet.severity;
                 hediffToApply.Severity = effect;
 
                 if (doApply)
                 {
-                    // Log.Message("Applying hediff to pawn...");
+                    LogHelper.DebugLogMessage("Applying conditional hediff to pawn.", "debug");
                     pawn.health.AddHediff(hediffToApply);
                 } else
                 {
-                    // Log.Message("NOT applying hediff to pawn.");
+                    LogHelper.DebugLogMessage("NOT applying conditional hediff to pawn (reason: tripped hediff flags).", "debug");
                 }
 
             }

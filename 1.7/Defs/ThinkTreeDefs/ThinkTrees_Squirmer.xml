@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<ThinkTreeDef>
+		<defName>AmorSquirmerSacrifice</defName>
+		<insertTag>Animal_PreMain</insertTag>
+		<insertPriority>100</insertPriority>
+
+		<thinkRoot Class="ThinkNode_ConditionalOfPlayerFaction">
+			<subNodes>
+				<li Class="ThinkNode_Tagger">
+					<tagToGive>TrainedAnimalBehavior</tagToGive>
+					<subNodes>
+
+						<li Class="ThinkNode_ChancePerHour_Constant">
+							<mtbHours>1.5</mtbHours>
+							<subNodes>
+
+								<!-- Default behavior - find a Host with available tentacle capacity and crawl inside -->
+								<li Class="AmorTentaculum.JobGiver_SquirmerCrawlInside" />
+							</subNodes>
+						</li>
+
+					</subNodes>
+				</li>
+			</subNodes>
+		</thinkRoot>
+		
+	</ThinkTreeDef>
+</Defs>

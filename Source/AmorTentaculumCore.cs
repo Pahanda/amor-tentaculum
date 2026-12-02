@@ -83,6 +83,16 @@ namespace AmorTentaculum
         /// </summary>
         public static float tentacleEggProductionSpeedFactor = 1.0f;
 
+        /// <summary>
+        /// Enable debug logging to console
+        /// </summary>
+        public static bool enableLogging = false;
+
+        /// <summary>
+        /// Logging level
+        /// </summary>
+        public static int debugLogLevel = 2;
+
         private static Vector2 scrollPosition = Vector2.zero;
         private static float dynamicContentHeight = 100f;
         public static void DoWindowContents(Rect inRect)
@@ -154,9 +164,24 @@ namespace AmorTentaculum
                 "Tentacle Resource Production Speed Factor: {0}x".Translate(tentacleResourceProductionSpeedFactor.ToString("0.00")),
                 tentacleResourceProductionSpeedFactor, 0.25f, 4f, 0.35f,
                "The speed at which Tentacles produce resources.");
+
             listingStandard.GapLine(16f);
 
-            if (listingStandard.ButtonText("Reset Speed Factors"))
+            listingStandard.CheckboxLabeled(
+                "Enable Debug Logging",
+                ref enableLogging,
+                "If enabled, debug messages will be logged to the console. Only enable this if you need to.");
+
+            debugLogLevel = Int32.Parse(listingStandard.TextEntryLabeled(
+                "Min Debug Log Level (0 = Debug, 1 = Info, 2 = Warning, 3 = Error)",
+                debugLogLevel.ToString()
+            ));
+            if (debugLogLevel < 0) debugLogLevel = 0;
+            if (debugLogLevel > 3) debugLogLevel = 3;
+
+            listingStandard.GapLine(16f);
+
+            if (listingStandard.ButtonText("Reset Mod Settings"))
             {
                 hostIncubationSpeedFactor = 1f;
                 geneticRewriteSpeedFactor = 1f;
@@ -165,6 +190,8 @@ namespace AmorTentaculum
                 hostResourceProductionSpeedFactor = 1f;
                 tentacleEggProductionSpeedFactor = 1f;
                 tentacleResourceProductionSpeedFactor = 1f;
+                enableLogging = false;
+                debugLogLevel = 2;
             }
 
 
@@ -184,6 +211,8 @@ namespace AmorTentaculum
             Scribe_Values.Look(ref hostResourceProductionSpeedFactor, "hostResourceProductionSpeedFactor", 1f);
             Scribe_Values.Look(ref tentacleEggProductionSpeedFactor, "tentacleEggProductionSpeedFactor", 1f);
             Scribe_Values.Look(ref tentacleResourceProductionSpeedFactor, "tentacleResourceProductionSpeedFactor", 1f);
+            Scribe_Values.Look(ref enableLogging, "enableLogging", false);
+            Scribe_Values.Look(ref debugLogLevel, "debugLogLevel", 2);
 
             base.ExposeData();
         }
