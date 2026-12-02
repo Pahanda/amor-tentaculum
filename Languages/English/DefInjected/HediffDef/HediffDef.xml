@@ -120,12 +120,12 @@
 	<OrganElasticity.stages.9.label>ludicrous</OrganElasticity.stages.9.label>
 
 	<TentacleStorage.label>tentacle storage</TentacleStorage.label>
-	<TentacleStorage.labelNoun>tentacle</TentacleStorage.labelNoun>
+	<TentacleStorage.labelNoun>storage</TentacleStorage.labelNoun>
 	<TentacleStorage.description>This person is a nothing but a vessel for Amor Tentacles.</TentacleStorage.description>
 
 	<TentacleInfestedAnus.label>stretched rectum</TentacleInfestedAnus.label>
 	<TentacleInfestedAnus.labelNoun>rectum</TentacleInfestedAnus.labelNoun>
-	<TentacleInfestedAnus.description>The growing Amor egg has invaded this part of the Host's body. Their rectum and intestines are being stretched to accommodate larger and more plentiful tentacle insertions. These processes are uncomfortable.</TentacleInfestedAnus.description>
+	<TentacleInfestedAnus.description>A growing Amor tentaculum has invaded this part of the Host's body. The rectum and intestines are being stretched to accommodate larger and more plentiful tentacle insertions. These processes are uncomfortable.</TentacleInfestedAnus.description>
 	<TentacleInfestedAnus.stages.0.label>still narrow</TentacleInfestedAnus.stages.0.label>
 	<TentacleInfestedAnus.stages.1.label>expanding</TentacleInfestedAnus.stages.1.label>
 	<TentacleInfestedAnus.stages.2.label>gaping, painful</TentacleInfestedAnus.stages.2.label>
@@ -134,7 +134,7 @@
 
 	<TentacleInfestedStomach.label>stretched stomach</TentacleInfestedStomach.label>
 	<TentacleInfestedStomach.labelNoun>stomach</TentacleInfestedStomach.labelNoun>
-	<TentacleInfestedStomach.description>The growing Amor egg has invaded this part of the Host's body. Their stomach and throat are being stretched and cleared of acid to provide a better environment for tentacle storage. These processes are uncomfortable.</TentacleInfestedStomach.description>
+	<TentacleInfestedStomach.description>A growing Amor tentaculum has invaded this part of the Host's body. The stomach and throat are being stretched and cleared of acid to provide a better environment for tentacle storage. These processes are uncomfortable.</TentacleInfestedStomach.description>
 	<TentacleInfestedStomach.stages.0.label>still tight</TentacleInfestedStomach.stages.0.label>
 	<TentacleInfestedStomach.stages.1.label>expanding</TentacleInfestedStomach.stages.1.label>
 	<TentacleInfestedStomach.stages.2.label>removing stomach acid</TentacleInfestedStomach.stages.2.label>
@@ -143,7 +143,7 @@
 
 	<TentacleInfestedVagina.label>stretched womb</TentacleInfestedVagina.label>
 	<TentacleInfestedVagina.labelNoun>womb</TentacleInfestedVagina.labelNoun>
-	<TentacleInfestedVagina.description>The growing Amor egg has invaded this part of the Host's body. Their cervix is being forced open to provide better access to their womb, which is also being expanded. These processes are uncomfortable.</TentacleInfestedVagina.description>
+	<TentacleInfestedVagina.description>A growing Amor tentaculum has invaded this part of the Host's body. The cervix is being forced open to provide better access to the womb, which is also being expanded. These processes are uncomfortable.</TentacleInfestedVagina.description>
 	<TentacleInfestedVagina.stages.0.label>slightly stretched</TentacleInfestedVagina.stages.0.label>
 	<TentacleInfestedVagina.stages.1.label>expanding</TentacleInfestedVagina.stages.1.label>
 	<TentacleInfestedVagina.stages.2.label>opening cervix</TentacleInfestedVagina.stages.2.label>
@@ -151,7 +151,7 @@
 	<TentacleInfestedVagina.stages.4.label>spacious, accustomed</TentacleInfestedVagina.stages.4.label>
 
 	<AmorQueenSlimeProduction.label>producing slime</AmorQueenSlimeProduction.label>
-	<AmorQueenSlimeProduction.description>The Amor Queen is leaking slime from her vagina. However disgusting that may seem, the tentacle slime she is producing is an extremely valuable resource, used for many tentacle technologies.</AmorQueenSlimeProduction.description>
+	<AmorQueenSlimeProduction.description>The Amor Queen is leaking slime from her vagina. However disgusting that may seem, the slime she is producing is an extremely valuable resource, used for many tentacle technologies.</AmorQueenSlimeProduction.description>
 
 	<TentacleLimbAnus.label>anal mobility tentacle</TentacleLimbAnus.label>
 	<TentacleLimbAnus.labelNoun>tentacle</TentacleLimbAnus.labelNoun>
@@ -435,7 +435,7 @@
 
 	<AmorGovernessHost.label>Amor Governess</AmorGovernessHost.label>
 	<AmorGovernessHost.labelNoun>Governess</AmorGovernessHost.labelNoun>
-	<AmorGovernessHost.description>The Amor Governess is permanently infested. As she becomes accustomed to the infestation, her body adapts to grow more warm and nurturing.</AmorGovernessHost.description>
+	<AmorGovernessHost.description>The Amor Governess is permanently infested. As she becomes accustomed to the infestation, her body adapts to grow more warm and intelligent.</AmorGovernessHost.description>
 	<AmorGovernessHost.stages.0.label>fresh</AmorGovernessHost.stages.0.label>
 	<AmorGovernessHost.stages.1.label>adapting</AmorGovernessHost.stages.1.label>
 	<AmorGovernessHost.stages.2.label>nurturing</AmorGovernessHost.stages.2.label>

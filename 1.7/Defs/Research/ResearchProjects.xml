@@ -3,6 +3,9 @@
 	<ResearchProjectDef>
 		<defName>ATCore</defName>
 		<tab>AmorTentaculum</tab>
+		<prerequisites>
+			<li>DrugProduction</li>
+		</prerequisites>
 		<baseCost>2000</baseCost>
 		<techLevel>Industrial</techLevel>
 		<researchViewX>0.50</researchViewX>

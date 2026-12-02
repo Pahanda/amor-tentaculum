@@ -8,6 +8,8 @@
     <combatPower>120</combatPower>
     <canArriveManhunter>false</canArriveManhunter>
     <ecoSystemWeight>0.3</ecoSystemWeight>
+    <destroyGearOnDrop>true</destroyGearOnDrop>
+    <canStrip>false</canStrip>
     <weaponMoney>9999~9999</weaponMoney>
     <weaponTags>
       <li>AmorHunter</li>
