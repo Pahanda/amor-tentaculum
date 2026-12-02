@@ -19,6 +19,7 @@
   <ThingDef ParentName="BaseGun">
     <defName>AmorHunterSpitWeapon</defName>
     <label>hunter spit</label>
+    <smeltable>false</smeltable>
     <generateCommonality>0</generateCommonality>
     <tradeability>None</tradeability>
     <smeltable>false</smeltable>
