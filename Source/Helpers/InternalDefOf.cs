@@ -16,6 +16,6 @@ namespace AmorTentaculum
         public static HediffDef TentacleStorage;
         public static HediffDef FullOfTentacles;
 
-        public static JobDef SquirmerCrawlInside;
+        public static AbilityDef AbilityTentacleUnbirth;
     }
 }

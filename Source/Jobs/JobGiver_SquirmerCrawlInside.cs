@@ -12,6 +12,22 @@ namespace AmorTentaculum
         {
             LogHelper.DebugLogMessage("Attempting to find a target for SquirmerCrawlInside job.", "debug");
 
+            // Make sure the pawn has the proper ability.
+            Ability unbirthAbility = new Ability();
+            foreach (Ability tempAbility in pawn.abilities.abilities)
+            {
+                if (tempAbility.def == InternalDefOf.AbilityTentacleUnbirth)
+                {
+                    unbirthAbility = tempAbility;
+                }
+            }
+
+            if (unbirthAbility == null)
+            {
+                LogHelper.DebugLogMessage("Pawn does not have the required ability: AbilityTentacleUnbirth.", "debug");
+                return null;
+            }
+
             // Bail on null maps.
             if (pawn.Map == null)
                 return null;
@@ -52,12 +68,21 @@ namespace AmorTentaculum
                 return null;
             }
 
-            LogHelper.DebugLogMessage("Candidate found, creating job.", "debug");
-            return new Job(InternalDefOf.SquirmerCrawlInside, target)
+            LogHelper.DebugLogMessage("Candidate found, creating ability job.", "debug");
+            Job job = unbirthAbility.GetJob(pawn, target);
+            if (job != null)
             {
-                locomotionUrgency = LocomotionUrgency.Walk,
-                expiryInterval = 3000
-            };
+                LogHelper.DebugLogMessage("Ability CanCast: " + job.ability.CanCast.Accepted, "debug");
+                LogHelper.DebugLogMessage("Ability Casting: " + job.ability.Casting, "debug");
+                LogHelper.DebugLogMessage("CanApplyOn: " + job.ability.CanApplyOn((LocalTargetInfo)target), "debug");
+                return job;
+            }
+            else
+            {
+                LogHelper.DebugLogMessage("Failed to create job for target: " + target.Name.ToStringFull, "debug");
+                return null;
+            }
+            
         }
     }
 }
