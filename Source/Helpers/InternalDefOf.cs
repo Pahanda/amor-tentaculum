@@ -17,5 +17,6 @@ namespace AmorTentaculum
         public static HediffDef FullOfTentacles;
 
         public static AbilityDef AbilityTentacleUnbirth;
+
     }
 }
