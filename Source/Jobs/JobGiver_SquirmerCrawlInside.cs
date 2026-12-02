@@ -12,6 +12,8 @@ namespace AmorTentaculum
         {
             // Make sure the pawn has the proper ability.
             Ability unbirthAbility = new Ability();
+            if (pawn.abilities == null)
+                return null;
             foreach (Ability tempAbility in pawn.abilities.abilities)
             {
                 if (tempAbility.def == InternalDefOf.AbilityTentacleUnbirth)
