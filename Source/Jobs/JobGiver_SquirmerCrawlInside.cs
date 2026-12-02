@@ -1,4 +1,5 @@
-﻿using RimWorld;
+﻿using EBSGFramework;
+using RimWorld;
 using Verse;
 using Verse.AI;
 
@@ -35,22 +36,21 @@ namespace AmorTentaculum
             foreach (Pawn tempPawn in allFactionPawns)
             {
                 // Various conditionals that make for unsuitable candidates.
-                if (tempPawn.NonHumanlikeOrWildMan())
-                    continue;
-                if (tempPawn == pawn)
-                    continue;
-                if (!tempPawn.Position.InHorDistOf(pawn.Position, MaxSeekDistance))
-                    continue;
-                if (pawn.GetRoom(RegionType.Set_Passable) != tempPawn.GetRoom(RegionType.Set_Passable))
-                    continue;
-                if (tempPawn.IsForbidden(pawn))
-                    continue;
-                if (!tempPawn.CanCasuallyInteractNow(false))
-                    continue;
-                if (!tempPawn.health.hediffSet.HasHediff(InternalDefOf.TentacleStorage))
-                    continue;
-                if (tempPawn.health.hediffSet.HasHediff(InternalDefOf.FullOfTentacles))
-                    continue;
+                if (tempPawn.NonHumanlikeOrWildMan()) continue;
+                if (tempPawn == pawn) continue;
+                if (!tempPawn.Position.InHorDistOf(pawn.Position, MaxSeekDistance)) continue;
+                if (pawn.GetRoom(RegionType.Set_Passable) != tempPawn.GetRoom(RegionType.Set_Passable)) continue;
+                if (tempPawn.IsForbidden(pawn)) continue;
+                if (!tempPawn.CanCasuallyInteractNow(false)) continue;
+                if (!tempPawn.health.hediffSet.HasHediff(InternalDefOf.TentacleStorage)) continue;
+                if (tempPawn.health.hediffSet.HasHediff(InternalDefOf.FullOfTentacles)) continue;
+                if (tempPawn.genes == null) continue;
+                else
+                {
+                    ResourceGene resourceGene = tempPawn.genes?.GetFirstGeneOfType<ResourceGene>();
+                    if (resourceGene == null) continue;
+                    if (resourceGene.AmountMissing == 0f) continue;
+                }
                 candidates.Add(tempPawn);
             }
             

@@ -38,6 +38,10 @@
       <HintPath>..\..\..\Assembly-CSharp.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="EBSGFramework">
+      <HintPath>..\..\..\..\..\workshop\content\294100\3112549163\1.7\Assemblies\EBSGFramework.dll</HintPath>
+			<Private>False</Private>
+    </Reference>
     <Reference Include="RJW">
       <HintPath>..\..\rjw\1.6\Assemblies\RJW.dll</HintPath>
 			<Private>False</Private>
