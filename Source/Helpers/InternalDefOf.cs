@@ -18,5 +18,7 @@ namespace AmorTentaculum
 
         public static AbilityDef AbilityTentacleUnbirth;
 
+        public static GeneDef HostTentacleNeed;
+
     }
 }
