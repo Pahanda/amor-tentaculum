@@ -113,7 +113,7 @@ Research Tier: Core
 The strongest of the female host types.  Grows and lays Amor Brood Mother eggs to help the hive reproduce. She also produces Tentacle Slime, which is a key crafting material.  This Host type provides the foundational materials for growing your colony - protect her at all costs!
 
 ### Amor Governess
-Research Tier: Intermediate
+Research Tier: Basic
 
 A female host specialized for research and administrative tasks.
 

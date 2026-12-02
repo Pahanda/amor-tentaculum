@@ -20,8 +20,11 @@
     <defName>AmorHunterSpitWeapon</defName>
     <label>hunter spit</label>
     <smeltable>false</smeltable>
-    <generateCommonality>1</generateCommonality>
+    <generateCommonality>0</generateCommonality>
     <tradeability>None</tradeability>
+    <smeltable>false</smeltable>
+    <relicChance>0</relicChance>
+    <destroyOnDrop>true</destroyOnDrop>
     <graphicData>
       <texPath>Things/Mote/AcidSpray</texPath>
       <graphicClass>Graphic_Single</graphicClass>
