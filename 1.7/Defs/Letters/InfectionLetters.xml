@@ -16,5 +16,27 @@
 		<arriveSound>LetterArrive_BadUrgent</arriveSound>
 		<pauseMode>AnyThreat</pauseMode>
 	</LetterDef>
+
+	<LetterDef ParentName="PositiveEvent">
+		<defName>BroodMotherEggReady</defName>
+		<color>(203,120,227)</color>
+		<flashColor>(203,120,227)</flashColor>
+		<flashInterval>90</flashInterval>
+	</LetterDef>
+
+	<LetterDef ParentName="NegativeEvent">
+		<defName>BroodMotherEggOverdue</defName>
+		<color>(204, 196, 135)</color>
+		<flashColor>(210, 198, 106)</flashColor>
+		<flashInterval>40</flashInterval>
+		<arriveSound>LetterArrive_BadUrgentSmall</arriveSound>
+	</LetterDef>
+
+	<LetterDef ParentName="PositiveEvent">
+		<defName>BroodMotherEggPushing</defName>
+		<color>(203,120,227)</color>
+		<flashColor>(203,120,227)</flashColor>
+		<flashInterval>90</flashInterval>
+	</LetterDef>
 	
 </Defs>

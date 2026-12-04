@@ -13,4 +13,20 @@ namespace AmorTentaculum
         public String genderComparator;
 
     }
+
+    public class MessageSetConditional
+    {
+        public float threshold = -1f;
+        public String thresholdComparator;
+        public bool refire = false;
+        public MessageTypeDef messageType;
+        public LetterDef letterType;
+
+        [MustTranslate]
+        public string message;
+        [MustTranslate]
+        public string letterLabel;
+        [MustTranslate]
+        public string letterText;
+    }
 }

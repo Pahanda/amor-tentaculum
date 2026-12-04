@@ -69,8 +69,8 @@
 	<NymphFilthyMind.stages.1.label>intrusive</NymphFilthyMind.stages.1.label>
 	<NymphFilthyMind.stages.2.label>obsessive</NymphFilthyMind.stages.2.label>
 
-	<NymphSeduction.label>courtesan's kiss</NymphSeduction.label>
-	<NymphSeduction.description>The Courtesan's tentacles have put this persons body into a weakened state.</NymphSeduction.description>
+	<CourtesanSeduction.label>courtesan's kiss</CourtesanSeduction.label>
+	<CourtesanSeduction.description>The Courtesan's tentacles have put this persons body into a weakened state.</CourtesanSeduction.description>
 
 
 	<!-- Brood Egg incubation -->
@@ -78,7 +78,6 @@
 	<BroodMotherIncubationCheck.label>Brood Mother incubation</BroodMotherIncubationCheck.label>
 	<BroodMotherIncubationCheck.labelNoun>incubation</BroodMotherIncubationCheck.labelNoun>
 	<BroodMotherIncubationCheck.description>The rate of incubation is dependend on several factors...</BroodMotherIncubationCheck.description>
-
 
 	<BroodMotherIncubation.label>Brood Mother egg</BroodMotherIncubation.label>
 	<BroodMotherIncubation.labelNoun>an amor brood mother egg</BroodMotherIncubation.labelNoun>
@@ -91,19 +90,27 @@
 	<BroodMotherIncubation.stages.5.label>ready to deliver</BroodMotherIncubation.stages.5.label>
 	<BroodMotherIncubation.stages.6.label>overdue, painful</BroodMotherIncubation.stages.6.label>
 	<BroodMotherIncubation.stages.7.label>overdue, debilitating</BroodMotherIncubation.stages.7.label>
-
+	<BroodMotherIncubation.comps.HediffComp_MessageAtSeverity.messageConditionals.0.letterLabel>{0_labelShort} ready to lay egg</BroodMotherIncubation.comps.HediffComp_MessageAtSeverity.messageConditionals.0.letterLabel>
+	<BroodMotherIncubation.comps.HediffComp_MessageAtSeverity.messageConditionals.0.letterText>{0_labelShort} has finished incubating their Brood Mother egg and is ready to lay it. Use the appropriate Ability to trigger the labor and delivery - but be warned, this will be very debilitating for them!</BroodMotherIncubation.comps.HediffComp_MessageAtSeverity.messageConditionals.0.letterText>
+	<BroodMotherIncubation.comps.HediffComp_MessageAtSeverity.messageConditionals.1.letterLabel>{0_labelShort} needs to lay egg</BroodMotherIncubation.comps.HediffComp_MessageAtSeverity.messageConditionals.1.letterLabel>
+	<BroodMotherIncubation.comps.HediffComp_MessageAtSeverity.messageConditionals.1.letterText>The Brood Mother egg growing inside {0_labelShort} has grown to the point where it must be laid soon, or it may cause debilitating pain to the Queen. If they are not in a position to safely lay the egg, a surgical procedure to abort the egg may be required.</BroodMotherIncubation.comps.HediffComp_MessageAtSeverity.messageConditionals.1.letterText>
+		
 	<AmorBroodMotherEggLabor.label>Laying Egg (dilating)</AmorBroodMotherEggLabor.label>
 	<AmorBroodMotherEggLabor.labelNoun>laying egg</AmorBroodMotherEggLabor.labelNoun>
 	<AmorBroodMotherEggLabor.description>The Amor Queen is preparing to birth an Amor Brood Mother egg. The labor process does not take a fixed amount of time, and the Host will progress through various stages of pain and contractions. Due to the size of the Egg, this will be quite debilitating.</AmorBroodMotherEggLabor.description>
 	<AmorBroodMotherEggLabor.stages.0.label>mild</AmorBroodMotherEggLabor.stages.0.label>
 	<AmorBroodMotherEggLabor.stages.1.label>intense</AmorBroodMotherEggLabor.stages.1.label>
 	<AmorBroodMotherEggLabor.stages.2.label>debilitating</AmorBroodMotherEggLabor.stages.2.label>
-	<AmorBroodMotherEggLabor.comps.HediffComp_RandomizeStageWithInterval.notifyMessage>{PAWN_labelShort}'s labor went from {1} to {2}.</AmorBroodMotherEggLabor.comps.HediffComp_RandomizeStageWithInterval.notifyMessage>
+	<AmorBroodMotherEggLabor.comps.HediffComp_StageRandomizer.notifyMessage>{PAWN_labelShort}'s labor went from {1} to {2}.</AmorBroodMotherEggLabor.comps.HediffComp_StageRandomizer.notifyMessage>
 
 	<AmorBroodMotherEggDelivery.label>Laying Egg (pushing)</AmorBroodMotherEggDelivery.label>
 	<AmorBroodMotherEggDelivery.labelNoun>laying egg</AmorBroodMotherEggDelivery.labelNoun>
 	<AmorBroodMotherEggDelivery.description>The Amor Queen is actively birthing an Amor Brood Mother egg and can do nothing but focus on the delivery. The egg is coming!</AmorBroodMotherEggDelivery.description>
-
+	<AmorBroodMotherEggDelivery.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} pushing out an egg</AmorBroodMotherEggDelivery.comps.HediffComp_MessageAfterTicks.letterLabel>
+	<AmorBroodMotherEggDelivery.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} is at the final stage of labor! Here comes the egg!</AmorBroodMotherEggDelivery.comps.HediffComp_MessageAfterTicks.letterText>
+	
+	
+	
 	<!-- General Host hediffs -->
 
 	<OrganElasticity.label>organ elasticity</OrganElasticity.label>
@@ -173,8 +180,8 @@
 	<TentacleLimbVagina.stages.4.label>powerful</TentacleLimbVagina.stages.4.label>
 	<TentacleLimbVagina.comps.HediffComp_VerbGiver.tools.tentaclespike.label>tentacle spike</TentacleLimbVagina.comps.HediffComp_VerbGiver.tools.tentaclespike.label>
 
-	<NymphSeduction.label>courtesan's kiss</NymphSeduction.label>
-	<NymphSeduction.description>The Courtesan's tentacles have left the pawn weak and incapacitated.</NymphSeduction.description>
+	<CourtesanSeduction.label>courtesan's kiss</CourtesanSeduction.label>
+	<CourtesanSeduction.description>The Courtesan's tentacles have left the pawn weak and incapacitated.</CourtesanSeduction.description>
 
 	<!-- Host incubation failure -->
 
@@ -550,7 +557,7 @@
 	<ParalyticPoison.stages.4.label>paralyzed</ParalyticPoison.stages.4.label>
 
 	<!-- Striker and Stinger attachments -->
-	<AttachedA.description>An Amor Striker has latched onto the victim&apos;s anus. It reduces Moving capacity and causes pain; the Striker will speed up as it gets more horny, increasing the penalizers; will take a small rest at some point before getting into a breeding frenzy. It will mindlessly fuck the host silly until detached or it dies from exhaustion.</AttachedA.description>
+	<AttachedA.description>An Amor Striker has latched onto the victim's anus. It reduces Moving capacity and causes pain; the Striker will speed up as it gets more horny, increasing the penalties; will take a small rest at some point before getting into a breeding frenzy. It will mindlessly fuck the host silly until detached or it dies from exhaustion.</AttachedA.description>
 	<AttachedA.label>Amor Striker on anus</AttachedA.label>
 	<AttachedA.labelNoun>Amor Striker</AttachedA.labelNoun>
 	<AttachedA.stages.0.label>breeding frenzy</AttachedA.stages.0.label>
@@ -559,7 +566,7 @@
 	<AttachedA.stages.3.label>fucking hard</AttachedA.stages.3.label>
 	<AttachedA.stages.4.label>warming up</AttachedA.stages.4.label>
 	<AttachedA.stages.5.label>getting grabbed</AttachedA.stages.5.label>
-	<AttachedM.description>An Amor Striker has latched onto the victim&apos;s face. It reduces Sight and Breathing capacities. The Striker will speed up as it gets more horny, increasing the penalizers; will take a small rest at some point before getting into a breeding frenzy. It will mindlessly fuck the host silly until detached or it dies from exhaustion.</AttachedM.description>
+	<AttachedM.description>An Amor Striker has latched onto the victim's face. It reduces Sight and Breathing capacities. The Striker will speed up as it gets more horny, increasing the penalties; will take a small rest at some point before getting into a breeding frenzy. It will mindlessly fuck the host silly until detached or it dies from exhaustion.</AttachedM.description>
 	<AttachedM.label>Amor Striker on face</AttachedM.label>
 	<AttachedM.labelNoun>Amor Striker</AttachedM.labelNoun>
 	<AttachedM.stages.0.label>breeding frenzy</AttachedM.stages.0.label>
@@ -568,7 +575,7 @@
 	<AttachedM.stages.3.label>fucking hard</AttachedM.stages.3.label>
 	<AttachedM.stages.4.label>warming up</AttachedM.stages.4.label>
 	<AttachedM.stages.5.label>getting grabbed</AttachedM.stages.5.label>
-	<AttachedP.description>An Amor Striker has latched onto the victim&apos;s penis. It reduces Manipulation and Consciousness capacities. The Striker will speed up as it gets more horny, increasing the penalizers; will take a small rest at some point before getting into a breeding frenzy. It will mindlessly fuck the host silly until detached or it dies from exhaustion.</AttachedP.description>
+	<AttachedP.description>An Amor Striker has latched onto the victim's penis. It reduces Manipulation and Consciousness capacities. The Striker will speed up as it gets more horny, increasing the penalties; will take a small rest at some point before getting into a breeding frenzy. It will mindlessly fuck the host silly until detached or it dies from exhaustion.</AttachedP.description>
 	<AttachedP.label>Amor Striker on penis</AttachedP.label>
 	<AttachedP.labelNoun>Amor Striker</AttachedP.labelNoun>
 	<AttachedP.stages.0.label>dying</AttachedP.stages.0.label>
@@ -577,7 +584,7 @@
 	<AttachedP.stages.3.label>fucking hard</AttachedP.stages.3.label>
 	<AttachedP.stages.4.label>warming up</AttachedP.stages.4.label>
 	<AttachedP.stages.5.label>getting grabbed</AttachedP.stages.5.label>
-	<AttachedV.description>An Amor Striker has latched onto the victim&apos;s vagina. It reduces Manipulation and Consciousness capacities. The Striker will speed up as it gets more horny, increasing the penalizers; will take a small rest at some point before getting into a breeding frenzy. It will mindlessly fuck the host silly until detached or it dies from exhaustion.</AttachedV.description>
+	<AttachedV.description>An Amor Striker has latched onto the victim's vagina. It reduces Manipulation and Consciousness capacities. The Striker will speed up as it gets more horny, increasing the penalties; will take a small rest at some point before getting into a breeding frenzy. It will mindlessly fuck the host silly until detached or it dies from exhaustion.</AttachedV.description>
 	<AttachedV.label>Amor Striker on vagina</AttachedV.label>
 	<AttachedV.labelNoun>Amor Striker</AttachedV.labelNoun>
 	<AttachedV.stages.0.label>breeding frenzy</AttachedV.stages.0.label>
@@ -585,7 +592,7 @@
 	<AttachedV.stages.2.label>fucking hard</AttachedV.stages.2.label>
 	<AttachedV.stages.3.label>warming up</AttachedV.stages.3.label>
 	<AttachedV.stages.4.label>getting grabbed</AttachedV.stages.4.label>
-	<StingerThrallAttachment.description>A Stinger has latched onto this pawn&apos;s head, using it's tentacles to fuck their brain and completely take control of them. The pawn feels no pain and is unusually alert, mobile, and dexterous. They will die when the Stinger&apos;s hold ends unless it is surgically removed.</StingerThrallAttachment.description>
+	<StingerThrallAttachment.description>A Stinger has latched onto this pawn's head, using its tentacles to invade their nervous system and take over their free will. The pawn feels no pain and is unusually alert, mobile, and dexterous. They will die when the Stinger's hold ends - unless it is surgically removed.</StingerThrallAttachment.description>
 	<StingerThrallAttachment.label>Stinger Embrace</StingerThrallAttachment.label>
 	<StingerThrallAttachment.labelNoun>Stinger Embrace</StingerThrallAttachment.labelNoun>
 

@@ -279,7 +279,7 @@
 						<hediffDef>AmorBroodMotherEggLabor</hediffDef>
 						<onlyApplyToSelf>true</onlyApplyToSelf>
 						<replaceExisting>false</replaceExisting>
-						<severity>1</severity>
+						<severity>0.001</severity>
 					</li>
 				</hediffsToGive>
 			</li>
@@ -324,7 +324,7 @@
 			<li Class="EBSGFramework.CompProperties_AbilityGiveMultipleHediffs">
 				<hediffsToGive>
 					<li>
-						<hediffDef>NymphSeduction</hediffDef>
+						<hediffDef>CourtesanSeduction</hediffDef>
 						<replaceExisting>true</replaceExisting>
 						<severity>1</severity>
 					</li>
