@@ -13,7 +13,7 @@
 			</li>
 		</stages>
 		<comps>
-        		    <li Class="EBSGFramework.HediffCompProperties_GiveOtherHediffPeriodically">
+      <li Class="EBSGFramework.HediffCompProperties_GiveOtherHediffPeriodically">
 				<hediff>BroodMotherIncubation</hediff>
 				<severity>0.03</severity>
 				<bodyParts>
@@ -115,6 +115,23 @@
 					</li>
 				</abilitiesAtSeverities>
 			</li>
+			<li Class="AmorTentaculum.HediffCompProperties_MessageAtSeverity">
+				<messageConditionals>
+					<li>
+						<threshold>0.9</threshold>
+						<thresholdComparator>gt</thresholdComparator>
+						<refire>false</refire>
+						<letterType>BroodMotherEggReady</letterType>
+					</li>
+					<li>
+						<threshold>1.2</threshold>
+						<thresholdComparator>gt</thresholdComparator>
+						<refire>false</refire>
+						<letterType>BroodMotherEggOverdue</letterType>
+					</li>
+					
+				</messageConditionals>
+			</li>
 		</comps>
 	</HediffDef>
 
@@ -124,7 +141,7 @@
 		<defaultLabelColor>(240,189,234)</defaultLabelColor>
 		<blocksSleeping>true</blocksSleeping>
 		<minSeverity>0</minSeverity>
-		<initialSeverity>1</initialSeverity>
+		<initialSeverity>0.01</initialSeverity>
 		<maxSeverity>1</maxSeverity>
 		<stages>
 			<li>

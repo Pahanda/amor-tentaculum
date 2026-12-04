@@ -77,7 +77,7 @@
 
 	<!-- This hediff is applied to a pawn targeted by the Courtesans SeducingKiss ability. -->
 	<HediffDef>
-		<defName>NymphSeduction</defName>
+		<defName>CourtesanSeduction</defName>
 		<hediffClass>HediffWithComps</hediffClass>
 		<minSeverity>0.01</minSeverity>
 		<maxSeverity>1</maxSeverity>

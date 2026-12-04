@@ -3,9 +3,9 @@
   <!-- Seduction penalty mood thought -->
 
    <ThoughtDef>
-     <defName>NymphSeductionThought</defName>
+     <defName>CourtesanSeductionThought</defName>
      <workerClass>ThoughtWorker_Hediff</workerClass>
-     <hediff>NymphSeduction</hediff>
+     <hediff>CourtesanSeduction</hediff>
      <stackLimit>1</stackLimit>
      <validWhileDespawned>true</validWhileDespawned>
      <stages>
