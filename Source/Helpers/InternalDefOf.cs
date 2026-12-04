@@ -15,6 +15,8 @@ namespace AmorTentaculum
 
         public static HediffDef TentacleStorage;
         public static HediffDef FullOfTentacles;
+        public static HediffDef AmorBroodMotherEggLabor;
+        public static HediffDef AmorBroodMotherEggDelivery;
 
         public static AbilityDef AbilityTentacleUnbirth;
 

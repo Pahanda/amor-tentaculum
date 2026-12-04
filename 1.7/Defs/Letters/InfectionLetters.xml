@@ -31,5 +31,12 @@
 		<flashInterval>40</flashInterval>
 		<arriveSound>LetterArrive_BadUrgentSmall</arriveSound>
 	</LetterDef>
+
+	<LetterDef ParentName="PositiveEvent">
+		<defName>BroodMotherEggPushing</defName>
+		<color>(203,120,227)</color>
+		<flashColor>(203,120,227)</flashColor>
+		<flashInterval>90</flashInterval>
+	</LetterDef>
 	
 </Defs>

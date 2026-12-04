@@ -93,7 +93,7 @@
 	<BroodMotherIncubation.comps.HediffComp_MessageAtSeverity.messageConditionals.0.letterLabel>{0_labelShort} ready to lay egg</BroodMotherIncubation.comps.HediffComp_MessageAtSeverity.messageConditionals.0.letterLabel>
 	<BroodMotherIncubation.comps.HediffComp_MessageAtSeverity.messageConditionals.0.letterText>{0_labelShort} has finished incubating their Brood Mother egg and is ready to lay it. Use the appropriate Ability to trigger the labor and delivery - but be warned, this will be very debilitating for them!</BroodMotherIncubation.comps.HediffComp_MessageAtSeverity.messageConditionals.0.letterText>
 	<BroodMotherIncubation.comps.HediffComp_MessageAtSeverity.messageConditionals.1.letterLabel>{0_labelShort} needs to lay egg</BroodMotherIncubation.comps.HediffComp_MessageAtSeverity.messageConditionals.1.letterLabel>
-	<BroodMotherIncubation.comps.HediffComp_MessageAtSeverity.messageConditionals.1.letterText>The Brood Mother egg growing inside {0_labelShort} has grown to the point where it must be laid soon, or it may cause debiliting pain to the Queen. If they are not in a position to safely lay the egg, a surgical procedure to abort the egg may be required.</BroodMotherIncubation.comps.HediffComp_MessageAtSeverity.messageConditionals.1.letterText>
+	<BroodMotherIncubation.comps.HediffComp_MessageAtSeverity.messageConditionals.1.letterText>The Brood Mother egg growing inside {0_labelShort} has grown to the point where it must be laid soon, or it may cause debilitating pain to the Queen. If they are not in a position to safely lay the egg, a surgical procedure to abort the egg may be required.</BroodMotherIncubation.comps.HediffComp_MessageAtSeverity.messageConditionals.1.letterText>
 		
 	<AmorBroodMotherEggLabor.label>Laying Egg (dilating)</AmorBroodMotherEggLabor.label>
 	<AmorBroodMotherEggLabor.labelNoun>laying egg</AmorBroodMotherEggLabor.labelNoun>
@@ -101,11 +101,15 @@
 	<AmorBroodMotherEggLabor.stages.0.label>mild</AmorBroodMotherEggLabor.stages.0.label>
 	<AmorBroodMotherEggLabor.stages.1.label>intense</AmorBroodMotherEggLabor.stages.1.label>
 	<AmorBroodMotherEggLabor.stages.2.label>debilitating</AmorBroodMotherEggLabor.stages.2.label>
-	<AmorBroodMotherEggLabor.comps.HediffComp_RandomizeStageWithInterval.notifyMessage>{PAWN_labelShort}'s labor went from {1} to {2}.</AmorBroodMotherEggLabor.comps.HediffComp_RandomizeStageWithInterval.notifyMessage>
+	<AmorBroodMotherEggLabor.comps.HediffComp_StageRandomizer.notifyMessage>{PAWN_labelShort}'s labor went from {1} to {2}.</AmorBroodMotherEggLabor.comps.HediffComp_StageRandomizer.notifyMessage>
 
 	<AmorBroodMotherEggDelivery.label>Laying Egg (pushing)</AmorBroodMotherEggDelivery.label>
 	<AmorBroodMotherEggDelivery.labelNoun>laying egg</AmorBroodMotherEggDelivery.labelNoun>
 	<AmorBroodMotherEggDelivery.description>The Amor Queen is actively birthing an Amor Brood Mother egg and can do nothing but focus on the delivery. The egg is coming!</AmorBroodMotherEggDelivery.description>
+	<AmorBroodMotherEggDelivery.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} pushing out an egg</AmorBroodMotherEggDelivery.comps.HediffComp_MessageAfterTicks.letterLabel>
+	<AmorBroodMotherEggDelivery.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} is at the final stage of labor! Here comes the egg!</AmorBroodMotherEggDelivery.comps.HediffComp_MessageAfterTicks.letterText>
+	
+	
 	
 	<!-- General Host hediffs -->
 

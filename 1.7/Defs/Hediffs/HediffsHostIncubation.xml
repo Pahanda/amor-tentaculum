@@ -140,9 +140,6 @@
 		<hediffClass>HediffWithComps</hediffClass>
 		<defaultLabelColor>(240,189,234)</defaultLabelColor>
 		<blocksSleeping>true</blocksSleeping>
-		<minSeverity>0</minSeverity>
-		<initialSeverity>0.01</initialSeverity>
-		<maxSeverity>1</maxSeverity>
 		<stages>
 			<li>
 				<minSeverity>0.01</minSeverity>
@@ -176,11 +173,11 @@
 			</li>
 		</stages>
 		<comps>
-			<li Class="HediffCompProperties_Disappears">
-				<disappearsAfterTicks>7500~35000</disappearsAfterTicks>
+			<li Class="AmorTentaculum.HediffCompProperties_ExpiresAtTickRange">
+				<hediffDurationRange>15000~35000</hediffDurationRange>
 			</li>
-			<li Class="HediffCompProperties_RandomizeStageWithInterval">
-				<ticksToRandomize>5000~15000</ticksToRandomize>
+			<li Class="AmorTentaculum.HediffCompProperties_StageRandomizer">
+				<stageDurationRange>5000~8000</stageDurationRange>
 			</li>
 			<li Class="HediffCompProperties_Effecter">
 				<stateEffecter>LaborEarly</stateEffecter>
@@ -216,8 +213,12 @@
 			</li>
 		</stages>
 		<comps>
-			<li Class="HediffCompProperties_Disappears">
-				<disappearsAfterTicks>5000~8000</disappearsAfterTicks>
+			<li Class="HediffCompProperties_MessageAfterTicks">
+				<ticks>60</ticks>
+				<letterType>BroodMotherEggPushing</letterType>
+			</li>
+			<li Class="AmorTentaculum.HediffCompProperties_ExpiresAtTickRange">
+				<hediffDurationRange>5000~8000</hediffDurationRange>
 			</li>
 			<li Class="HediffCompProperties_Effecter">
 				<stateEffecter>LaborLate</stateEffecter>
@@ -230,6 +231,16 @@
 						</li>
 					</li>
 				</onRemovalThings>
+			</li>
+			<li Class="EBSGFramework.HediffCompProperties_HediffsOnRemoval">
+				<hediffsToGive>
+					<li>
+						<hediffDef>PostpartumExhaustion</hediffDef>
+						<bodyParts>
+							<li>Genitals</li>
+						</bodyParts>
+					</li>
+				</hediffsToGive>
 			</li>
 		</comps>
 	</HediffDef>
