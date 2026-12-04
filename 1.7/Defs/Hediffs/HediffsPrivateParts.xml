@@ -1,18 +1,6 @@
 <Defs>
 
-	<rjw.HediffDef_SexPart Name="RJW_PrivatePartTent" Abstract="True">
-		<defaultBodyPartList />
-		<isBad>false</isBad>
-		<keepOnBodyPartRestoration>true</keepOnBodyPartRestoration>
-		<countsAsAddedPartOrImplant>false</countsAsAddedPartOrImplant>
-		<comps>
-			<li Class="rjw.HediffCompProperties_SexPart" />
-		</comps>
-		<priceImpact>false</priceImpact>
-		<allowMothballIfLowPriorityWorldPawn>true</allowMothballIfLowPriorityWorldPawn>
-	</rjw.HediffDef_SexPart>
-
-	<rjw.HediffDef_SexPart ParentName="RJW_PrivatePartTent" Name="NaturalPrivatePartTent" Abstract="True">
+	<rjw.HediffDef_SexPart ParentName="RJW_PrivatePartBase" Name="NaturalPrivatePartTent" Abstract="True">
 		<hediffClass>rjw.Hediff_NaturalSexPart</hediffClass>
 		<defaultLabelColor>(0.5, 0.8, 0.5)</defaultLabelColor>
 		<comps>
