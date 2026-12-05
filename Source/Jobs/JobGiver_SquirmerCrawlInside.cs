@@ -54,26 +54,34 @@ namespace AmorTentaculum
 
                 ResourceGene resourceGene = tempPawn.genes?.GetFirstGeneOfType<ResourceGene>();
                 if (resourceGene == null) continue;
-                float missing = (float)Math.Round(resourceGene.AmountMissing, 2)*100;
+                float missing = (float)Math.Round(resourceGene.AmountMissing, 2) * 100;
                 LogHelper.DebugLogMessage($"Pawn {tempPawn.Name} has a ResourceGene {resourceGene.def.label} with {missing} amount missing.", "debug");
                 if (missing < 1.05f) continue;
 
                 LogHelper.DebugLogMessage($"Pawn {tempPawn.Name} is a suitable candidate.", "debug");
                 candidates.Add(tempPawn);
             }
-            
+
             LogHelper.DebugLogMessage($"Found {candidates.Count} suitable candidates.", "info");
 
             if (!candidates.TryRandomElement(out target))
                 return null;
 
             LogHelper.DebugLogMessage("Dispatching Squirmer to crawl inside " + target.Name, "info");
-            Job job = unbirthAbility.GetJob(target, null);
-            if (job != null)
-                return job;
-            else
+            try
+            {
+                Job job = unbirthAbility.GetJob(target, null);
+                if (job != null)
+                    return job;
+                else
+                    return null;
+            }
+            catch (Exception ex)
+            {
+                LogHelper.DebugLogMessage($"Error while trying to dispatch job for target {target.Name}: {ex.Message}", "error");
                 return null;
-            
+
+            }
         }
     }
 }
