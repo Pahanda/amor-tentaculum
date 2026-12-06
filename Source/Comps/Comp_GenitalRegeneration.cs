@@ -1,6 +1,7 @@
 ﻿using RimWorld;
 using rjw;
 using rjw.Modules.Interactions;
+using RJW_Genes;
 using System.Collections.Generic;
 using System.ComponentModel.Design;
 using Verse;
@@ -82,10 +83,7 @@ namespace AmorTentaculum
         private void SetAllHealingTicks()
         {
             foreach (RegenerationType type in Enum.GetValues(typeof(RegenerationType)))
-            {
                 SetNextHealingTicks(type);
-            }
-            LogHelper.DebugLogMessage("SetNextHealingTicks: passive=" + timeUntilPassiveRegenTick + ", genital=" + timeUntilGenitalRegenTick + ", limb=" + timeUntilLimbRegenTick + ", organ=" + timeUntilOrganRegenTick, "debug");
         }
 
         private void SetNextHealingTicks(RegenerationType type)
@@ -155,10 +153,12 @@ namespace AmorTentaculum
                         if (missingPart.IsInGroup(InternalDefOf.GenitalsBPG))
                         {
                             isRestoringGenitals = true;
+                            LogHelper.DebugLogMessage("Restoring genitals for pawn " + pawn.LabelShort, "debug");
                         }
                         else if (missingPart.IsInGroup(InternalDefOf.AnusBPG))
                         {
                             isRestoringAnus = true;
+                            LogHelper.DebugLogMessage("Restoring anus for pawn " + pawn.LabelShort, "debug");
                         }
                         else if (missingPart.IsInGroup(InternalDefOf.ChestBPG))
                         {
@@ -170,11 +170,13 @@ namespace AmorTentaculum
                         pawn.health.RestorePart(missingPart);
                         var currentMissingHediffs2 = pawn.health.hediffSet.hediffs.OfType<Hediff_MissingPart>().ToList();
                         var removedMissingPartHediff = currentMissingHediffs.Where(x => !currentMissingHediffs2.Contains(x));
+                        LogHelper.DebugLogMessage("Base body part restored.", "debug");
                         foreach (var missingPartHediff in removedMissingPartHediff)
                         {
                             var regeneratingHediff = HediffMaker.MakeHediff(InternalDefOf.SelfRegenerating, pawn, missingPartHediff.Part);
                             regeneratingHediff.Severity = missingPartHediff.Part.def.GetMaxHealth(pawn) - 1;
                             pawn.health.AddHediff(regeneratingHediff);
+                            LogHelper.DebugLogMessage("Child body part restored.", "debug");
                         }
                         healedOnce = true;
                     } 
@@ -185,35 +187,108 @@ namespace AmorTentaculum
                         if (isRestoringChest)
                         {
                             var chestRestorationHediffs = pawn.health.hediffSet.hediffs.OfType<Hediff_Injury>().Where(x => x.def == InternalDefOf.SelfRegenerating && x.Part.IsInGroup(InternalDefOf.ChestBPG)).ToList();
-                                                        
+
                             if (chestRestorationHediffs.Count() < 1)
                             {
                                 BodyPartRecord chestBPR = Genital_Helper.get_breastsBPR(pawn);
-                                foreach (HediffReapplySet reapply in Props.chestRestoredHediffSet)
-                                {
-                                    Hediff newHediff = HediffMaker.MakeHediff(reapply.hediff, pawn, chestBPR);
-                                    newHediff.Severity = reapply.initialSeverity;
-                                    LogHelper.DebugLogMessage("Creating hediff " + newHediff.Label + " with initial severity " + newHediff.Severity, "debug");
-                                    pawn.health.AddHediff(newHediff);
+                                HediffDef breasts = GenitaliaUtility.GetBreastsForGene(GenitaliaUtility.GetGenitaliaTypeGeneForPawn(pawn));
+                                Hediff newBreasts = HediffMaker.MakeHediff(breasts, pawn, chestBPR);
+                                pawn.health.AddHediff(newBreasts);
+                                LogHelper.DebugLogMessage("Restoring genetic breasts for pawn " + pawn.LabelShort, "debug");
 
+                                if (Props.chestRestoredHediffSet.Count() > 0) {
+                                    foreach (HediffReapplySet reapply in Props.chestRestoredHediffSet)
+                                    {
+                                        Hediff newHediff = HediffMaker.MakeHediff(reapply.hediff, pawn, chestBPR);
+                                        newHediff.Severity = reapply.initialSeverity;
+                                        LogHelper.DebugLogMessage("Creating hediff " + newHediff.Label + " with initial severity " + newHediff.Severity, "debug");
+                                        pawn.health.AddHediff(newHediff);
+
+                                    }
                                 }
+                                healedOnce = true;
                                 isRestoringChest = false;
                             }
                         }
 
                         if (isRestoringAnus)
                         {
+                            var anusRestorationHediffs = pawn.health.hediffSet.hediffs.OfType<Hediff_Injury>().Where(x => x.def == InternalDefOf.SelfRegenerating && x.Part.IsInGroup(InternalDefOf.AnusBPG)).ToList();
 
+                            if (anusRestorationHediffs.Count() < 1)
+                            {
+                                BodyPartRecord anusBPR = Genital_Helper.get_anusBPR(pawn);
+                                HediffDef anus = GenitaliaUtility.GetAnusForGene(GenitaliaUtility.GetGenitaliaTypeGeneForPawn(pawn));
+                                Hediff newAnus = HediffMaker.MakeHediff(anus, pawn, anusBPR);
+                                pawn.health.AddHediff(newAnus);
+                                LogHelper.DebugLogMessage("Restoring genetic anus for pawn " + pawn.LabelShort, "debug");
+
+                                if (Props.anusRestoredHediffSet.Count() > 0)
+                                {
+                                    foreach (HediffReapplySet reapply in Props.anusRestoredHediffSet)
+                                    {
+                                        Hediff newHediff = HediffMaker.MakeHediff(reapply.hediff, pawn, anusBPR);
+                                        newHediff.Severity = reapply.initialSeverity;
+                                        LogHelper.DebugLogMessage("Creating hediff " + newHediff.Label + " with initial severity " + newHediff.Severity, "debug");
+                                        pawn.health.AddHediff(newHediff);
+
+                                    }
+                                }
+                                healedOnce = true;
+                                isRestoringAnus = false;
+                            }
                         }
 
                         if (isRestoringGenitals)
-                        { 
+                        {
+                            var genitalsRestorationHediffs = pawn.health.hediffSet.hediffs.OfType<Hediff_Injury>().Where(x => x.def == InternalDefOf.SelfRegenerating && x.Part.IsInGroup(InternalDefOf.GenitalsBPG)).ToList();
 
+                            if (genitalsRestorationHediffs.Count() < 1)
+                            {
+                                BodyPartRecord genitalsBPR = Genital_Helper.get_genitalsBPR(pawn);
+
+                                // Because RJW's gender detection depends on the presence of the body parts - and they very explicitly
+                                // DO NOT EXIST at this point - we're going to have to guess, based on the vanilla gender.
+
+                                // We'll start by seeing if we can get racial versions from the RJW Genes utility.
+                                HediffDef vagina = GenitaliaUtility.GetVaginaForGene(GenitaliaUtility.GetGenitaliaTypeGeneForPawn(pawn));
+                                HediffDef penis = GenitaliaUtility.GetPenisForGene(GenitaliaUtility.GetGenitaliaTypeGeneForPawn(pawn));
+
+                                if (vagina == null)
+                                {
+                                    LogHelper.DebugLogMessage("Genetic vagina is null");
+                                }
+                                if (penis == null)
+                                {
+                                    LogHelper.DebugLogMessage("Genetic penis is null");
+                                }
+
+                                Hediff newGenitals = HediffMaker.MakeHediff(vagina, pawn, genitalsBPR);
+                                pawn.health.AddHediff(newGenitals);
+                                LogHelper.DebugLogMessage("Restoring genetic genitals (" + vagina.defName + " for pawn " + pawn.LabelShort, "debug");
+
+
+
+
+                                foreach (HediffReapplySet reapply in Props.genitalsRestoredHediffSet)
+                                {
+                                    Hediff newHediff = HediffMaker.MakeHediff(reapply.hediff, pawn, genitalsBPR);
+                                    newHediff.Severity = reapply.initialSeverity;
+                                    LogHelper.DebugLogMessage("Creating hediff " + newHediff.Label + " with initial severity " + newHediff.Severity, "debug");
+                                    pawn.health.AddHediff(newHediff);
+
+                                }
+                                healedOnce = true;
+                                isRestoringGenitals = false;
+                            }
                         }
                     }
 
                     SetNextHealingTicks(RegenerationType.Genital);
                 }
+
+
+
 
 
 

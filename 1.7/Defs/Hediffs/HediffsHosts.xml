@@ -23,33 +23,28 @@
 				<healAmount>1</healAmount>
 				<anusRestoredHediffSet>
 					<li>
-						<hediff>TentacleAnus</hediff>
-						<initialSeverity>1</initialSeverity>
-					</li>
-					<li>
 						<hediff>TentacleLimbAnus</hediff>
 						<initialSeverity>1</initialSeverity>
 					</li>
+					<li>
+						<hediff>TentacleInfestedAnus</hediff>
+						<initialSeverity>0.5</initialSeverity>
+					</li>
 				</anusRestoredHediffSet>
 				<genitalsRestoredHediffSet>
-					<li>
-						<hediff>TentacleVagina</hediff>
-						<initialSeverity>1</initialSeverity>
-					</li>
 					<li>
 						<hediff>TentacleLimbVagina</hediff>
 						<initialSeverity>1</initialSeverity>
 					</li>
 					<li>
 						<hediff>AmorQueenSlimeProduction</hediff>
+						<initialSeverity>0.001</initialSeverity>
+					</li>
+					<li>
+						<hediff>TentacleInfestedVagina</hediff>
+						<initialSeverity>0.5</initialSeverity>
 					</li>
 				</genitalsRestoredHediffSet>
-				<chestRestoredHediffSet>
-					<li>
-						<hediff>TentacleBreasts</hediff>
-						<initialSeverity>1</initialSeverity>
-					</li>
-				</chestRestoredHediffSet>
 			</li>
 		</comps>
 		<stages>
