@@ -21,13 +21,13 @@
 				<minSeverity>0.1</minSeverity>
 				<label>mild</label>
 				<statOffsets>
-					<Vulnerability>0.1</Vulnerability>
-					<SexFrequency>0.2</SexFrequency>
+					<Vulnerability>0.2</Vulnerability>
+					<SexFrequency>0.1</SexFrequency>
 				</statOffsets>
 				<capMods>
 					<li>
 						<capacity>Moving</capacity>
-						<setMax>0.9</setMax>
+						<postFactor>0.95</postFactor>
 					</li>
 					<li>
 						<capacity>Consciousness</capacity>
@@ -40,12 +40,12 @@
 				<label>weakened</label>
 				<statOffsets>
 					<Vulnerability>0.4</Vulnerability>
-					<SexFrequency>0.5</SexFrequency>
+					<SexFrequency>0.3</SexFrequency>
 				</statOffsets>
 				<capMods>
 					<li>
 						<capacity>Moving</capacity>
-						<setMax>0.7</setMax>
+						<postFactor>0.75</postFactor>
 					</li>
 					<li>
 						<capacity>Consciousness</capacity>
@@ -57,13 +57,13 @@
 				<minSeverity>0.55</minSeverity>
 				<label>severely weakened</label>
 				<statOffsets>
-					<Vulnerability>1</Vulnerability>
-					<SexFrequency>1</SexFrequency>
+					<Vulnerability>0.7</Vulnerability>
+					<SexFrequency>0.3</SexFrequency>
 				</statOffsets>
 				<capMods>
 					<li>
 						<capacity>Moving</capacity>
-						<setMax>0.4</setMax>
+						<postFactor>0.55</postFactor>
 					</li>
 					<li>
 						<capacity>Consciousness</capacity>
@@ -75,13 +75,13 @@
 				<minSeverity>0.8</minSeverity>
 				<label>paralyzed</label>
 				<statOffsets>
-					<Vulnerability>2</Vulnerability>
-					<SexFrequency>2</SexFrequency>
+					<Vulnerability>1</Vulnerability>
+					<SexFrequency>0.5</SexFrequency>
 				</statOffsets>
 				<capMods>
 					<li>
 						<capacity>Moving</capacity>
-						<setMax>0.1</setMax>
+						<postFactor>0.2</postFactor>
 					</li>
 					<li>
 						<capacity>Consciousness</capacity>

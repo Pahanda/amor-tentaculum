@@ -123,7 +123,7 @@
 				<Flammability>0</Flammability>
 				<WorkToMake>0.7</WorkToMake>
 				<WorkToBuild>0.7</WorkToBuild>
-				<DoorOpenSpeed>1.4</DoorOpenSpeed>
+				<DoorOpenSpeed>1.2</DoorOpenSpeed>
 			</statFactors>
 			<canSuggestUseDefaultStuff>true</canSuggestUseDefaultStuff>
 		</stuffProps>
