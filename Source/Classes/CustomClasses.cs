@@ -14,6 +14,12 @@ namespace AmorTentaculum
 
     }
 
+    public class HediffReapplySet
+    {
+        public HediffDef hediff;
+        public float initialSeverity = -1f;
+    }
+
     public class MessageSetConditional
     {
         public float threshold = -1f;

@@ -15,6 +15,42 @@
 				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
 				<baseSeverityPerDay>0.01</baseSeverityPerDay>
 			</li>
+			<li Class="AmorTentaculum.HediffCompProperties_SelfRegeneration">
+				<passiveRegenInterval>300~600</passiveRegenInterval>
+				<genitalRegenInterval>300~600</genitalRegenInterval>
+				<limbRegenInterval>300~600</limbRegenInterval>
+				<organRegenInterval>300~600</organRegenInterval>
+				<healAmount>1</healAmount>
+				<anusRestoredHediffSet>
+					<li>
+						<hediff>TentacleAnus</hediff>
+						<initialSeverity>1</initialSeverity>
+					</li>
+					<li>
+						<hediff>TentacleLimbAnus</hediff>
+						<initialSeverity>1</initialSeverity>
+					</li>
+				</anusRestoredHediffSet>
+				<genitalsRestoredHediffSet>
+					<li>
+						<hediff>TentacleVagina</hediff>
+						<initialSeverity>1</initialSeverity>
+					</li>
+					<li>
+						<hediff>TentacleLimbVagina</hediff>
+						<initialSeverity>1</initialSeverity>
+					</li>
+					<li>
+						<hediff>AmorQueenSlimeProduction</hediff>
+					</li>
+				</genitalsRestoredHediffSet>
+				<chestRestoredHediffSet>
+					<li>
+						<hediff>TentacleBreasts</hediff>
+						<initialSeverity>1</initialSeverity>
+					</li>
+				</chestRestoredHediffSet>
+			</li>
 		</comps>
 		<stages>
 			<li>
@@ -702,6 +738,23 @@
 
 	<!-- Miscellaneous-->
 
+	<HediffDef ParentName="InjuryBase">
+		<defName>SelfRegenerating</defName>
+		<isBad>false</isBad>
+		<tendable>false</tendable>
+		<injuryProps>
+			<painPerSeverity>0</painPerSeverity>
+			<canMerge>false</canMerge>
+			<destroyedLabel>Destroyed</destroyedLabel>
+		</injuryProps>
+		<comps>
+			<li Class="HediffCompProperties_SeverityPerDay">
+				<severityPerDay>-4</severityPerDay>
+				<showHoursToRecover>true</showHoursToRecover>
+			</li>
+		</comps>
+	</HediffDef>
+	
 	<HediffDef>
 		<defName>TentacleStorage</defName>
 		<hediffClass>HediffWithComps</hediffClass>

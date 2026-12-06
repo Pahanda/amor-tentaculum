@@ -109,9 +109,10 @@
 	<AmorBroodMotherEggDelivery.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} pushing out an egg</AmorBroodMotherEggDelivery.comps.HediffComp_MessageAfterTicks.letterLabel>
 	<AmorBroodMotherEggDelivery.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} is at the final stage of labor! Here comes the egg!</AmorBroodMotherEggDelivery.comps.HediffComp_MessageAfterTicks.letterText>
 	
-	
-	
 	<!-- General Host hediffs -->
+
+	<SelfRegenerating.label>regenerating</SelfRegenerating.label>
+	<SelfRegenerating.description>Regenerating missing body parts.</SelfRegenerating.description>
 
 	<OrganElasticity.label>organ elasticity</OrganElasticity.label>
 	<OrganElasticity.description>The elasticity of the Host's body is the main factor in determing how many tentacles they can hold. Can be increased by filling the body to the brim with tentacles, at which point the tentacles will further modify the body and stretch it further. Can also be increased with certain implants.\n\nNote that increasing the capacity beyond a certain point will make the host essentially immune to pain, which may not always be a good thing. And there's no going back...</OrganElasticity.description>
