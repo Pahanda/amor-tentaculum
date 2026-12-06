@@ -213,6 +213,7 @@
 					<li>BroodMotherIncubationCheck</li>
 					<li>BroodMotherIncubation</li>
 					<li>AmorBroodMotherEggLabor</li>
+					<li>PostpartumExhaustion</li>
 				</casterHasNoneOfHediffs>
 				<hideGizmo>true</hideGizmo>
 			</li>

@@ -247,11 +247,11 @@
 	<TentacleResinHelmet.label>resin helmet</TentacleResinHelmet.label>
 	<TentacleResinHelmet.description>A slime-coated helmet forged from hard resin. It can reliably protect its wearer from burns and concussions.</TentacleResinHelmet.description>
 	<TentacleWhip.label>tentacle whip</TentacleWhip.label>
-	<TentacleWhip.description>A whip crafted from tentacle resin and soft flesh.  Not particularly strong for raw damage output, but inflicts paralytic poison that builds up after repeated strikes.  Definitely Less-Than-Lethal, but can still kill.</TentacleWhip.description>
+	<TentacleWhip.description>A long coiled tentacle shaped like a whip. While not particularily deadly, its sharp edges are still capable of inflicting serious cuts against lightly armored targets, while simultaneously injecting paralytic poison. This weapon can be used from a distance.</TentacleWhip.description>
 	<ResinSword.label>resin sword</ResinSword.label>
-	<ResinSword.description>A sword forged from hard tentacle resin. Its sharp edge and point have a little more armor penetration than a conventional longsword.</ResinSword.description>
+	<ResinSword.description>A sword forged from hard tentacle resin. The blades unconventional shape makes it effective at punching through armor, but also awkward to wield.</ResinSword.description>
 	<ResinScimitar.label>resin scimitar</ResinScimitar.label>
-	<ResinScimitar.description>A curved blade forged from hard tentacle resin. It is slower and more difficult to craft than the resin sword, but its edge and point penetrate armor more effectively.</ResinScimitar.description>
+	<ResinScimitar.description>A sharp resinous blade of oriental design. Its curved edge allows for fast attacks and long, deep cuts. Slightly less effective against armored targets.</ResinScimitar.description>
 
 	<!-- Stinger -->
 	<Barbs.label>poisoned barbs</Barbs.label>

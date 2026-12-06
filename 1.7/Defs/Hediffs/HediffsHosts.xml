@@ -1053,8 +1053,9 @@
 							<li>Stab</li>
 						</capacities>
 						<armorPenetration>0.5</armorPenetration>
-						<power>22.5</power>
+						<power>20.5</power>
 						<cooldownTime>2</cooldownTime>
+						<chanceFactor>0.8</chanceFactor>
 					</li>
 				</tools>
 			</li>
@@ -1192,6 +1193,7 @@
 						<armorPenetration>0.4</armorPenetration>
 						<power>17.5</power>
 						<cooldownTime>2</cooldownTime>
+						<chanceFactor>0.8</chanceFactor>
 					</li>
 				</tools>
 			</li>

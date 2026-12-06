@@ -11,9 +11,9 @@
 			<li>Resinous</li>
 		</stuffCategories>
 		<statBases>
-			<WorkToBuild>1100</WorkToBuild>
-			<MaxHitPoints>160</MaxHitPoints>
-			<Flammability>1.0</Flammability>
+			<WorkToBuild>1000</WorkToBuild>
+			<MaxHitPoints>180</MaxHitPoints>
+			<Flammability>0</Flammability>
 		</statBases>
 		<leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
 		<selectable>true</selectable>
@@ -31,6 +31,8 @@
 		<drawerType>RealtimeOnly</drawerType>
 		<forceMoveItemsBeforeConstruction>true</forceMoveItemsBeforeConstruction>
 		<building>
+			<unpoweredDoorOpenSpeedFactor>0.2</unpoweredDoorOpenSpeedFactor>
+			<unpoweredDoorCloseSpeedFactor>1</unpoweredDoorCloseSpeedFactor>
 			<isInert>true</isInert>
 			<canPlaceOverWall>true</canPlaceOverWall>
 			<soundDoorOpenPowered>Door_OpenPowered</soundDoorOpenPowered>
@@ -71,8 +73,8 @@
 		<costStuffCount>20</costStuffCount>
 		<designationHotKey>Misc2</designationHotKey>
 		<researchPrerequisites>
+			<li>ATStructBasic</li>
 			<li>Autodoors</li>
-			<li>ATStructUtility</li>
 		</researchPrerequisites>
 		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
 	</ThingDef>
