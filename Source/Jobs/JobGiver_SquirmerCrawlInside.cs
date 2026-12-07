@@ -12,7 +12,7 @@ namespace AmorTentaculum
         protected override Job TryGiveJob(Pawn pawn)
         {
 
-            LogHelper.DebugLogMessage("Entering TryGiveJob for JobGiver_SquirmerCrawlInside", "info");
+            LogHelper.DebugLogMessage("Entering TryGiveJob for JobGiver_SquirmerCrawlInside", "debug");
 
             // Make sure the pawn has the proper ability.
             Ability unbirthAbility = new Ability();

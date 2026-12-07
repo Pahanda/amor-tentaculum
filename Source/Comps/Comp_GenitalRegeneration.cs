@@ -5,6 +5,7 @@ using RJW_Genes;
 using System.Collections.Generic;
 using System.ComponentModel.Design;
 using Verse;
+using static rjw.Dialog_Sexcard;
 
 namespace AmorTentaculum
 {
@@ -183,7 +184,6 @@ namespace AmorTentaculum
                     else
                     {
                         // No genital BPGs to restore, but have we already done one?
-
                         if (isRestoringChest)
                         {
                             var chestRestorationHediffs = pawn.health.hediffSet.hediffs.OfType<Hediff_Injury>().Where(x => x.def == InternalDefOf.SelfRegenerating && x.Part.IsInGroup(InternalDefOf.ChestBPG)).ToList();
@@ -249,48 +249,46 @@ namespace AmorTentaculum
 
                                 // Because RJW's gender detection depends on the presence of the body parts - and they very explicitly
                                 // DO NOT EXIST at this point - we're going to have to guess, based on the vanilla gender.
+                                Gender pawnGender = pawn.gender;
+                                HediffDef genitals = new HediffDef();
 
-                                // We'll start by seeing if we can get racial versions from the RJW Genes utility.
-                                HediffDef vagina = GenitaliaUtility.GetVaginaForGene(GenitaliaUtility.GetGenitaliaTypeGeneForPawn(pawn));
-                                HediffDef penis = GenitaliaUtility.GetPenisForGene(GenitaliaUtility.GetGenitaliaTypeGeneForPawn(pawn));
-
-                                if (vagina == null)
+                                // We'll start by grabbing racial versions from the RJW Genes utility. If there aren't any set, it will
+                                // return generic ones - which is just fine.
+                                if (pawnGender == Gender.Male)
                                 {
-                                    LogHelper.DebugLogMessage("Genetic vagina is null");
-                                }
-                                if (penis == null)
+                                    genitals = GenitaliaUtility.GetPenisForGene(GenitaliaUtility.GetGenitaliaTypeGeneForPawn(pawn));
+                                } else if (pawnGender == Gender.Female)
                                 {
-                                    LogHelper.DebugLogMessage("Genetic penis is null");
-                                }
-
-                                Hediff newGenitals = HediffMaker.MakeHediff(vagina, pawn, genitalsBPR);
-                                pawn.health.AddHediff(newGenitals);
-                                LogHelper.DebugLogMessage("Restoring genetic genitals (" + vagina.defName + " for pawn " + pawn.LabelShort, "debug");
-
-
-
-
-                                foreach (HediffReapplySet reapply in Props.genitalsRestoredHediffSet)
+                                    genitals = GenitaliaUtility.GetVaginaForGene(GenitaliaUtility.GetGenitaliaTypeGeneForPawn(pawn));
+                                } else
                                 {
-                                    Hediff newHediff = HediffMaker.MakeHediff(reapply.hediff, pawn, genitalsBPR);
-                                    newHediff.Severity = reapply.initialSeverity;
-                                    LogHelper.DebugLogMessage("Creating hediff " + newHediff.Label + " with initial severity " + newHediff.Severity, "debug");
-                                    pawn.health.AddHediff(newHediff);
-
+                                    LogHelper.DebugLogMessage("Unable to find gender for pawn " + pawn.LabelShort + "! Genital restoration will not be possible.");
                                 }
-                                healedOnce = true;
-                                isRestoringGenitals = false;
+
+                                if (genitals.defName != null)
+                                {
+                                    Hediff newGenitals = HediffMaker.MakeHediff(genitals, pawn, genitalsBPR);
+                                    pawn.health.AddHediff(newGenitals);
+                                    LogHelper.DebugLogMessage("Restoring genetic genitals (" + genitals.defName + ") for pawn " + pawn.LabelShort, "debug");
+
+                                    if (Props.genitalsRestoredHediffSet.Count() > 0)
+                                    {
+                                        foreach (HediffReapplySet reapply in Props.genitalsRestoredHediffSet)
+                                        {
+                                            Hediff newHediff = HediffMaker.MakeHediff(reapply.hediff, pawn, genitalsBPR);
+                                            newHediff.Severity = reapply.initialSeverity;
+                                            LogHelper.DebugLogMessage("Creating hediff " + newHediff.def.defName + " with initial severity " + newHediff.Severity, "debug");
+                                            pawn.health.AddHediff(newHediff);
+                                        }
+                                    }
+                                    healedOnce = true;
+                                    isRestoringGenitals = false;
+                                }
                             }
                         }
                     }
-
                     SetNextHealingTicks(RegenerationType.Genital);
                 }
-
-
-
-
-
 
             }
 
