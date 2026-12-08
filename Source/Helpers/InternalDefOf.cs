@@ -17,7 +17,6 @@ namespace AmorTentaculum
         public static HediffDef FullOfTentacles;
         public static HediffDef AmorBroodMotherEggLabor;
         public static HediffDef AmorBroodMotherEggDelivery;
-        public static HediffDef SelfRegenerating;
         public static HediffDef TentacleBreasts;
         public static HediffDef TentacleAnus;
         public static HediffDef TentaclePenis;
@@ -33,5 +32,26 @@ namespace AmorTentaculum
         public static BodyPartGroupDef AnusBPG;
         public static BodyPartGroupDef GenitalsBPG;
 
-    }
+        // These are from base Rimworld, but again, we need them.
+        public static BodyPartDef Clavicle;
+        public static BodyPartDef Sternum;
+        public static BodyPartDef Ribcage;
+        public static BodyPartDef Pelvis;
+        public static BodyPartDef Spine;
+        public static BodyPartDef Humerus;
+        public static BodyPartDef Radius;
+        public static BodyPartDef Finger;
+        public static BodyPartDef Femur;
+        public static BodyPartDef Tibia;
+        public static BodyPartDef Foot;
+        public static BodyPartDef Toe;
+        public static BodyPartDef Stomach;
+        public static BodyPartDef Kidney;
+        public static BodyPartDef Liver;
+        public static BodyPartDef Ear;
+        public static BodyPartDef Nose;
+        public static BodyPartDef Jaw;
+        public static BodyPartDef Tongue;
+        public static BodyPartDef Heart;
+    };
 }

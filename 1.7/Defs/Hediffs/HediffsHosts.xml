@@ -17,10 +17,14 @@
 			</li>
 			<li Class="AmorTentaculum.HediffCompProperties_SelfRegeneration">
 				<passiveRegenInterval>300~600</passiveRegenInterval>
-				<genitalRegenInterval>300~600</genitalRegenInterval>
+				<passiveRegenPower>0.5</passiveRegenPower>
+				<genitalsRegenInterval>300~600</genitalsRegenInterval>
+				<genitalsRegenPower>1</genitalsRegenPower>
 				<limbRegenInterval>300~600</limbRegenInterval>
+				<limbRegenPower>1</limbRegenPower>
 				<organRegenInterval>300~600</organRegenInterval>
-				<healAmount>1</healAmount>
+				<organRegenPower>1</organRegenPower>
+			
 				<anusRestoredHediffSet>
 					<li>
 						<hediff>TentacleLimbAnus</hediff>
@@ -732,24 +736,7 @@
 	</HediffDef>
 
 	<!-- Miscellaneous-->
-
-	<HediffDef ParentName="InjuryBase">
-		<defName>SelfRegenerating</defName>
-		<isBad>false</isBad>
-		<tendable>false</tendable>
-		<injuryProps>
-			<painPerSeverity>0</painPerSeverity>
-			<canMerge>false</canMerge>
-			<destroyedLabel>Destroyed</destroyedLabel>
-		</injuryProps>
-		<comps>
-			<li Class="HediffCompProperties_SeverityPerDay">
-				<severityPerDay>-4</severityPerDay>
-				<showHoursToRecover>true</showHoursToRecover>
-			</li>
-		</comps>
-	</HediffDef>
-	
+		
 	<HediffDef>
 		<defName>TentacleStorage</defName>
 		<hediffClass>HediffWithComps</hediffClass>
