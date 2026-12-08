@@ -101,7 +101,7 @@ namespace AmorTentaculum
         public override void CompExposeData()
         {
             base.CompExposeData();
-            Scribe_Values.Look(ref fired, "fired", new List<bool>());
+            Scribe_Collections.Look(ref fired, "fired", LookMode.Value);
         }
 
         private TaggedString GetLetterText(int index)
