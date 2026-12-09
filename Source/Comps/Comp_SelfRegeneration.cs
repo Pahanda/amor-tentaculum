@@ -584,9 +584,20 @@ namespace AmorTentaculum
 
                 if (timeUntilPermanentRegenTick == 0)
                 {
-                    HediffComp_HealPermanentWounds.TryHealRandomPermanentWound(pawn, "regenerating");
+                    // Essentially duplicates healer mech serum (which has some priorities).
+                    // TODO: The underlying code has the ability to exclude certain conditions. We may need to 
+                    // make use of that if our code accidentally heals things it shouldn't be.
+                    if (HealthUtility.TryGetWorstHealthCondition(pawn, out var _, out var _))
+                    {
+                        TaggedString taggedString = HealthUtility.FixWorstHealthCondition(pawn);
+                        if (PawnUtility.ShouldSendNotificationAbout(pawn))
+                        {
+                            LogHelper.DebugLogMessage("Cured worst health condition.", LogHelper.LogLevel.Trace);
+                            Messages.Message(taggedString, pawn, MessageTypeDefOf.PositiveEvent);
+                        }
+                        healedOnce = true;
+                    }
                     SetNextHealingTicks(RegenerationType.Permanent);
-                    healedOnce = true;
                 }
             }
                     
