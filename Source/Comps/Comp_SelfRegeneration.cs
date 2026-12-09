@@ -7,10 +7,84 @@ using Verse;
 namespace AmorTentaculum
 {
 
-    // This is based off of a combination of VRE:Pigskin's Organ Regeneration comp and VPE's Protector's Regrow Limbs comp,
-    // as well as the vanilla (Anomaly) regen for Ghouls. It can handle several different types of regeneration and each part
-    // is configurable. It can also handle adding additional hediffs back once a part is restored as well as doing its best
-    // to guess a pawn's gender and adding RJW Genetically appropriate genitals.  Extremely versatile.
+    /*
+    This is based off of a combination of VRE:Pigskin's Organ Regeneration comp and VPE's Protector's Regrow Limbs comp,
+    as well as the vanilla (Anomaly) regen for Ghouls. It can handle several different types of regeneration and each part
+    is configurable. It can also handle adding additional hediffs back once a part is restored as well as doing its best
+    to guess a pawn's gender and adding RJW Genetically appropriate genitals.  Extremely versatile.
+
+    It provides the following regeneration types:
+      * Passive regeneration to existing wounds (including things like scars and the like).
+      * Genital regeneration (makes best-guess attempt to determine which to re-add for the pawn).
+      * Limb regeneration (includes entire skeletal system).
+      * Organ regeneration (everything but the brain).
+      * Permanent injury restoration (bad back, cataracts, dementia, etc.).
+
+    All of these regen types have configurable intervals at which they tick as well as the healing power for each (except
+    permanent injuries).
+
+    Genital regenerations also have a special struct that allows the modder to add additional hediffs once the genitals 
+    have been restored (at configurable severities).
+
+    Organ regenerations have a similar struct (although organ hediffs can generally use `keepOnBodyPartRestoration` to work around this).
+
+    Here is an example comp implementation attached to a hediff:
+
+    <li Class="AmorTentaculum.HediffCompProperties_SelfRegeneration">
+
+	  <passiveRegenInterval>20000~40000</passiveRegenInterval> <!-- 8 to 16 hours -->
+	  <passiveRegenPower>0.1</passiveRegenPower>
+	  <genitalsRegenInterval>20000~40000</genitalsRegenInterval> <!-- 8 to 16 hours -->
+	  <genitalsRegenPower>0.2</genitalsRegenPower>
+	  <limbRegenInterval>30000~60000</limbRegenInterval> <!-- 12 to 24 hours -->
+	  <limbRegenPower>0.2</limbRegenPower>
+	  <organRegenInterval>30000~60000</organRegenInterval> <!-- 12 to 24 hours -->
+	  <organRegenPower>0.2</organRegenPower>
+	  <permanentRegenInterval>900000~1800000</permanentRegenInterval> <!-- 15 to 30 days -->
+				
+	  <anusRestoredHediffSet>
+		<li>
+		  <hediff>TentacleLimbAnus</hediff>
+		  <initialSeverity>1</initialSeverity>
+		</li>
+		<li>
+		  <hediff>TentacleInfestedAnus</hediff>
+		  <initialSeverity>0.5</initialSeverity>
+		</li>
+	  </anusRestoredHediffSet>
+
+	  <genitalsRestoredHediffSet>
+		<li>
+		  <hediff>TentacleLimbVagina</hediff>
+		  <initialSeverity>1</initialSeverity>
+		</li>
+		<li>
+		  <hediff>AmorQueenSlimeProduction</hediff>
+		  <initialSeverity>0.001</initialSeverity>
+		</li>
+		<li>
+		  <hediff>TentacleInfestedVagina</hediff>
+		  <initialSeverity>0.5</initialSeverity>
+		</li>
+	  </genitalsRestoredHediffSet>
+
+	  <organReapplySets>
+		<li>
+		  <part>Stomach</part>
+		  <reapplySet>
+			<li>
+			  <hediff>TentacleInfestedStomach</hediff>
+			  <initialSeverity>0.5</initialSeverity>
+			</li>
+		  </reapplySet>
+	    </li>
+	  </organReapplySets>
+				
+	</li>
+
+
+    */
+
     public class HediffCompProperties_SelfRegeneration : HediffCompProperties
     {
 
