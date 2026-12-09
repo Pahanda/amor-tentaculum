@@ -585,7 +585,7 @@ namespace AmorTentaculum
                 if (timeUntilPermanentRegenTick == 0)
                 {
                     HediffComp_HealPermanentWounds.TryHealRandomPermanentWound(pawn, "regenerating");
-                    SetNextHealingTicks(RegenerationType.Organ);
+                    SetNextHealingTicks(RegenerationType.Permanent);
                     healedOnce = true;
                 }
             }
