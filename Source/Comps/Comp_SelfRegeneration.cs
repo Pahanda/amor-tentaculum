@@ -1,5 +1,4 @@
 ﻿using EBSGFramework;
-using LudeonTK;
 using RimWorld;
 using rjw;
 using RJW_Genes;
@@ -19,6 +18,7 @@ namespace AmorTentaculum
         public IntRange genitalsRegenInterval = new IntRange(0, 0);
         public IntRange limbRegenInterval = new IntRange(0, 0);
         public IntRange organRegenInterval = new IntRange(0, 0);
+        public IntRange permanentRegenInterval = new IntRange(0, 0);
         public List<HediffReapplySet> chestRestoredHediffSet = new List<HediffReapplySet>();
         public List<HediffReapplySet> anusRestoredHediffSet = new List<HediffReapplySet>();
         public List<HediffReapplySet> genitalsRestoredHediffSet = new List<HediffReapplySet>();
@@ -48,16 +48,13 @@ namespace AmorTentaculum
 
     public class HediffComp_SelfRegeneration : HediffComp
     {
-
-
         protected HediffCompProperties_SelfRegeneration Props => (HediffCompProperties_SelfRegeneration)props;
-
-        public static List<BodyPartDef> validParts = new List<BodyPartDef>(); // { InternalDefOf.Brain, InternalDefOf.Liver , InternalDefOf.Kidney,InternalDefOf.Lung,InternalDefOf.Heart,InternalDefOf.Stomach};
-
+                
         private int timeUntilPassiveRegenTick = -1;
         private int timeUntilGenitalsRegenTick = -1;
         private int timeUntilLimbRegenTick = -1;
         private int timeUntilOrganRegenTick = -1;
+        private int timeUntilPermanentRegenTick = -1;
 
         private bool isRestoringChest = false;
         private bool isRestoringAnus = false;
@@ -69,18 +66,23 @@ namespace AmorTentaculum
             Passive,
             Genital,
             Limb,
-            Organ
+            Organ,
+            Permanent,
         }
 
-        private List<BodyPartDef> coreLimbBPs = new List<BodyPartDef>() { 
+        private List<BodyPartDef> baseLimbBPs = new List<BodyPartDef>() { 
             BodyPartDefOf.Arm, BodyPartDefOf.Hand, BodyPartDefOf.Leg, BodyPartDefOf.Shoulder,
             InternalDefOf.Clavicle, InternalDefOf.Sternum, InternalDefOf.Ribcage, InternalDefOf.Pelvis, InternalDefOf.Spine,
             InternalDefOf.Humerus, InternalDefOf.Radius, InternalDefOf.Finger, InternalDefOf.Femur, InternalDefOf.Tibia,
             InternalDefOf.Foot, InternalDefOf.Toe};
 
-        private List<BodyPartDef> coreOrganBPs = new List<BodyPartDef>() { BodyPartDefOf.Lung, BodyPartDefOf.Eye,
+        private List<BodyPartDef> coreLimbBPs = new List<BodyPartDef>();
+
+        private List<BodyPartDef> baseOrganBPs = new List<BodyPartDef>() { BodyPartDefOf.Lung, BodyPartDefOf.Eye,
             InternalDefOf.Stomach, InternalDefOf.Kidney, InternalDefOf.Liver, InternalDefOf.Ear, InternalDefOf.Nose,
             InternalDefOf.Jaw, InternalDefOf.Tongue, InternalDefOf.Heart};
+
+        private List<BodyPartDef> coreOrganBPs = new List<BodyPartDef>();
 
         public override void CompExposeData()
         {
@@ -89,15 +91,25 @@ namespace AmorTentaculum
             Scribe_Values.Look<int>(ref this.timeUntilGenitalsRegenTick, "timeUntilGenitalsRegenTick", 0, false);
             Scribe_Values.Look<int>(ref this.timeUntilLimbRegenTick, "timeUntilLimbRegenTick", 0, false);
             Scribe_Values.Look<int>(ref this.timeUntilOrganRegenTick, "timeUntilOrganRegenTick", 0, false);
+            Scribe_Values.Look<int>(ref this.timeUntilPermanentRegenTick, "timeUntilPermanentRegenTick", 0, false);
+            // Only save this if we have to.
+            if (restoringOrgan.def != null)
+            {
+                Scribe_BodyParts.Look(ref this.restoringOrgan, "restoringOrgan", new BodyPartRecord());
+            }
         }
 
         public override void CompPostMake()
         {
-            coreLimbBPs.AddRange(Props.additionalLimbParts);
-            coreOrganBPs.AddRange(Props.additionalOrganParts);
+            RebuildCoreBPs();
             SetAllHealingTicks();
         }
 
+        private void RebuildCoreBPs()
+        {
+            coreLimbBPs = Enumerable.Union(baseLimbBPs, Props.additionalLimbParts).ToList();
+            coreOrganBPs = Enumerable.Union(baseOrganBPs, Props.additionalOrganParts).ToList();
+        }
         private void SetAllHealingTicks()
         {
             foreach (RegenerationType type in Enum.GetValues(typeof(RegenerationType)))
@@ -122,6 +134,9 @@ namespace AmorTentaculum
             else if (type == RegenerationType.Organ)
             {
                 timeUntilOrganRegenTick = Props.organRegenInterval == zero ? -1 : Props.organRegenInterval.RandomInRange;
+            } else if (type == RegenerationType.Permanent)
+            {
+                timeUntilPermanentRegenTick = Props.permanentRegenInterval == zero ? -1 : Props.permanentRegenInterval.RandomInRange;
             }
         }
 
@@ -129,12 +144,18 @@ namespace AmorTentaculum
         {
             base.CompPostTick(ref severityAdjustment);
 
+            // This is normal on first load; there's no need to persist this in save files. We have everything
+            // we need to rebuild it (and it's already part of CompPostMake), so just fire it if we have to.
+            if (coreLimbBPs.Count == 0 || coreOrganBPs.Count == 0)
+                RebuildCoreBPs();
+
             Pawn pawn = parent.pawn;
             bool healedOnce = false;
 
             // Passive Healing
             if (timeUntilPassiveRegenTick != -1)
             {
+                
                 timeUntilPassiveRegenTick--;
 
                 if (timeUntilPassiveRegenTick == 0)
@@ -146,7 +167,7 @@ namespace AmorTentaculum
                         {
                             if (injury.def != RimWorld.HediffDefOf.Misc)
                             {
-                                LogHelper.DebugLogMessage($"Passively healing {injury.def} for {Props.passiveRegenPower}...", "debug");
+                                LogHelper.DebugLogMessage($"Passively healing {injury.def} for {Props.passiveRegenPower}...", LogHelper.LogLevel.Trace);
                                 injury.Heal(Props.passiveRegenPower);
                                 pawn.health.hediffSet.Notify_Regenerated(Props.passiveRegenPower);
                                 healedOnce = true;
@@ -165,46 +186,56 @@ namespace AmorTentaculum
 
                 if (timeUntilGenitalsRegenTick == 0)
                 {
-                    
+                    // Start by looking for regeneration-specific injuries to tick down.
+                    var currentInjuries = pawn.health.hediffSet.hediffs.OfType<Hediff_Injury>().Where(x => x.def == RimWorld.HediffDefOf.Misc && (x.sourceBodyPartGroup == InternalDefOf.GenitalsBPG || x.sourceBodyPartGroup == InternalDefOf.ChestBPG || x.sourceBodyPartGroup == InternalDefOf.GenitalsBPG)).ToList();
+                    if (currentInjuries.Count > 0)
+                    {
+                        foreach (Hediff_Injury injury in currentInjuries)
+                        {
+                            float regenAmt = Math.Min(Props.limbRegenPower, injury.Severity);
+                            injury.Heal(regenAmt);
+                            LogHelper.DebugLogMessage($"Ticking genital regeneration injury {injury.def.defName} in part {injury.Part.def.defName} for {regenAmt}.", LogHelper.LogLevel.Trace);
+                            pawn.health.hediffSet.Notify_Regenerated(regenAmt);
+
+                            healedOnce = true;
+                            // Only tick one regeneration at a time. This is for humans.
+                            break;
+                        }
+                    }
+
+                    // If we can restore a genital BPG, do so.
                     var nonMissingParts = pawn.health.hediffSet.GetNotMissingParts().ToList();
                     var missingParts = pawn.def.race.body.AllParts.Where(x => pawn.health.hediffSet.PartIsMissing(x)
                         && nonMissingParts.Contains(x.parent) && !pawn.health.hediffSet.AncestorHasDirectlyAddedParts(x) && (
                         x.IsInGroup(InternalDefOf.AnusBPG) || x.IsInGroup(InternalDefOf.ChestBPG) || x.IsInGroup(InternalDefOf.GenitalsBPG))).ToList();
-                    
-                    // If we can restore a genital BPG, do so.
                     if (missingParts.Any())
                     {
-                        LogHelper.DebugLogMessage("Found " + missingParts.Count + " missing genital parts for pawn " + pawn.LabelShort, "debug");
+                        LogHelper.DebugLogMessage("Found " + missingParts.Count + " missing genital parts for pawn " + pawn.LabelShort, LogHelper.LogLevel.Trace);
+                        // We're only restoring one (at random) at a time.
                         var missingPart = missingParts.RandomElement();
 
                         if (missingPart.IsInGroup(InternalDefOf.GenitalsBPG))
                         {
                             isRestoringGenitals = true;
-                            LogHelper.DebugLogMessage("Restoring genitals for pawn " + pawn.LabelShort, "debug");
+                            LogHelper.DebugLogMessage("Restoring genitals for pawn " + pawn.LabelShort, LogHelper.LogLevel.Trace);
                         }
                         else if (missingPart.IsInGroup(InternalDefOf.AnusBPG))
                         {
                             isRestoringAnus = true;
-                            LogHelper.DebugLogMessage("Restoring anus for pawn " + pawn.LabelShort, "debug");
+                            LogHelper.DebugLogMessage("Restoring anus for pawn " + pawn.LabelShort, LogHelper.LogLevel.Trace);
                         }
                         else if (missingPart.IsInGroup(InternalDefOf.ChestBPG))
                         {
                             isRestoringChest = true;
-                            LogHelper.DebugLogMessage("Restoring chest for pawn " + pawn.LabelShort, "debug");
+                            LogHelper.DebugLogMessage("Restoring chest for pawn " + pawn.LabelShort, LogHelper.LogLevel.Trace);
                         }
 
-                        var currentMissingHediffs = pawn.health.hediffSet.hediffs.OfType<Hediff_MissingPart>().ToList();
                         pawn.health.RestorePart(missingPart);
-                        var currentMissingHediffs2 = pawn.health.hediffSet.hediffs.OfType<Hediff_MissingPart>().ToList();
-                        var removedMissingPartHediff = currentMissingHediffs.Where(x => !currentMissingHediffs2.Contains(x));
-                        foreach (var missingPartHediff in removedMissingPartHediff)
-                        {
-                            Hediff regenHediff = pawn.health.AddHediff(RimWorld.HediffDefOf.Misc, missingPartHediff.Part);
-                            float partHealth = pawn.health.hediffSet.GetPartHealth(missingPartHediff.Part);
-                            regenHediff.Severity = Math.Max(partHealth - 1f, partHealth * 0.9f);
-                            pawn.health.hediffSet.Notify_Regenerated(partHealth - regenHediff.Severity);
-                            LogHelper.DebugLogMessage($"Restoring missing genitals {missingPart.def.defName} for {partHealth - regenHediff.Severity}.", "debug");
-                        }
+                        Hediff regenHediff = pawn.health.AddHediff(RimWorld.HediffDefOf.Misc, missingPart);
+                        float partHealth = pawn.health.hediffSet.GetPartHealth(missingPart);
+                        regenHediff.Severity = Math.Max(partHealth - 1f, partHealth * 0.9f);
+                        pawn.health.hediffSet.Notify_Regenerated(partHealth - regenHediff.Severity);
+                        LogHelper.DebugLogMessage($"Restoring missing genital part {missingPart.def.defName} for {partHealth - regenHediff.Severity}.", LogHelper.LogLevel.Debug);
                         healedOnce = true;
                     } 
                     else
@@ -220,14 +251,14 @@ namespace AmorTentaculum
                                 HediffDef breasts = GenitaliaUtility.GetBreastsForGene(GenitaliaUtility.GetGenitaliaTypeGeneForPawn(pawn));
                                 Hediff newBreasts = HediffMaker.MakeHediff(breasts, pawn, chestBPR);
                                 pawn.health.AddHediff(newBreasts);
-                                LogHelper.DebugLogMessage("Restoring genetic breasts for pawn " + pawn.LabelShort, "debug");
+                                LogHelper.DebugLogMessage("Restoring genetic breasts for pawn " + pawn.LabelShort, LogHelper.LogLevel.Debug);
 
                                 if (Props.chestRestoredHediffSet.Count() > 0) {
                                     foreach (HediffReapplySet reapply in Props.chestRestoredHediffSet)
                                     {
                                         Hediff newHediff = HediffMaker.MakeHediff(reapply.hediff, pawn, chestBPR);
                                         newHediff.Severity = reapply.initialSeverity;
-                                        LogHelper.DebugLogMessage("Creating hediff " + newHediff.Label + " with initial severity " + newHediff.Severity, "debug");
+                                        LogHelper.DebugLogMessage("Creating hediff " + newHediff.def.defName + " with initial severity " + newHediff.Severity, LogHelper.LogLevel.Debug);
                                         pawn.health.AddHediff(newHediff);
 
                                     }
@@ -247,7 +278,7 @@ namespace AmorTentaculum
                                 HediffDef anus = GenitaliaUtility.GetAnusForGene(GenitaliaUtility.GetGenitaliaTypeGeneForPawn(pawn));
                                 Hediff newAnus = HediffMaker.MakeHediff(anus, pawn, anusBPR);
                                 pawn.health.AddHediff(newAnus);
-                                LogHelper.DebugLogMessage("Restoring genetic anus for pawn " + pawn.LabelShort, "debug");
+                                LogHelper.DebugLogMessage("Restoring genetic anus for pawn " + pawn.LabelShort, LogHelper.LogLevel.Debug);
 
                                 if (Props.anusRestoredHediffSet.Count() > 0)
                                 {
@@ -255,7 +286,7 @@ namespace AmorTentaculum
                                     {
                                         Hediff newHediff = HediffMaker.MakeHediff(reapply.hediff, pawn, anusBPR);
                                         newHediff.Severity = reapply.initialSeverity;
-                                        LogHelper.DebugLogMessage("Creating hediff " + newHediff.Label + " with initial severity " + newHediff.Severity, "debug");
+                                        LogHelper.DebugLogMessage("Creating hediff " + newHediff.def.defName + " with initial severity " + newHediff.Severity, LogHelper.LogLevel.Debug);
                                         pawn.health.AddHediff(newHediff);
 
                                     }
@@ -288,14 +319,14 @@ namespace AmorTentaculum
                                     genitals = GenitaliaUtility.GetVaginaForGene(GenitaliaUtility.GetGenitaliaTypeGeneForPawn(pawn));
                                 } else
                                 {
-                                    LogHelper.DebugLogMessage("Unable to find gender for pawn " + pawn.LabelShort + "! Genital restoration will not be possible.");
+                                    LogHelper.DebugLogMessage("Unable to find gender for pawn " + pawn.LabelShort + "! Genital restoration will not be possible.", LogHelper.LogLevel.Warning);
                                 }
 
                                 if (genitals.defName != null)
                                 {
                                     Hediff newGenitals = HediffMaker.MakeHediff(genitals, pawn, genitalsBPR);
                                     pawn.health.AddHediff(newGenitals);
-                                    LogHelper.DebugLogMessage("Restoring genetic genitals (" + genitals.defName + ") for pawn " + pawn.LabelShort, "debug");
+                                    LogHelper.DebugLogMessage("Restoring genetic genitals (" + genitals.defName + ") for pawn " + pawn.LabelShort, LogHelper.LogLevel.Debug);
 
                                     if (Props.genitalsRestoredHediffSet.Count() > 0)
                                     {
@@ -303,7 +334,7 @@ namespace AmorTentaculum
                                         {
                                             Hediff newHediff = HediffMaker.MakeHediff(reapply.hediff, pawn, genitalsBPR);
                                             newHediff.Severity = reapply.initialSeverity;
-                                            LogHelper.DebugLogMessage("Creating hediff " + newHediff.def.defName + " with initial severity " + newHediff.Severity, "debug");
+                                            LogHelper.DebugLogMessage("Creating hediff " + newHediff.def.defName + " with initial severity " + newHediff.Severity, LogHelper.LogLevel.Debug);
                                             pawn.health.AddHediff(newHediff);
                                         }
                                     }
@@ -326,60 +357,56 @@ namespace AmorTentaculum
                 if (timeUntilLimbRegenTick == 0)
                 {
                     // Start by looking for regeneration-specific injuries to tick down.
-                    var currentInjuries = pawn.health.hediffSet.hediffs.OfType<Hediff_Injury>().ToList();
+                    var currentInjuries = pawn.health.hediffSet.hediffs.OfType<Hediff_Injury>().Where(x => x.def == RimWorld.HediffDefOf.Misc && coreLimbBPs.Contains(x.Part.def)).ToList();
                     if (currentInjuries.Count > 0)
                     {
                         foreach (Hediff_Injury injury in currentInjuries)
                         {
-                            if (injury.def == RimWorld.HediffDefOf.Misc)
-                            {
-                                if (coreLimbBPs.Contains(injury.Part.def))
-                                {
-                                    float regenAmt = Math.Min(Props.limbRegenPower, injury.Severity);
-                                    injury.Heal(regenAmt);
-                                    LogHelper.DebugLogMessage($"Healing limb regeneration injury {injury.def.defName} in part {injury.Part.def.defName} for {regenAmt}.", "debug");
-                                    pawn.health.hediffSet.Notify_Regenerated(regenAmt);
+                            float regenAmt = Math.Min(Props.limbRegenPower, injury.Severity);
+                            injury.Heal(regenAmt);
+                            LogHelper.DebugLogMessage($"Ticking limb regeneration injury {injury.def.defName} in part {injury.Part.def.defName} for {regenAmt}.", LogHelper.LogLevel.Trace);
+                            pawn.health.hediffSet.Notify_Regenerated(regenAmt);
 
-                                    healedOnce = true;
-                                    // Only tick one regeneration at a time. This is for humans.
-                                    break;
-                                }
-                            }
+                            healedOnce = true;
+                            // Only tick one regeneration at a time. This is for humans.
+                            break;
                         }
                     }
                     else
                     {
                         // If there's nothing to regenerate, look for missing body parts and filter to limb-specific ones.
-                        var currentMissingParts = pawn.health.hediffSet.hediffs.OfType<Hediff_MissingPart>().ToList();
+                        var currentMissingParts = pawn.health.hediffSet.hediffs.OfType<Hediff_MissingPart>().Where(x => x.def != RimWorld.HediffDefOf.Misc && coreLimbBPs.Contains(x.Part.def)).ToList();
                         if (currentMissingParts.Count > 0)
                         {
-                            foreach (Hediff_MissingPart missingPart in currentMissingParts)
+                            Hediff_MissingPart missingPart = currentMissingParts.RandomElement();
+                            // Make sure there are no missing parent parts.
+                            int i = 0;
+                            while (pawn.health.hediffSet.GetFirstHediffMatchingPart<Hediff_MissingPart>(missingPart.Part.parent) != null ||
+                                pawn.health.hediffSet.GetFirstHediffMatchingPart<Hediff_AddedPart>(missingPart.Part.parent) != null)
                             {
-                                if (coreLimbBPs.Contains(missingPart.Part.def))
+                                // Get a new one?
+                                missingPart = currentMissingParts.RandomElement();
+                                i++;
+                                if (i > currentMissingParts.Count)
                                 {
-                                    // Make sure there are no missing parent parts.
-                                    if (pawn.health.hediffSet.GetFirstHediffMatchingPart<Hediff_MissingPart>(missingPart.Part.parent) == null &&
-                                        pawn.health.hediffSet.GetFirstHediffMatchingPart<Hediff_AddedPart>(missingPart.Part.parent) == null)
-                                    {
-                                        BodyPartRecord part = missingPart.Part;
-                                        pawn.health.RemoveHediff(missingPart);
-                                        Hediff regenHediff = pawn.health.AddHediff(RimWorld.HediffDefOf.Misc, part);
-                                        float partHealth = pawn.health.hediffSet.GetPartHealth(part);
-                                        regenHediff.Severity = Math.Max(partHealth - 1f, partHealth * 0.9f);
-                                        pawn.health.hediffSet.Notify_Regenerated(partHealth - regenHediff.Severity);
-                                        LogHelper.DebugLogMessage($"Restoring missing limb {missingPart.def.defName} in part {missingPart.Part.def.defName} for {partHealth - regenHediff.Severity}.", "debug");
-
-                                        healedOnce = true;
-                                        // Only restore one limb at a time. This isn't for ghouls...
-                                        break;
-                                    }
+                                    LogHelper.DebugLogMessage($"Unable to find random non-orphaned limb after {i} tries.", LogHelper.LogLevel.Warning);
+                                    break;
                                 }
                             }
+
+                            BodyPartRecord part = missingPart.Part;
+                            pawn.health.RemoveHediff(missingPart);
+                            Hediff regenHediff = pawn.health.AddHediff(RimWorld.HediffDefOf.Misc, part);
+                            float partHealth = pawn.health.hediffSet.GetPartHealth(part);
+                            regenHediff.Severity = Math.Max(partHealth - 1f, partHealth * 0.9f);
+                            pawn.health.hediffSet.Notify_Regenerated(partHealth - regenHediff.Severity);
+                            LogHelper.DebugLogMessage($"Restoring missing limb {missingPart.def.defName} in part {missingPart.Part.def.defName} for {partHealth - regenHediff.Severity}.", LogHelper.LogLevel.Debug);
+
+                            healedOnce = true;
                         }
                     }
                     SetNextHealingTicks(RegenerationType.Limb);
                 }
-
             }
 
             // Organ Regeneration
@@ -389,65 +416,63 @@ namespace AmorTentaculum
 
                 if (timeUntilOrganRegenTick == 0)
                 {
-
                     // Start by looking for regeneration-specific injuries to tick down.
-                    var currentInjuries = pawn.health.hediffSet.hediffs.OfType<Hediff_Injury>().ToList();
+                    var currentInjuries = pawn.health.hediffSet.hediffs.OfType<Hediff_Injury>().Where(x => x.def == RimWorld.HediffDefOf.Misc && coreOrganBPs.Contains(x.Part.def)).ToList();
+
                     if (currentInjuries.Count > 0)
                     {
                         foreach (Hediff_Injury injury in currentInjuries)
                         {
-                            if (injury.def == RimWorld.HediffDefOf.Misc)
-                            {
-                                if (coreOrganBPs.Contains(injury.Part.def))
-                                {
-                                    float regenAmt = Math.Min(Props.organRegenPower, injury.Severity);
-                                    injury.Heal(regenAmt);
-                                    LogHelper.DebugLogMessage($"Healing organ regeneration injury {injury.def.defName} in part {injury.Part.def.defName} for {regenAmt}.", "debug");
-                                    pawn.health.hediffSet.Notify_Regenerated(regenAmt);
+                            float regenAmt = Math.Min(Props.organRegenPower, injury.Severity);
+                            injury.Heal(regenAmt);
+                            LogHelper.DebugLogMessage($"Ticking organ regeneration injury {injury.def.defName} in part {injury.Part.def.defName} for {regenAmt}.", LogHelper.LogLevel.Trace);
+                            pawn.health.hediffSet.Notify_Regenerated(regenAmt);
 
-                                    healedOnce = true;
-                                    // Only tick one regeneration at a time. This is for humans.
-                                    break;
-                                }
-                            }
+                            healedOnce = true;
+                            // Only tick one regeneration at a time. This is for humans.
+                            break;
                         }
                     }
                     else
                     {
-                        // If there's nothing to regenerate, look for missing body parts and filter to limb-specific ones.
-                        var currentMissingParts = pawn.health.hediffSet.hediffs.OfType<Hediff_MissingPart>().ToList();
+                        // If there's nothing to regenerate, look for missing organs (that aren't regenerating) and filter to organ-specific ones.
+                        var currentMissingParts = pawn.health.hediffSet.hediffs.OfType<Hediff_MissingPart>().Where(x => x.def != RimWorld.HediffDefOf.Misc && coreOrganBPs.Contains(x.Part.def)).ToList();
+
                         if (currentMissingParts.Count > 0)
                         {
-                            foreach (Hediff_MissingPart missingPart in currentMissingParts)
+                            Hediff_MissingPart missingPart = currentMissingParts.RandomElement();
+                            // Make sure there are no missing parent parts.
+                            int i = 0;
+                            while (pawn.health.hediffSet.GetFirstHediffMatchingPart<Hediff_MissingPart>(missingPart.Part.parent) != null ||
+                                pawn.health.hediffSet.GetFirstHediffMatchingPart<Hediff_AddedPart>(missingPart.Part.parent) != null)
                             {
-                                if (coreOrganBPs.Contains(missingPart.Part.def))
+                                // Get a new one?
+                                missingPart = currentMissingParts.RandomElement();
+                                i++;
+                                if (i > currentMissingParts.Count)
                                 {
-                                    // Make sure there are no missing parent parts.
-                                    if (pawn.health.hediffSet.GetFirstHediffMatchingPart<Hediff_MissingPart>(missingPart.Part.parent) == null &&
-                                        pawn.health.hediffSet.GetFirstHediffMatchingPart<Hediff_AddedPart>(missingPart.Part.parent) == null)
-                                    {
-                                        BodyPartRecord part = missingPart.Part;
-                                        pawn.health.RemoveHediff(missingPart);
-                                        Hediff regenHediff = pawn.health.AddHediff(RimWorld.HediffDefOf.Misc, part);
-                                        float partHealth = pawn.health.hediffSet.GetPartHealth(part);
-                                        regenHediff.Severity = Math.Max(partHealth - 1f, partHealth * 0.9f);
-                                        pawn.health.hediffSet.Notify_Regenerated(partHealth - regenHediff.Severity);
-                                        LogHelper.DebugLogMessage($"Restoring missing organ {missingPart.def.defName} in part {missingPart.Part.def.defName} for {partHealth - regenHediff.Severity}.", "debug");
-
-                                        restoringOrgan = part;
-
-                                        healedOnce = true;
-                                        // Only restore one organ at a time. This isn't for ghouls...
-                                        break;
-                                    }
+                                    LogHelper.DebugLogMessage($"Unable to find random non-orphaned organ after {i} tries.", LogHelper.LogLevel.Warning);
+                                    break;
                                 }
                             }
+
+                            BodyPartRecord part = missingPart.Part;
+                            pawn.health.RemoveHediff(missingPart);
+                            Hediff regenHediff = pawn.health.AddHediff(RimWorld.HediffDefOf.Misc, part);
+                            float partHealth = pawn.health.hediffSet.GetPartHealth(part);
+                            regenHediff.Severity = Math.Max(partHealth - 1f, partHealth * 0.9f);
+                            pawn.health.hediffSet.Notify_Regenerated(partHealth - regenHediff.Severity);
+                            LogHelper.DebugLogMessage($"Restoring missing organ {missingPart.def.defName} in part {missingPart.Part.def.defName} for {partHealth - regenHediff.Severity}.", LogHelper.LogLevel.Debug);
+
+                            restoringOrgan = part;
+                            healedOnce = true;
                         }
                         else
                         {
                             // No organs to restore, but have we already finished one?
                             if (restoringOrgan.def != null)
                             {
+                                LogHelper.DebugLogMessage($"Caught that {restoringOrgan.def.defName} has been restored. Checking for organ hediff reapplies.", LogHelper.LogLevel.Trace);
                                 foreach (OrganReapplySet organ in Props.organReapplySets)
                                 {
                                     // And if we have, do we have some aditional hediffs to restore?
@@ -455,12 +480,17 @@ namespace AmorTentaculum
                                     {
                                         foreach (HediffReapplySet reapply in organ.reapplySet)
                                         {
-
-                                            Hediff regenHediff = pawn.health.AddHediff(RimWorld.HediffDefOf.Misc, restoringOrgan);
-                                            Hediff newHediff = HediffMaker.MakeHediff(reapply.hediff, pawn, restoringOrgan);
-                                            newHediff.Severity = reapply.initialSeverity;
-                                            LogHelper.DebugLogMessage("Creating hediff " + newHediff.Label + " with initial severity " + newHediff.Severity, "debug");
-                                            pawn.health.AddHediff(newHediff);
+                                            // Only reapply if the pawn doesn't already have the hediff (some organ hediffs persist).
+                                            if (!pawn.HasHediff(reapply.hediff)) 
+                                            {
+                                                Hediff newHediff = HediffMaker.MakeHediff(reapply.hediff, pawn, restoringOrgan);
+                                                newHediff.Severity = reapply.initialSeverity;
+                                                LogHelper.DebugLogMessage("Creating hediff " + newHediff.def.defName + " with initial severity " + newHediff.Severity, LogHelper.LogLevel.Debug);
+                                                pawn.health.AddHediff(newHediff); 
+                                            } else
+                                            {
+                                                LogHelper.DebugLogMessage("Skipping reapply hediff " + reapply.hediff.defName + " as the pawn already has it.", LogHelper.LogLevel.Trace);
+                                            }
                                         }
                                     }
                                     healedOnce = true;
@@ -468,130 +498,28 @@ namespace AmorTentaculum
                                 }
                             }
                         }
-                        SetNextHealingTicks(RegenerationType.Genital);
                     }
-
-                }
-
-                // Permanent Wounds
-                // HediffComp_HealPermanentWounds.TryHealRandomPermanentWound(pawn, LabelCap);
-
-                if (healedOnce)
-                {
-                    FleckMaker.ThrowMetaIcon(pawn.Position, pawn.Map, FleckDefOf.HealingCross);
+                    SetNextHealingTicks(RegenerationType.Organ);
                 }
             }
-            /*
-            if (Find.TickManager.TicksGame % GenDate.TicksPerHour == 0)
+
+            // Permanent Wounds
+            if (timeUntilPermanentRegenTick != -1)
             {
-                var injuredHediffs = pawn.health.hediffSet.hediffs.OfType<Hediff_Injury>().ToList();
-                LogHelper.DebugLogMessage("Found " + injuredHediffs.Count + " injuries for pawn " + pawn.LabelShort, "debug");
-                if (injuredHediffs.Any())
+                timeUntilPermanentRegenTick--;
+
+                if (timeUntilPermanentRegenTick == 0)
                 {
-                    injuredHediffs.RandomElement().Heal(Props.healAmount);
+                    HediffComp_HealPermanentWounds.TryHealRandomPermanentWound(pawn, "regenerating");
+                    SetNextHealingTicks(RegenerationType.Organ);
                     healedOnce = true;
                 }
-                else
-                {
-                    var nonMissingParts = pawn.health.hediffSet.GetNotMissingParts().ToList();
-                    var missingParts = pawn.def.race.body.AllParts.Where(x => pawn.health.hediffSet.PartIsMissing(x)
-                        && nonMissingParts.Contains(x.parent) && !pawn.health.hediffSet.AncestorHasDirectlyAddedParts(x)).ToList();
-                    LogHelper.DebugLogMessage("Found " + missingParts.Count + " missing parts for pawn " + pawn.LabelShort, "debug");
-                    if (missingParts.Any())
-                    {
-                        var missingPart = missingParts.RandomElement();
-                        var currentMissingHediffs = pawn.health.hediffSet.hediffs.OfType<Hediff_MissingPart>().ToList();
-                        pawn.health.RestorePart(missingPart);
-                        var currentMissingHediffs2 = pawn.health.hediffSet.hediffs.OfType<Hediff_MissingPart>().ToList();
-                        var removedMissingPartHediff = currentMissingHediffs.Where(x => !currentMissingHediffs2.Contains(x));
-                        foreach (var missingPartHediff in removedMissingPartHediff)
-                        {
-                            var regeneratingHediff = HediffMaker.MakeHediff(InternalDefOf.RegeneratingGenitals, pawn, missingPartHediff.Part);
-                            regeneratingHediff.Severity = missingPartHediff.Part.def.GetMaxHealth(pawn) - 1;
-                            pawn.health.AddHediff(regeneratingHediff);
-                        }
-                        healedOnce = true;
-                    }
-                }
-                if (healedOnce)
-                {
-                    FleckMaker.ThrowMetaIcon(pawn.Position, pawn.Map, FleckDefOf.HealingCross);
-                }
             }
-
-            if (tickCounter >= rate)
+                    
+            if (healedOnce)
             {
-
-
-                if (pawn.health != null)
-                {
-                    List<Hediff_Injury> injuries = GetInjuries(pawn);
-
-                    if (injuries.Count > 0)
-                    {
-
-
-                        Hediff_Injury injury = injuries.RandomElement();
-                        injury.Severity = injury.Severity - Props.healAmount;
-
-
-                    }
-                    else
-                    {
-                        BodyPartRecord bodyPartRecord = FindFirstMissingBodyPart(pawn);
-                        if (bodyPartRecord != null)
-                        {
-
-                            pawn.health.RestorePart(bodyPartRecord);
-                            int num = (int)pawn.health.hediffSet.GetPartHealth(bodyPartRecord) - 1;
-                            DamageInfo damageInfo = new DamageInfo(DamageDefOf.Cut, (float)num, 999f, -1f, null, bodyPartRecord, null, DamageInfo.SourceCategory.ThingOrUnknown, null, true, true);
-                            damageInfo.SetAllowDamagePropagation(false);
-                            pawn.TakeDamage(damageInfo);
-
-
-
-                        }
-
-                    }
-                }
-                rate = Props.rateInTicks.RandomInRange;
-                tickCounter = 0;
+                FleckMaker.ThrowMetaIcon(pawn.Position, pawn.Map, FleckDefOf.HealingCross);
             }
-            */
-
-
-
-
-
         }
-
-        public List<Hediff_Injury> GetInjuries(Pawn pawn)
-        {
-            List<Hediff_Injury> injuries = new List<Hediff_Injury>();
-            for (int i = 0; i < pawn.health.hediffSet.hediffs.Count; i++)
-            {
-                Hediff_Injury hediff_Injury = pawn.health.hediffSet.hediffs[i] as Hediff_Injury;
-                if (hediff_Injury != null && validParts.Contains(hediff_Injury.Part.def))
-                {
-                    injuries.Add(hediff_Injury);
-                }
-
-            }
-            return injuries;
-        }
-
-        public static BodyPartRecord FindFirstMissingBodyPart(Pawn pawn)
-        {
-            BodyPartRecord bodyPartRecord = null;
-            foreach (Hediff_MissingPart missingPartsCommonAncestor in pawn.health.hediffSet.GetMissingPartsCommonAncestors())
-            {
-                if (!pawn.health.hediffSet.PartOrAnyAncestorHasDirectlyAddedParts(missingPartsCommonAncestor.Part) && (bodyPartRecord == null || missingPartsCommonAncestor.Part.coverageAbsWithChildren > bodyPartRecord.coverageAbsWithChildren) && validParts.Contains(missingPartsCommonAncestor.Part.def))
-                {
-                    bodyPartRecord = missingPartsCommonAncestor.Part;
-                }
-            }
-            return bodyPartRecord;
-        }
-
     }
 }

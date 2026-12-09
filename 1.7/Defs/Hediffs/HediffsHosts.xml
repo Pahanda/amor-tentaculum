@@ -24,7 +24,8 @@
 				<limbRegenPower>1</limbRegenPower>
 				<organRegenInterval>300~600</organRegenInterval>
 				<organRegenPower>1</organRegenPower>
-			
+				<permanentRegenInterval>300~600</permanentRegenInterval>
+				
 				<anusRestoredHediffSet>
 					<li>
 						<hediff>TentacleLimbAnus</hediff>
@@ -49,6 +50,19 @@
 						<initialSeverity>0.5</initialSeverity>
 					</li>
 				</genitalsRestoredHediffSet>
+
+				<organReapplySets>
+					<li>
+						<part>Stomach</part>
+						<reapplySet>
+							<li>
+								<hediff>TentacleInfestedStomach</hediff>
+								<initialSeverity>0.5</initialSeverity>
+							</li>
+						</reapplySet>
+					</li>
+				</organReapplySets>
+				
 			</li>
 		</comps>
 		<stages>

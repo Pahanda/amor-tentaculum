@@ -12,7 +12,7 @@ namespace AmorTentaculum
         protected override Job TryGiveJob(Pawn pawn)
         {
 
-            LogHelper.DebugLogMessage("Entering TryGiveJob for JobGiver_SquirmerCrawlInside", "debug");
+            LogHelper.DebugLogMessage("Entering TryGiveJob for JobGiver_SquirmerCrawlInside", LogHelper.LogLevel.Trace);
 
             // Make sure the pawn has the proper ability.
             Ability unbirthAbility = new Ability();
@@ -40,7 +40,7 @@ namespace AmorTentaculum
 
             foreach (Pawn tempPawn in allFactionPawns)
             {
-                LogHelper.DebugLogMessage($"Evaluating pawn {tempPawn.Name} for suitability as a target...", "debug");
+                LogHelper.DebugLogMessage($"Evaluating pawn {tempPawn.Name} for suitability as a target...", LogHelper.LogLevel.Trace);
                 // Various conditionals that make for unsuitable candidates.
                 if (tempPawn.NonHumanlikeOrWildMan()) continue;
                 if (tempPawn == pawn) continue;
@@ -55,19 +55,19 @@ namespace AmorTentaculum
                 ResourceGene resourceGene = tempPawn.genes?.GetFirstGeneOfType<ResourceGene>();
                 if (resourceGene == null) continue;
                 float missing = (float)Math.Round(resourceGene.AmountMissing, 2) * 100;
-                LogHelper.DebugLogMessage($"Pawn {tempPawn.Name} has a ResourceGene {resourceGene.def.label} with {missing} amount missing.", "debug");
+                LogHelper.DebugLogMessage($"Pawn {tempPawn.Name} has a ResourceGene {resourceGene.def.label} with {missing} amount missing.", LogHelper.LogLevel.Trace);
                 if (missing < 1.05f) continue;
 
-                LogHelper.DebugLogMessage($"Pawn {tempPawn.Name} is a suitable candidate.", "debug");
+                LogHelper.DebugLogMessage($"Pawn {tempPawn.Name} is a suitable candidate.", LogHelper.LogLevel.Trace);
                 candidates.Add(tempPawn);
             }
 
-            LogHelper.DebugLogMessage($"Found {candidates.Count} suitable candidates.", "info");
+            LogHelper.DebugLogMessage($"Found {candidates.Count} suitable candidates.", LogHelper.LogLevel.Trace);
 
             if (!candidates.TryRandomElement(out target))
                 return null;
 
-            LogHelper.DebugLogMessage("Dispatching Squirmer to crawl inside " + target.Name, "info");
+            LogHelper.DebugLogMessage("Dispatching Squirmer to crawl inside " + target.Name, LogHelper.LogLevel.Debug);
             try
             {
                 Job job = unbirthAbility.GetJob(target, null);
@@ -78,7 +78,7 @@ namespace AmorTentaculum
             }
             catch (Exception ex)
             {
-                LogHelper.DebugLogMessage($"Error while trying to dispatch job for target {target.Name}: {ex.Message}", "error");
+                LogHelper.DebugLogMessage($"Error while trying to dispatch job for target {target.Name}: {ex.Message}", LogHelper.LogLevel.Error);
                 return null;
 
             }
