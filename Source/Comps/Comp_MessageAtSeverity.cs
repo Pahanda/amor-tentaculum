@@ -38,7 +38,7 @@ namespace AmorTentaculum
             base.CompPostMake();
             if (Props.messageConditionals.Count == 0)
             {
-                LogHelper.DebugLogMessage("HediffComp_MessageAtSeverity has no messageConditionals defined.", "error");
+                LogHelper.DebugLogMessage("HediffComp_MessageAtSeverity has no messageConditionals defined.", LogHelper.LogLevel.Error);
             }
             foreach (MessageSetConditional condition in Props.messageConditionals)
             {

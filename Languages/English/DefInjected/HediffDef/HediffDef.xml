@@ -109,8 +109,6 @@
 	<AmorBroodMotherEggDelivery.comps.HediffComp_MessageAfterTicks.letterLabel>{0_labelShort} pushing out an egg</AmorBroodMotherEggDelivery.comps.HediffComp_MessageAfterTicks.letterLabel>
 	<AmorBroodMotherEggDelivery.comps.HediffComp_MessageAfterTicks.letterText>{0_labelShort} is at the final stage of labor! Here comes the egg!</AmorBroodMotherEggDelivery.comps.HediffComp_MessageAfterTicks.letterText>
 	
-	
-	
 	<!-- General Host hediffs -->
 
 	<OrganElasticity.label>organ elasticity</OrganElasticity.label>
