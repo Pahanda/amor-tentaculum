@@ -38,7 +38,7 @@
 | Building | Defensive | Paralysis Worms | ![](../Textures/Things/Pawns/ParalysisWorm/PWorm_east.png) | `Textures/Things/Pawns/ParalysisWorm` | |
 | Apparel | Weapons | Tentacle Whip | ![](../Textures/Things/Items/MeleeWeapons/TentacleWhip.png) | `Textures/Things/Items/MeleeWeapons` | |
 | Apparel | Weapons | Resin Sword | ![](../Textures/Things/Items/MeleeWeapons/ResinSword.png) | `Textures/Things/Items/MeleeWeapons` | |
-| Apparel | Weapons | Resin Scimitar | ![](../Textures/Things/Items/MeleeWeapons/ResinScimitar.png) | `Textures/Things/Items/MeleeWeapons` | More high-tech, with higher armor penetration. |
+| Apparel | Weapons | Resin Scimitar | ![](../Textures/Things/Items/MeleeWeapons/ResinScimitar.png) | `Textures/Things/Items/MeleeWeapons` | |
 | Apparel | Armor | Tentacle Slave Collar | ![](../Textures/Things/Items/Apparel/TentacleCollar_east.png) | `Textures/Things/Items/Apparel` | |
 | Apparel | Armor | Bodysuit | ![](../Textures/Things/Items/Apparel/TentacleBodysuitFemale_south.png) ![](../Textures/Things/Items/Apparel/TentacleBodysuitHelmet_south.png) | | |
 | Apparel | Armor | Plating | ![](../Textures/Things/Items/Apparel/ResinPlating.png) | `Textures/Things/Items/Apparel` | |
@@ -56,6 +56,7 @@
 | Ability | Host | Lay Amor Brood Mother egg | ![](../Textures/Abilities/BirthEgg.png) | `Textures/Abilities` | |
 | Ability | Host | Summon Drone | ![](../Textures/Abilities/BirthTentacle.png) | `Textures/Abilities` | |
 | Ability | Host | Seducing/PLacating Kiss | ![](../Textures/Abilities/TentacleKiss.png) | `Textures/Abilities` | |
+| Ability | Host | Genital Crush | ![](../Textures/Abilities/TentacleKiss.png) | `Textures/Abilities` | Icon of tentacle getting crushed by a highheel. |
 | Ability | Host | Invisibility | ![](../Textures/Abilities/InvisibilityFemale.png) ![](../Textures/Abilities/InvisibilityMale.png) | `Textures/Abilities` | Invisbility is for a Male Host type, but we can definitely re-use these icons. |
 | Ability | Host | Tentacle jump | No texture | `Textures/Abilities` |  |
 | Ability | Host | Squirmer assistance | No texture | `Textures/Abilities` | |

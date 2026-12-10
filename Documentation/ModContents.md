@@ -3,34 +3,32 @@
 ## Neutral Tentacles
 
 ### Amor Squirmer
-The most basic type of tentacle. Mindless, writing, and not able to survive outside of a host body.  Primarily used as a resource for pawn and animal abilities.
+The most basic type of tentacle. Mindless, writhing, and icapable of surviving outside of a host body.  Primarily used as a resource for host abilities.
 
 ### Amor Larva
-A newly-born tentacle that can be triggered to grow into one of several different types of mature tentacles once it has reached sufficient age.
+A newly-born tentacle that can be triggered to grow into one of several different types of mature tentacles.
 
 ## Male Tentacles
 
 ### Amor Grazer
 Research Tier: Basic
 
-A non-combat mass of tentacles that can be butchered for tentacle meat (food) and the soft flesh leather substitute.  Essentially livestock.
+A non-combat mass of tentacles that can sheared for soft flesh leather.
 
 ### Amor Stinger
 Research Tier: Intermediate
 
 A flying combat-focused mass of tentacles, designed to inject victims with paralytic poison and subsequently mind control them.
 
-A floating mass of tentacles
-
 ### Amor Borer
 Research Tier: Advanced
 
-A mass of tentacles that is designed for mining store and ore.  Although since that requires sharp and strong claws, this Tentacle is also effective in combat.
+A mass of tentacles that is designed for mining store and ore.  This Tentacle is also quite effective in combat.
 
 ### Amor Striker
 Research Tier: Intermediate
 
-A combat-focused mass of tentacles, designed to latch on to and incapacitate hostile enemies with attacks to their genitalia.
+A combat-focused mass of tentacles, designed to incapacitate hostile pawns by attaching to their orifices.
 
 ### Amor Abductor
 Research Tier: Advanced
@@ -52,7 +50,7 @@ A non-combat mass of tentacles, designed to help grow Amor Squirmers to empower 
 ### Amor Producer
 Research Tier: Basic
 
-A non-combat mass of tentacles that can be harvested for hard and soft resin resources (per normal animal mechanics) used to build other things.
+A non-combat mass of tentacles that can be milked for hard and soft resin resources.
 
 ### Amor Hunter
 Research Tier: Advanced
@@ -60,7 +58,7 @@ Research Tier: Advanced
 A combat-focused mass of tentacles, designed to protect the hive from external threats with debilitating ranged attacks.
 
 ## Boss Tentacles
-These are the most powerful tentacle types, but in order to unlock them, you will need to craft a special building to summon them (ala mechanitor bosses).  They will drop an item that can be used to unlock the research to make some of your own, as well as being required for the construction.  Note that these will be "humanoid" Tentacle types - and as such, will require a host body that will be consumed as part of the transformation process, so you'll probably want to use these on prisoners.
+These are the most powerful tentacle types, which can be summoned by constructing und activating specialized beacons (similar to mechanitor bosses).  Their unique drops can be analysed to unlock additional technologies and used to create advanced implants and tamed versions of the respective boss.  Note that these will be "humanoid" Tentacle types - and as such, will require a host body that will be consumed as part of the transformation process, so you'll probably want to use these on prisoners.
 
 ### Amor Brewer
 A mass of tentacles that produces drugs and chemicals regularly.  Will attack with tox gas and cum sprays.
@@ -73,14 +71,14 @@ A combat-focused, male humanoid tentacle, designed to protect the hive from exte
 When constructed for your own colony, will perform hauling tasks.
 
 ### Amor Valkyrie
-A combat-focused, female humanoid tentacle, intended as a vanguard striker for the hive.  Has powerful attacks, some psychic abilities, and can spawn minion tentacles to swarm enemies.
+A combat-focused, female humanoid tentacle, intended as a vanguard striker for the hive.  Has powerful attacks and some psychic abilities.
 
 When constructed for your own colony, will emit one of several psychic auras that will buff nearby friendly pawns or debuff nearby hostiles.
 
 ### Amor War Womb
 A walking siege engine tentacle. Has a vaguely humanoid base, but spawns smaller combat larva while bombarding hostile targets at range with sticky semen-based artillery.
 
-When constructed for your own colony, will act as a powerful offensive fighter - but can be utilized for defense and area denial, as well.
+When constructed for your own colony, will act as a powerful offensive fighter, as well as area denial weapon
 
 # Host Types
 
@@ -88,7 +86,7 @@ When constructed for your own colony, will act as a powerful offensive fighter -
 
 ### Amor Servant
 Research Tier: Basic
-A male host specialized for labor and crafting.  Minimal combat potential, but can be used to store Amor Squirmers for use by other host pawns.
+A male host specialized for labor and crafting.  Minimal combat potential, but capable of excelling at menial labor.
 
 ### Amor Chevalier
 Research Tier: Intermediate
@@ -98,35 +96,34 @@ A male host specialized for melee combat, at the cost of intelligence and work p
 ### Amor Rogue
 Research Tier: Intermediate
 
-A male host specialized for stealth and reconnaissance.  Minimal combat potential, but naturally difficult to see and can become mostly invisible for a short time.  Uses stored Amor Squirmers to power its abilities.
+A male host specialized for stealth and reconnaissance.  Lower combat potential, but capable of turning invisible for extended periods.  Uses stored Amor Squirmers to power its abilities.
 
 ### Amor Baron
 Research Tier: Advanced
 
-A male host specialized for defense, providing buffs to other host and tentacle pawns.  Can act as supplementary storage for Amor Squirmers.  Uses stored Amor Squirmers to power its abilities.
+A male host specialized for defense and close-range combat.
 
 ## Female Hosts
+
+### Amor Governess
+Research Tier: Basic
+
+A female host specialized for research and administrative tasks. Minimal combat potential, but capable of effectively managing prisoners and slaves.
+
+### Amor Courtesan
+Research Tier: Intermediate
+
+A female host specialized for seducing and placating other pawns.  Capable of crippling sufficiently vulnerable targets and ending ongoing mental breaks.
+
+### Amor Baroness
+Research Tier: Advanced
+
+A female host specialized for offense and ranged combat.  
 
 ### Amor Queen
 Research Tier: Core
 
 The strongest of the female host types.  Grows and lays Amor Brood Mother eggs to help the hive reproduce. She also produces Tentacle Slime, which is a key crafting material.  This Host type provides the foundational materials for growing your colony - protect her at all costs!
-
-### Amor Governess
-Research Tier: Basic
-
-A female host specialized for research and administrative tasks.
-
-### Amor Courtesan
-Research Tier: Intermediate
-
-A female host specialized for seducing and placating other pawns.  Can infect hostile pawns with various debuffs and temporarily stun/down them for ease of capture.  Can also snap friendly pawns out of a mental break.
-
-### Amor Baroness
-Research Tier: Advanced
-
-A female host specialized to carry Amor Squirmers for use by other host pawns.
-
 
 # Resources
 
@@ -149,7 +146,10 @@ A fermented drink that relaxes the pawn, but makes them horny and more likely to
 ## Host-Produced Resources
 
 ### Tentacle Slime
-A sticky, viscous substance produced by Amor Queens.  Used for crafting more advanced eggs and implants.
+A sticky, viscous substance produced by Amor Queens.  Used to craft various eggs, gear and implants.
+
+### Tentacle Catalyst
+A tentacle neural component, created by processing pawns in the Recycler pod.  Used to crafting advanced gear, buildings and implants.
 
 # Buildings
 
@@ -157,18 +157,18 @@ A sticky, viscous substance produced by Amor Queens.  Used for crafting more adv
 
 ### Hive Wall
 Research Tier: Core
-Bog-standard wall, but made of tentacles. Limited to resinous materials. Stronger than a vanilla wall (but takes longer to construct) and very low flammability.
+Bog-standard wall, but made of tentacles. Limited to resinous materials. Stronger than a vanilla wall and immune to fire.
 
 ### Sphincter Door
 Research Tier: Core, Autodoors
-A biological autodoor.
+A biological, slightly slower autodoor.
 
 ## Utility
 
 ### Tentacle Workbench
 Research Tier: Core
 
-A workbench equipped with all of the equipment required to craft basic tentacle-related things.
+A workbench equipped with all of the tools required to craft basic tentacle-related things.
 
 ### Womb Worker
 Research Tier: Utility
@@ -178,17 +178,17 @@ A tentacle structure that makes it easier to craft tentacle-related things. A ma
 ### Amor Calor
 Research Tier: Utility
 
-A tentacle structure that generates heat. Requires no fuel or power, but generates less heat than industrial counterparts. The smell is some what suspicious.
+A tentacle structure that generates heat. Requires no fuel or power, but generates less heat than industrial counterparts. The smell is somewhat suspicious.
 
 ### Amor Frigis
 Research Tier: Utility
 
-A tentacle structure that generates cold. Requires no fuel or power, but generates less cold than industrial counterparts. The smell is some what suspicious.
+A tentacle structure that generates cold. Requires no fuel or power, but generates less cold than industrial counterparts. The smell is somewhat suspicious.
 
 ### Recycler Pod
 Research Tier: Basic
 
-A tentacle structure that is used to recycle "volunteers" into various resources. The process is utterly lethal; the pawn will be torn apart into various resources. This is the only source for Tentacle Catalysts, which are the biological "essence" of a person, but permanently corrupted and broken down for re-use.
+A tentacle structure that is used to recycle "volunteers" into various resources. Creates some resins, as well as the "Tentacle catalyst", which is needed to create various advanced technologies.
 
 NOTE: Basically a Ripscanner, under the hood.
 
@@ -197,7 +197,7 @@ Research Tier: Basic
 
 A tentacle structure that is used to convert captives into obedient slaves. The process will break the pawn's will completely and given sufficient time, may even remove an Unwavering prisoner's resistance.
 
-NOTE: Will be similar to (if not outright a copy of) an Onahole. Will thoroughly violate the pawn and apply the Broken hediff.
+NOTE: Only available if Onahole is installed.
 
 ### Transformation Pod
 Research Tier: Utility, Advanced
@@ -230,28 +230,31 @@ A buildable trap that releases a swarm of hostile tentacles when triggered.  Ten
 ## Weapons
 
 ### Tentacle Whip
-A whip crafted from tentacle resin and soft flesh.  Not particularly strong for raw damage output, but will inflict paralytic poison that builds up after repeated strikes.  Definitely Less-Than-Lethal, but can still kill.
+A whip crafted from tentacle resin and soft flesh.  Not particularly strong for raw damage output, but will inflict paralytic poison that builds up after repeated strikes. Can be used from a distance up to three tiles.
 
 ### Resin Sword
-A sword forged from hard tentacle resin. Its sharp edge and point have slightly more armor penetration than a conventional longsword.
+A jagged sword forged from hard tentacle resin. Slower and weaker than conventional weapons, but with exceptional armor penetration.
 
 ### Resin Scimitar
-A curved blade forged from hard tentacle resin. It is slower and more difficult to craft than the resin sword, but its edge and point penetrate armor more effectively.
+A curved blade forged from hard tentacle resin. More expensive than the resin sword, but its edge hits faster and harder at the cost of armor penetration.
 
 ## Armor
 Note that most tentacle armor can only be worn by pawns that have been converted into tentacle hosts, as it interfaces neurally with the tentacles they carry within them for maximum effectiveness.
 
 ### Tentacle Slave Collar
-A large tentacle, curled tightly around the wearer's neck, intended to use in controlling slaves.  The tip goes into the wearer's mouth, hindering their ability to eat.  The tentacle secretes drugs that provide a mild euphoric effert, suppressing the slave's resistance, increasing their sex drive, and making them more docile.  Not nearly as invasive as an Indoctrination Implant.
-
-### Tentacle Bodysuit
-A bodysuit crafted from soft flesh and plasteel.  Provides good protection against all types of damage as well as fire and vaccuum resistance.
+A large tentacle, curled tightly around the wearer's neck, intended for controlling slaves.  The tip goes into the wearer's mouth, hindering their ability to eat.  The tentacle secretes drugs that provide a mild euphoric effert, suppressing the slave's resistance, increasing their sex drive, and making them more docile.
 
 ### Resin Plating
 A chestpiece forged from hard tentacle resin.  Provides excellent protection against blunt and heat damage, while weighing less than Flak vests.
 
 ### Resin Helmet
 A helmet forged from hard tentacle resin.  Provides excellent protection against blunt and heat damage.
+
+### Tentacle Bodysuit
+A bodysuit crafted from soft flesh and plasteel.  Provides decent protection against all types of damage as well as fire and vaccuum resistance.
+
+### Tentacle Bodysuit Helmet
+A helmet crafted from soft flesh and plasteel.  Provides decent protection against all types of damage as well as fire, vaccuum and toxic enviroment resistance.
 
 ### Powered Tentacle Armor
 A full-body suit of powered armor with a full neural interface connecting to the tentacles within the host.  Provides superior protection against all damage types.  Sealed against vaccuum and toxic environments and heavily resistant to fire.  Has auxillary storage for Amor Squirmers that can be transferred to the host should they run low.
@@ -288,7 +291,7 @@ Increases the incubation rate of Amor Brood Mother eggs.  Only works on Amor Que
 An advanced implant that replaces the host's esophagus with a tentacle-based tube, which will pre-process swallowed food.  This makes the pawn immune to Gut Worms and Food Poisoning.
 
 ### Indoctrination Implant
-An implant that grafts a small tentacle onto the brainstem.  The tentacle will suppress the pawn's free will to the point where they do not suffer from mental breaks (but cannot receive inspirations).  They need less food and rest, feel less pain, and will basically always be obedient.  This comes with a cost, though, as they suffer a significant penalty to consciousness - and should the tentacle ever be removed, they will die.
+An implant that grafts a small tentacle onto the brainstem.  The tentacle will suppress the pawn's free will to the point where they do not suffer from mental breaks (but cannot receive inspirations).  They need less food and rest, feel less pain, and will basically always be obedient.  This comes with a cost, though, as they suffer a significant penalty to consciousness, while also losing the capacity for more complex tasks. Removal is highly lethal.
 
 ### Rut Implant
 An implant that grafts a small tentacle onto the brainstem.  The tentacle will kick the user's sexual urges into overdrive as well as providing a significant boost to their work and movement speeds.  While it does make for a hard-working pawn, they will often stop working to engage in lovin'.
@@ -306,84 +309,72 @@ Usable by Amor Larvae.  Allows the player to choose what type of tentacle the Am
 # Host Abilities
 
 ## Ingest Tentacle
-Research Tier: None
 
 Targets an Amor Squirmer and converts it into one stored Tentacle resource.
 
 ## Expel Tentacle
-Research Tier: None
 
 Releases stored Tentacles as Amor Squirmers.
 
 ## Transfer Tentacle
-Research Tier: None
 
 Targets another Host to transfer stored Tentacles.
 
 ## Slime Spray
-Research Tier: None
 
 Ejects a conical spray of Tentacle Slime from the host's mouth, which covers a large area.  It does some damage to what it strikes, but also puts out fires.
 
 ## Slime Spray
-Research Tier: None
-
-Ejects a conical spray of Tentacle Slime from the host's mouth, which covers a large area.  It does some damage to what it strikes, but also puts out fires.
-
-
-## Slime Spray
-Research Tier: None
 
 Ejects a conical spray of Tentacle Slime from the host's mouth, which covers a large area.  It does some damage to what it strikes, but also puts out fires.
 
 ## Squirmer Assistance
-Research Tier: None
 
-Usable by Amor Servants.
+Usable by Amor Servant.
 
 Periodically consumes Tentacles to boost work speed.  Stays active until manually deactivated or the amount stored Tentacles reaches one.
 
 ## Tentacle Jump
-Research Tier: None
 
-Usable by Amor Rogues.
+Usable by Amor Rogue.
 
 Consumes stored Tentacles to maintain initiate a longjump.  Is medium ranged with a small cooldown.
 
 ## Tentacle Invisibility
-Research Tier: None
 
-Usable by Amor Rogues.
+Usable by Amor Rogue.
 
 Periodically consumes Tentacles to maintain invisibility.  Stays active until manually deactivated or the amount stored Tentacles reaches one.
 
 ## Incubate Amor Brood Mother Egg
-Research Tier: None
 
-Usable by Amor Queens.
+Usable by Amor Queen.
 
 Begins the process of incubating a giant egg inside the Queen.  It will grow and apply increasing penalties until its birth.
 
 ## Summon Drone
-Research Tier: None
 
-Usable by Amor Queens.
+Usable by Amor Queen.
 
 Consumes stored Tentacles to birth a draftable Amor drone on the spot.  The tentacle can be used as a disposable fighter until it dies or expires.
 
-## Placating Kiss
-Research Tier: None
+## Seducing Kiss
 
-Usable by Amor Nymphs.
+Usable by Amor Courtesan.
 
 Consumes stored Tentacles to approach and seduce a target.  Ends any ongoing mental break while also applying a consciousness penalty.
 
 ## Placating Kiss
-Research Tier: None
 
-Usable by Amor Nymphs.
+Usable by Amor Courtesan.
 
 Consumes stored Tentacles to approach and placate a target.  Ends any ongoing mental break while also applying a consciousness penalty.
+
+## Genital Crush
+
+Usable by Amor Governess.
+
+Consumes stored Tentacles to approach and torture a target.  Reduces will and resistance by wounding the genitals.
 
 ## Hyper Regeneration
 Research Tier: Boss (Defender)

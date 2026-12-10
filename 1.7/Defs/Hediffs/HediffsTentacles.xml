@@ -310,6 +310,7 @@
 	</HediffDef>
 
 	<!-- An hediff that can be applied to a tentacle (usually an Amor Squirmer) that will make its death silent (no letters) and not generate a corpse. -->
+
 	<HediffDef>
 		<defName>TentacleSacrifice</defName>
 		<hediffClass>HediffWithComps</hediffClass>
@@ -345,6 +346,20 @@
 		</comps>
 	</HediffDef>
 	
-
+	<HediffDef>
+		<defName>AmorLimitedLifespan</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<isBad>true</isBad>
+		<everCurableByItem>false</everCurableByItem>
+		<initialSeverity>0.001</initialSeverity>
+		<maxSeverity>1</maxSeverity>
+		<lethalSeverity>1</lethalSeverity>
+		<stages />
+		<comps>
+			<li Class="HediffCompProperties_SeverityPerDay">
+				 <severityPerDay>3.996</severityPerDay>
+			</li>
+		</comps>
+	</HediffDef>
 
 </Defs>

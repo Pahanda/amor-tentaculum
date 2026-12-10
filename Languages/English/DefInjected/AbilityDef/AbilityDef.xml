@@ -19,6 +19,8 @@
 	<RogueInvisibility.description>Toggle invisibility. While active, it consumes one stored tentacle every ten seconds. Cast again to turn it off.</RogueInvisibility.description>
 	<SeducingKiss.label>seducing kiss</SeducingKiss.label>
 	<SeducingKiss.description>Plant an Amor Squirmer in the target, weakening and incapacitating them for a short time.</SeducingKiss.description>
+	<GenitalCrush.label>genital crush</GenitalCrush.label>
+	<GenitalCrush.description>Utilise hormonal influence and physical force to subjugate a target.</GenitalCrush.description>
 	<PlacatingKiss.label>placating kiss</PlacatingKiss.label>
 	<PlacatingKiss.description>Use the Amor Squirmers inside the Host to calm a pawn and end their mental break. Costs one stored tentacle.</PlacatingKiss.description>
 	<IncubateAmorBroodMotherEgg.label>Incubate Amor Brood Mother egg</IncubateAmorBroodMotherEgg.label>
