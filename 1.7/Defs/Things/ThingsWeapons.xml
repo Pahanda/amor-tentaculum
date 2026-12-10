@@ -28,7 +28,7 @@
 		</equippedStatOffsets>
 		<relicChance>1</relicChance>
 		<equippedAngleOffset>-25</equippedAngleOffset>
-		<meleeHitSound>MeleeHit_Metal_Sharp</meleeHitSound>
+		<meleeHitSound>Pawn_Melee_SmallScratch_HitPawn</meleeHitSound>
 		<tools>
 			<li>
 				<label>edge</label>

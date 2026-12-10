@@ -1,84 +1,118 @@
 <Defs>
 
-  <!-- Seduction penalty mood thought -->
+	<!-- Seduction penalty mood thought -->
 
-   <ThoughtDef>
-     <defName>CourtesanSeductionThought</defName>
-     <workerClass>ThoughtWorker_Hediff</workerClass>
-     <hediff>CourtesanSeduction</hediff>
-     <stackLimit>1</stackLimit>
-     <validWhileDespawned>true</validWhileDespawned>
-     <stages>
-     <li>
-        <baseMoodEffect>-5</baseMoodEffect>
-      </li>
-      <li>
-        <visible>false</visible>
-      </li>
-     </stages>
-   </ThoughtDef>
+	<ThoughtDef>
+		<defName>CourtesanSeductionThought</defName>
+		<workerClass>ThoughtWorker_Hediff</workerClass>
+		<hediff>CourtesanSeduction</hediff>
+		<stackLimit>1</stackLimit>
+		<validWhileDespawned>true</validWhileDespawned>
+		<stages>
+			<li>
+				<baseMoodEffect>-5</baseMoodEffect>
+			</li>
+			<li>
+				<visible>false</visible>
+			</li>
+		</stages>
+	</ThoughtDef>
 
-  <!-- Placation penalty mood thought -->
+	<!-- Placation penalty mood thought -->
 
-   <ThoughtDef>
-     <defName>NymphFilthyMindThought</defName>
-     <workerClass>ThoughtWorker_Hediff</workerClass>
-     <hediff>NymphFilthyMind</hediff>
-     <stackLimit>1</stackLimit>
-     <validWhileDespawned>true</validWhileDespawned>
-     <stages>
- <li>
-        <baseMoodEffect>3</baseMoodEffect>
-      </li>
-      <li>
-        <baseMoodEffect>5</baseMoodEffect>
-      </li>
-      <li>
-        <baseMoodEffect>8</baseMoodEffect>
-      </li>
-     </stages>
-   </ThoughtDef>
+	<ThoughtDef>
+		<defName>NymphFilthyMindThought</defName>
+		<workerClass>ThoughtWorker_Hediff</workerClass>
+		<hediff>NymphFilthyMind</hediff>
+		<stackLimit>1</stackLimit>
+		<validWhileDespawned>true</validWhileDespawned>
+		<stages>
+			<li>
+				<baseMoodEffect>3</baseMoodEffect>
+			</li>
+			<li>
+				<baseMoodEffect>5</baseMoodEffect>
+			</li>
+			<li>
+				<baseMoodEffect>8</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
 
-  <!-- Multiple Queen penalty thought -->
+	<!-- Multiple Queen penalty thought -->
 
-   <ThoughtDef>
-     <defName>AmorQueenRivalThought</defName>
-     <workerClass>ThoughtWorker_Hediff</workerClass>
-     <hediff>AmorQueenRival</hediff>
-     <stackLimit>1</stackLimit>
-     <validWhileDespawned>true</validWhileDespawned>
-     <stages>
-      <li>
-        <baseMoodEffect>-10</baseMoodEffect>
-      </li>
-      <li>
-        <baseMoodEffect>-20</baseMoodEffect>
-      </li>
-      <li>
-        <baseMoodEffect>-40</baseMoodEffect>
-      </li>
-     </stages>
-   </ThoughtDef>
+	<ThoughtDef>
+		<defName>AmorQueenRivalThought</defName>
+		<workerClass>ThoughtWorker_Hediff</workerClass>
+		<hediff>AmorQueenRival</hediff>
+		<stackLimit>1</stackLimit>
+		<validWhileDespawned>true</validWhileDespawned>
+		<stages>
+			<li>
+				<baseMoodEffect>-10</baseMoodEffect>
+			</li>
+			<li>
+				<baseMoodEffect>-20</baseMoodEffect>
+			</li>
+			<li>
+				<baseMoodEffect>-40</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
 
-  <!-- Queeix drug thought -->
+	<!-- Genital crush thoughts -->
 
-   <ThoughtDef>
-     <defName>QueeixHighThought</defName>
-     <workerClass>ThoughtWorker_Hediff</workerClass>
-     <hediff>QueeixHigh</hediff>
-     <stackLimit>1</stackLimit>
-     <validWhileDespawned>true</validWhileDespawned>
-     <stages>
-     <li>
-        <baseMoodEffect>3</baseMoodEffect>
-      </li>
-      <li>
-        <baseMoodEffect>7</baseMoodEffect>
-      </li>
-      <li>
-        <baseMoodEffect>11</baseMoodEffect>
-      </li>
-     </stages>
-   </ThoughtDef>
+	<ThoughtDef>
+		<defName>CrushedGenitalsThought</defName>
+		<workerClass>ThoughtWorker_Hediff</workerClass>
+		<hediff>CrushedGenitals</hediff>
+		<stackLimit>1</stackLimit>
+		<validWhileDespawned>true</validWhileDespawned>
+		<nullifyingTraits>
+			<li>Masochist</li>
+		</nullifyingTraits>
+		<stages>
+			<li>
+				<baseMoodEffect>-10</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+
+	<ThoughtDef>
+		<defName>CrushedGenitalsThoughtLiked</defName>
+		<workerClass>ThoughtWorker_Hediff</workerClass>
+		<hediff>CrushedGenitals</hediff>
+		<stackLimit>1</stackLimit>
+		<validWhileDespawned>true</validWhileDespawned>
+		<requiredTraits>
+			<li>Masochist</li>
+		</requiredTraits>
+		<stages>
+			<li>
+				<baseMoodEffect>5</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+
+	<!-- Queeix drug thought -->
+
+	<ThoughtDef>
+		<defName>QueeixHighThought</defName>
+		<workerClass>ThoughtWorker_Hediff</workerClass>
+		<hediff>QueeixHigh</hediff>
+		<stackLimit>1</stackLimit>
+		<validWhileDespawned>true</validWhileDespawned>
+		<stages>
+			<li>
+				<baseMoodEffect>3</baseMoodEffect>
+			</li>
+			<li>
+				<baseMoodEffect>7</baseMoodEffect>
+			</li>
+			<li>
+				<baseMoodEffect>11</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
 
 </Defs>

@@ -1,22 +1,23 @@
 <Defs>
  
-  <TraitDef>
-    <defName>TentacleLover</defName>
-    <commonality>0.1</commonality>
-    <forcedPassions>
-      <li>Animals</li>
-    </forcedPassions>
-    <degreeDatas>
-      <li>
-        <label>TentacleLover</label>
-        <skillGains>
-          <Animals>4</Animals>
-        </skillGains>
-      </li>
-    </degreeDatas>
-        <conflictingTraits>
-      <li>Wimp</li>
-    </conflictingTraits>
-  </TraitDef>
+	<TraitDef>
+		<defName>TentacleLover</defName>
+		<commonality>0.1</commonality>
+		 <forcedPassions>
+			<li>Animals</li>
+		</forcedPassions>
+		<degreeDatas>
+			<li>
+				<label>TentacleLover</label>
+				<skillGains>
+					<Animals>4</Animals>
+				</skillGains>
+			</li>
+		</degreeDatas>
+		<conflictingTraits>
+			<li>Wimp</li>
+			<li MayRequire="vanillaexpanded.vanillatraitsexpanded">VTE_Prude</li>
+		</conflictingTraits>
+	</TraitDef>
 
 </Defs>

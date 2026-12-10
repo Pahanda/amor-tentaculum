@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Defs>
 	<ThingDef ParentName="BaseFilth">
-    <defName>FilthSlime</defName>
+		<defName>FilthSlime</defName>
 		<label>tentacle slime filth</label>
 		<statBases>
 			<Beauty>-30</Beauty>

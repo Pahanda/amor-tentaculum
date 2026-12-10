@@ -653,6 +653,7 @@
     <GeneDef>
         <defName>TStrip</defName>
         <iconPath>Abilities/GenitalLatch</iconPath>
+        <selectionWeight>0</selectionWeight>
         <displayCategory>Cosmetic</displayCategory>
         <displayOrderInCategory>89</displayOrderInCategory>
         <geneClass>EBSGFramework.HediffAdder</geneClass>

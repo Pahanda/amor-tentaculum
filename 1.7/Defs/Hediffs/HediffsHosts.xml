@@ -15,63 +15,6 @@
 				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
 				<baseSeverityPerDay>0.01</baseSeverityPerDay>
 			</li>
-			<li Class="EBSGFramework.HediffCompProperties_TemporarySkillChange">
-				<skillChanges>
-					<li>
-						<skill>Animals</skill>
-						<skillChange>1</skillChange>
-					</li>
-					<li>
-						<skill>Artistic</skill>
-						<skillChange>1</skillChange>
-					</li>
-					<li>
-						<skill>Construction</skill>
-						<skillChange>1</skillChange>
-					</li>
-					<li>
-						<skill>Cooking</skill>
-						<skillChange>1</skillChange>
-					</li>
-					<li>
-						<skill>Crafting</skill>
-						<skillChange>1</skillChange>
-					</li>
-					<li>
-						<skill>Medicine</skill>
-						<skillChange>1</skillChange>
-					</li>
-					<li>
-						<skill>Melee</skill>
-						<skillChange>1</skillChange>
-					</li>
-					<li>
-						<skill>Mining</skill>
-						<skillChange>1</skillChange>
-					</li>
-					<li>
-						<skill>Intellectual</skill>
-						<skillChange>1</skillChange>
-					</li>
-					<li>
-						<skill>Plants</skill>
-						<skillChange>1</skillChange>
-					</li>
-					<li>
-						<skill>Sex</skill>
-						<skillChange>1</skillChange>
-					</li>
-					<li>
-						<skill>Shooting</skill>
-						<skillChange>1</skillChange>
-					</li>
-					<li>
-						<skill>Social</skill>
-						<skillChange>1</skillChange>
-					</li>
-					
-				</skillChanges>
-			</li>
 			<li Class="AmorTentaculum.HediffCompProperties_SelfRegeneration">
 				<passiveRegenInterval>20000~40000</passiveRegenInterval> <!-- 8 to 16 hours -->
 				<passiveRegenPower>0.1</passiveRegenPower>
@@ -494,11 +437,11 @@
 				<skillChanges>
 					<li>
 						<skill MayRequire="rjw.sexperience">Sex</skill>
-						<skillChange>1</skillChange>
+						<skillChange>2</skillChange>
 					</li>
 					<li>
 						<skill>Social</skill>
-						<skillChange>2</skillChange>
+						<skillChange>1</skillChange>
 					</li>
 				</skillChanges>
      	</li>
@@ -1261,14 +1204,6 @@
 						</li>
 					</li>
 				</intervalThings>
-				<onDeathOrRemovalThings>
-					<li>
-						<li>
-							<thing>TentacleSlime</thing>
-							<count>25</count>
-						</li>
-					</li>
-				</onDeathOrRemovalThings>
 			</li>
 		</comps>
 	</HediffDef>
@@ -1839,4 +1774,5 @@
 			</li>
 		</comps>
 	</HediffDef>
+
 </Defs>

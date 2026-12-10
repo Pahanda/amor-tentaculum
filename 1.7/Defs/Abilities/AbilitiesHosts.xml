@@ -387,6 +387,81 @@
 		</comps>
 	</AbilityDef>
 
+	<!-- Ball Crushing -->
+
+	<AbilityDef ParentName="AbilityTouchBase">
+		<defName>GenitalCrush</defName>
+		<iconPath>Abilities/TentacleKiss</iconPath>
+		<category>Tentacle</category>
+		<targetRequired>true</targetRequired>
+		<stunTargetWhileCasting>true</stunTargetWhileCasting>
+		<cooldownTicksRange>600</cooldownTicksRange>
+		<hostile>true</hostile>
+		<casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>
+		<verbProperties>
+			<verbClass>Verb_CastAbilityTouch</verbClass>
+			<range>0</range>
+			<warmupTime>4</warmupTime>
+			<requireLineOfSight>true</requireLineOfSight>
+			<soundCast>Pawn_Melee_HumanBite_Hit</soundCast>
+			<targetParams>
+				<canTargetPawns>true</canTargetPawns>
+				<canTargetAnimals>false</canTargetAnimals>
+				<canTargetBuildings>false</canTargetBuildings>
+				<canTargetMechs>false</canTargetMechs>
+				<canTargetLocations>false</canTargetLocations>
+				<neverTargetHostileFaction>True</neverTargetHostileFaction>
+			</targetParams>
+		</verbProperties>
+		<comps>
+			<li Class="EBSGFramework.CompProperties_AbilityAbilityValidator">
+				<casterHasAnyOfHediffs>
+					<li>TentacleStorage</li>
+				</casterHasAnyOfHediffs>
+				<targetStatLimiters>
+					<Vulnerability>1~999</Vulnerability>
+				</targetStatLimiters>
+				<targetHasNoneOfHediffs>
+					<li>CrushedGenitals</li>
+				</targetHasNoneOfHediffs>
+			</li>
+			<li Class="EBSGFramework.CompProperties_AbilityResourceCost">
+				<resourceCost>0.01</resourceCost>
+				<mainResourceGene>HostTentacleNeed</mainResourceGene>
+			</li>
+			<li Class="EBSGFramework.CompProperties_AbilityGiveMultipleHediffs">
+				<hediffsToGive>
+					<li>
+						<hediffDef>Crush</hediffDef>
+						<bodyParts>
+							<li>Genitals</li>
+						</bodyParts>
+						<severity>7</severity>
+					</li>
+					<li>
+						<hediffDef>CrushedGenitals</hediffDef>
+						<bodyParts>
+							<li>Genitals</li>
+						</bodyParts>
+						<severity>1</severity>
+					</li>
+				</hediffsToGive>
+			</li>
+			<li Class="EBSGFramework.CompProperties_AbilityOffsetNeed">
+				<needOffsets>
+					<li>
+						<need>Suppression</need>
+ 						<offset>0.5</offset>
+   					</li>
+				</needOffsets>
+			</li>
+			<li Class="RimWorld.CompProperties_AbilityEffecterOnTarget">
+				<effecterDef>Damage_HitFlesh</effecterDef>
+				<scale>0.5</scale>
+			</li>
+		</comps>
+	</AbilityDef>
+
 	<!-- Cum Spray -->
 
 	<AbilityDef>
