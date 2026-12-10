@@ -112,7 +112,7 @@
 
 	<!-- This hediff is applied to a pawn targeted by the Courtesans PlacatingKiss ability. -->
 	<HediffDef>
-		<defName>NymphFilthyMind</defName>
+		<defName>CourtesanFilthyMind</defName>
 		<hediffClass>HediffWithComps</hediffClass>
 		<minSeverity>0.01</minSeverity>
 		<maxSeverity>1</maxSeverity>

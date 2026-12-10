@@ -378,7 +378,7 @@
 			<li Class="EBSGFramework.CompProperties_AbilityGiveMultipleHediffs">
 				<hediffsToGive>
 					<li>
-						<hediffDef>NymphFilthyMind</hediffDef>
+						<hediffDef>CourtesanFilthyMind</hediffDef>
 						<onlyBrain>true</onlyBrain>
 						<severity>0.5</severity>
 					</li>

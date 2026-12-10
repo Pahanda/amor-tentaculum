@@ -63,11 +63,11 @@
 
 	<!-- Host ability hediffs -->
 
-	<NymphFilthyMind.label>salacious thoughts</NymphFilthyMind.label>
-	<NymphFilthyMind.description>The Courtesan's tentacles have filled this persons mind with filthy imagery.</NymphFilthyMind.description>
-	<NymphFilthyMind.stages.0.label>distracting</NymphFilthyMind.stages.0.label>
-	<NymphFilthyMind.stages.1.label>intrusive</NymphFilthyMind.stages.1.label>
-	<NymphFilthyMind.stages.2.label>obsessive</NymphFilthyMind.stages.2.label>
+	<CourtesanFilthyMind.label>salacious thoughts</CourtesanFilthyMind.label>
+	<CourtesanFilthyMind.description>The Courtesan's tentacles have filled this persons mind with filthy imagery.</CourtesanFilthyMind.description>
+	<CourtesanFilthyMind.stages.0.label>distracting</CourtesanFilthyMind.stages.0.label>
+	<CourtesanFilthyMind.stages.1.label>intrusive</CourtesanFilthyMind.stages.1.label>
+	<CourtesanFilthyMind.stages.2.label>obsessive</CourtesanFilthyMind.stages.2.label>
 
 	<CourtesanSeduction.label>courtesan's kiss</CourtesanSeduction.label>
 	<CourtesanSeduction.description>The Courtesan's tentacles have put this persons body into a weakened state.</CourtesanSeduction.description>

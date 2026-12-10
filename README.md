@@ -20,12 +20,12 @@ Finally, this mod is being developed exclusively for the 1.7 RimWorld client (wh
 
 ## Development
 * PahandaBear - Dev, Code, Concepts, Fics, General Chaos
-* FoxiSugoi - Code Assistance, Concepts
+* FoxiSugoi - Balance Guru, Code Assistance, Concepts
 * IlovaAdas - Code Assistance, Concepts
 
 ## Art
 * [SorchedRose9](https://linktr.ee/Scorched_Rose9) (commission her!). She created the original mod assets, provide a bunch more, and has been a **huge** help in making this a reality.
-* [R18Research](https://bsky.app/profile/r18research.bsky.social). Created the powered armor textures.
+* [R18Research](https://bsky.app/profile/r18research.bsky.social). Created the bodysuit textures.
 
 General thanks to the RJW Discord community (in addition to those listed above, who have directly contributed), who have been excellent for ideas, testing, bug fixes, and general support. You folks are awesome.
 

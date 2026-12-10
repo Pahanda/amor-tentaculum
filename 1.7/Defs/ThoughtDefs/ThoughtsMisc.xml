@@ -21,9 +21,9 @@
 	<!-- Placation penalty mood thought -->
 
 	<ThoughtDef>
-		<defName>NymphFilthyMindThought</defName>
+		<defName>CourtesanFilthyMindThought</defName>
 		<workerClass>ThoughtWorker_Hediff</workerClass>
-		<hediff>NymphFilthyMind</hediff>
+		<hediff>CourtesanFilthyMind</hediff>
 		<stackLimit>1</stackLimit>
 		<validWhileDespawned>true</validWhileDespawned>
 		<stages>
