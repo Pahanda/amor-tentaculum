@@ -1,0 +1,269 @@
+<Defs>
+
+	<ThingDef Name="BodyPartTentBionicBase" ParentName="BodyPartBase" Abstract="True">
+		<techLevel>Spacer</techLevel>
+		<thingCategories>
+		<li>BodyPartsBionic</li>
+		</thingCategories>
+		<graphicData>
+			<texPath>Things/Item/Health/HealthItem</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>0.80</drawSize>
+			<color>(189,169,118)</color>
+		</graphicData>
+		<tradeTags>
+			<li>Bionic</li>
+		</tradeTags>
+		<statBases>
+			<WorkToMake>26000</WorkToMake>
+		</statBases>
+		<recipeMaker>
+			<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+			<workSkill>Crafting</workSkill>
+			<effectWorking>Smith</effectWorking>
+			<soundWorking>Recipe_Smith</soundWorking>
+			<unfinishedThingDef>UnfinishedHealthItemBionic</unfinishedThingDef>
+			<skillRequirements>
+				<Crafting>8</Crafting>
+			</skillRequirements>
+			<researchPrerequisite>Bionics</researchPrerequisite>
+			<recipeUsers>
+				<li>FabricationBench</li>
+			</recipeUsers>
+			<displayPriority>300</displayPriority>
+		</recipeMaker>
+	</ThingDef>
+
+	<!-- Uterine incubator -->
+
+	<HediffDef ParentName="ImplantHediffBase">
+		<hediffClass>HediffWithComps</hediffClass>
+		<defName>UterineIncubator</defName>
+		<descriptionHyperlinks><ThingDef>UterineIncubator</ThingDef></descriptionHyperlinks>
+		<initialSeverity>1</initialSeverity>
+		<maxSeverity>1</maxSeverity>
+		<spawnThingOnRemoved>UterineIncubator</spawnThingOnRemoved>
+		<stages>
+			<li>
+				<hungerRateFactorOffset>0.15</hungerRateFactorOffset>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<ThingDef ParentName="BodyPartTentBionicBase">
+		<defName>UterineIncubator</defName>
+		<descriptionHyperlinks>
+			<RecipeDef>InstallUterineIncubator</RecipeDef>
+		</descriptionHyperlinks>
+		<generateAllowChance>0</generateAllowChance>
+		<tradeability>Sellable</tradeability>
+		<statBases>
+			<WorkToMake>26000</WorkToMake>
+			<MarketValue>925</MarketValue>
+		</statBases>
+		<recipeMaker>
+			<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+			<workSkill>Crafting</workSkill>
+			<effectWorking>Smith</effectWorking>
+			<soundWorking>Recipe_Smith</soundWorking>
+			<unfinishedThingDef>UnfinishedHealthItemBionic</unfinishedThingDef>
+			<skillRequirements>
+				<Crafting>8</Crafting>
+			</skillRequirements>
+			<researchPrerequisite>ATImplantHost</researchPrerequisite>
+			<recipeUsers>
+				<li>FabricationBench</li>
+			</recipeUsers>
+		</recipeMaker>
+		<costList>
+			<Plasteel>10</Plasteel>
+			<ComponentSpacer>3</ComponentSpacer>
+		</costList>
+	</ThingDef>
+
+	<RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+	<defName>InstallUterineIncubator</defName>
+		<descriptionHyperlinks>
+			<ThingDef>UterineIncubator</ThingDef>
+			<HediffDef>UterineIncubator</HediffDef>
+		 </descriptionHyperlinks>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>UterineIncubator</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>UterineIncubator</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<appliedOnFixedBodyParts>
+			<li>Genitals</li>
+		</appliedOnFixedBodyParts>
+		<addsHediff>UterineIncubator</addsHediff>
+		<deathOnFailedSurgeryChance>0</deathOnFailedSurgeryChance>
+	</RecipeDef>
+
+	<!-- Anal speculum -->
+
+	<HediffDef ParentName="ImplantHediffBase">
+		<hediffClass>HediffWithComps</hediffClass>
+		<defName>AnalSpeculum</defName>
+		<descriptionHyperlinks>
+			<ThingDef>AnalSpeculum</ThingDef>
+		</descriptionHyperlinks>
+		<spawnThingOnRemoved>AnalSpeculum</spawnThingOnRemoved>
+		<stages>
+			<li>
+				<statOffsets>
+					<TStorage>0.3</TStorage>
+					<MoveSpeed>-0.05</MoveSpeed>
+				</statOffsets>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<ThingDef ParentName="BodyPartTentBionicBase">
+		<defName>AnalSpeculum</defName>
+		<descriptionHyperlinks>
+			<RecipeDef>InstallAnalSpeculum</RecipeDef>
+		</descriptionHyperlinks>
+		<generateAllowChance>0</generateAllowChance>
+		<tradeability>Sellable</tradeability>
+		<statBases>
+			<WorkToMake>26000</WorkToMake>
+			<MarketValue>925</MarketValue>
+		</statBases>
+		<recipeMaker>
+			<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+			<workSkill>Crafting</workSkill>
+			<effectWorking>Smith</effectWorking>
+			<soundWorking>Recipe_Smith</soundWorking>
+			<unfinishedThingDef>UnfinishedHealthItemBionic</unfinishedThingDef>
+			<skillRequirements>
+				<Crafting>8</Crafting>
+			</skillRequirements>
+			<researchPrerequisite>ATImplantHost</researchPrerequisite>
+			<recipeUsers>
+				<li>FabricationBench</li>
+			</recipeUsers>
+		</recipeMaker>
+		<costList>
+			<Plasteel>35</Plasteel>
+			<ComponentSpacer>1</ComponentSpacer>
+		</costList>
+	</ThingDef>
+
+	<RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+		<defName>InstallAnalSpeculum</defName>
+		 <descriptionHyperlinks>
+			<ThingDef>AnalSpeculum</ThingDef>
+			<HediffDef>AnalSpeculum</HediffDef>
+		</descriptionHyperlinks>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>AnalSpeculum</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>AnalSpeculum</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<appliedOnFixedBodyParts>
+			<li>Anus</li>
+		</appliedOnFixedBodyParts>
+		<addsHediff>AnalSpeculum</addsHediff>
+		<deathOnFailedSurgeryChance>0</deathOnFailedSurgeryChance>
+	</RecipeDef>
+
+	<!-- Storage stomach -->
+
+	<HediffDef ParentName="ImplantHediffBase">
+		<hediffClass>HediffWithComps</hediffClass>
+		<defName>StorageStomach</defName>
+		<descriptionHyperlinks>
+			<ThingDef>StorageStomach</ThingDef>
+		</descriptionHyperlinks>
+		<spawnThingOnRemoved>StorageStomach</spawnThingOnRemoved>
+		<stages>
+			<li>
+				<partEfficiencyOffset>-0.3</partEfficiencyOffset>
+				<statOffsets>
+					<TStorage>0.4</TStorage>
+					<MoveSpeed>-0.05</MoveSpeed>
+				</statOffsets>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<ThingDef ParentName="BodyPartTentBionicBase">
+		<defName>StorageStomach</defName>
+		<descriptionHyperlinks>
+			<RecipeDef>InstallStorageStomach</RecipeDef>
+		</descriptionHyperlinks>
+		<generateAllowChance>0</generateAllowChance>
+		<tradeability>Sellable</tradeability>
+		<statBases>
+			<WorkToMake>26000</WorkToMake>
+			<MarketValue>925</MarketValue>
+		</statBases>
+		<recipeMaker>
+			<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+			<workSkill>Crafting</workSkill>
+			<effectWorking>Smith</effectWorking>
+			<soundWorking>Recipe_Smith</soundWorking>
+			<unfinishedThingDef>UnfinishedHealthItemBionic</unfinishedThingDef>
+			<skillRequirements>
+				<Crafting>8</Crafting>
+			</skillRequirements>
+			<researchPrerequisite>ATImplantHost</researchPrerequisite>
+			<recipeUsers>
+				<li>FabricationBench</li>
+			</recipeUsers>
+		</recipeMaker>
+		<costList>
+			<Plasteel>30</Plasteel>
+			<ComponentSpacer>2</ComponentSpacer>
+		</costList>
+	</ThingDef>
+
+	<RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
+		<defName>InstallStorageStomach</defName>
+		<descriptionHyperlinks>
+			<ThingDef>StorageStomach</ThingDef>
+			<HediffDef>StorageStomach</HediffDef>
+		</descriptionHyperlinks>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>StorageStomach</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>StorageStomach</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<appliedOnFixedBodyParts>
+			<li>Stomach</li>
+		</appliedOnFixedBodyParts>
+		<addsHediff>StorageStomach</addsHediff>
+		<deathOnFailedSurgeryChance>0</deathOnFailedSurgeryChance>
+	</RecipeDef>
+
+</Defs>

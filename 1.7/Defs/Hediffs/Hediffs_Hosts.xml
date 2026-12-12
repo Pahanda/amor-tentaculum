@@ -6,10 +6,8 @@
 		<defName>AmorQueenHost</defName>
 		<hediffClass>HediffWithComps</hediffClass>
 		<defaultLabelColor>(203,120,227)</defaultLabelColor>
-		<scenarioCanAdd>true</scenarioCanAdd>
-		<maxSeverity>1</maxSeverity>
 		<isBad>false</isBad>
-		<tendable>false</tendable>
+		<maxSeverity>1</maxSeverity>
 		<comps>
 			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
 				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
@@ -153,10 +151,8 @@
 		<defName>AmorBaronessHost</defName>
 		<hediffClass>HediffWithComps</hediffClass>
 		<defaultLabelColor>(203,120,227)</defaultLabelColor>
-		<scenarioCanAdd>true</scenarioCanAdd>
-		<maxSeverity>1</maxSeverity>
 		<isBad>false</isBad>
-		<tendable>false</tendable>
+		<maxSeverity>1</maxSeverity>
 		<comps>
 			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
 				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
@@ -284,10 +280,8 @@
 		<defName>AmorGovernessHost</defName>
 		<hediffClass>HediffWithComps</hediffClass>
 		<defaultLabelColor>(203,120,227)</defaultLabelColor>
-		<scenarioCanAdd>true</scenarioCanAdd>
-		<maxSeverity>1</maxSeverity>
 		<isBad>false</isBad>
-		<tendable>false</tendable>
+		<maxSeverity>1</maxSeverity>
 		<comps>
 			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
 				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
@@ -424,10 +418,8 @@
 		<defName>AmorCourtesanHost</defName>
 		<hediffClass>HediffWithComps</hediffClass>
 		<defaultLabelColor>(203,120,227)</defaultLabelColor>
-		<scenarioCanAdd>true</scenarioCanAdd>
-		<maxSeverity>1</maxSeverity>
 		<isBad>false</isBad>
-		<tendable>false</tendable>
+		<maxSeverity>1</maxSeverity>
 		<comps>
 			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
 				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
@@ -566,10 +558,8 @@
 		<defName>AmorBaronHost</defName>
 		<hediffClass>HediffWithComps</hediffClass>
 		<defaultLabelColor>(203,120,227)</defaultLabelColor>
-		<scenarioCanAdd>true</scenarioCanAdd>
-		<maxSeverity>1</maxSeverity>
 		<isBad>false</isBad>
-		<tendable>false</tendable>
+		<maxSeverity>1</maxSeverity>
 		<comps>
 			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
 				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
@@ -699,10 +689,8 @@
 		<defName>AmorRogueHost</defName>
 		<hediffClass>HediffWithComps</hediffClass>
 		<defaultLabelColor>(203,120,227)</defaultLabelColor>
-		<scenarioCanAdd>true</scenarioCanAdd>
-		<maxSeverity>1</maxSeverity>
 		<isBad>false</isBad>
-		<tendable>false</tendable>
+		<maxSeverity>1</maxSeverity>
 		<comps>
 			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
 				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
@@ -814,10 +802,8 @@
 		<defName>AmorChevalierHost</defName>
 		<hediffClass>HediffWithComps</hediffClass>
 		<defaultLabelColor>(203,120,227)</defaultLabelColor>
-		<scenarioCanAdd>true</scenarioCanAdd>
-		<maxSeverity>1</maxSeverity>
 		<isBad>false</isBad>
-		<tendable>false</tendable>
+		<maxSeverity>1</maxSeverity>
 		<comps>
 			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
 				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
@@ -937,10 +923,8 @@
 		<defName>AmorServantHost</defName>
 		<hediffClass>HediffWithComps</hediffClass>
 		<defaultLabelColor>(203,120,227)</defaultLabelColor>
-		<scenarioCanAdd>true</scenarioCanAdd>
-		<maxSeverity>1</maxSeverity>
 		<isBad>false</isBad>
-		<tendable>false</tendable>
+		<maxSeverity>1</maxSeverity>
 		<comps>
 			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
 				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
@@ -1060,6 +1044,7 @@
 		<defName>TentacleStorage</defName>
 		<hediffClass>HediffWithComps</hediffClass>
 		<defaultLabelColor>(203,120,227)</defaultLabelColor>
+		<isBad>false</isBad>
 		<initialSeverity>1</initialSeverity>
 		<maxSeverity>1</maxSeverity>
 		<stages>
@@ -1071,11 +1056,9 @@
 
 	<HediffDef>
 		<defName>OrganElasticity</defName>
-		<isBad>False</isBad>
 		<defaultLabelColor>(255,182,193)</defaultLabelColor>
-		<everCurableByItem>False</everCurableByItem>
 		<hediffClass>HediffWithComps</hediffClass>
-		<scenarioCanAdd>False</scenarioCanAdd>
+		<isBad>false</isBad>
 		<minSeverity>1</minSeverity>
 		<maxSeverity>10</maxSeverity>
 		<initialSeverity>1</initialSeverity>
@@ -1156,12 +1139,11 @@
 	<HediffDef>
 		<defName>AmorQueenSlimeProduction</defName>
 		<defaultLabelColor>(203,120,227)</defaultLabelColor>
-		<everCurableByItem>false</everCurableByItem>
 		<initialSeverity>0.001</initialSeverity>
+		<isBad>false</isBad>
 		<keepOnBodyPartRestoration>True</keepOnBodyPartRestoration>
 		<stages />
 		<hediffClass>HediffWithComps</hediffClass>
-		<scenarioCanAdd>false</scenarioCanAdd>
 		<comps>
 			<li Class="EBSGFramework.HediffCompProperties_CreateItems">
 				<intervalTicks>10000</intervalTicks>
@@ -1215,6 +1197,7 @@
 		<description>The presence of another Queen is causing extreme irritation. Things might get out of control if this situation isn't resolved quickly...</description>
 		<initialSeverity>0.01</initialSeverity>
 		<maxSeverity>1</maxSeverity>
+		<everCurableByItem>False</everCurableByItem>
 		<stages>
 			<li>
 				<minSeverity>0.01</minSeverity>
@@ -1280,6 +1263,7 @@
 		<defName>TentacleLimbVagina</defName>
 		<hediffClass>HediffWithComps</hediffClass>
 		<defaultLabelColor>(255,182,193)</defaultLabelColor>
+		<isBad>false</isBad>
 		<minSeverity>1</minSeverity>
 		<initialSeverity>1</initialSeverity>
 		<maxSeverity>5</maxSeverity>
@@ -1416,6 +1400,7 @@
 		<defName>TentacleLimbAnus</defName>
 		<hediffClass>HediffWithComps</hediffClass>
 		<defaultLabelColor>(255,182,193)</defaultLabelColor>
+		<isBad>false</isBad>
 		<minSeverity>1</minSeverity>
 		<initialSeverity>1</initialSeverity>
 		<maxSeverity>5</maxSeverity>
@@ -1556,6 +1541,7 @@
 		<defName>TentacleInfestedAnus</defName>
 		<hediffClass>HediffWithComps</hediffClass>
 		<defaultLabelColor>(255,20,147)</defaultLabelColor>
+		<isBad>false</isBad>
 		<minSeverity>0.001</minSeverity>
 		<initialSeverity>0.001</initialSeverity>
 		<maxSeverity>1</maxSeverity>
@@ -1611,6 +1597,7 @@
 		<defName>TentacleInfestedStomach</defName>
 		<hediffClass>HediffWithComps</hediffClass>
 		<defaultLabelColor>(255,20,147)</defaultLabelColor>
+		<isBad>false</isBad>
 		<minSeverity>0.001</minSeverity>
 		<initialSeverity>0.001</initialSeverity>
 		<maxSeverity>1</maxSeverity>
@@ -1676,6 +1663,7 @@
 		<defName>TentacleInfestedVagina</defName>
 		<hediffClass>HediffWithComps</hediffClass>
 		<defaultLabelColor>(255,20,147)</defaultLabelColor>
+		<isBad>false</isBad>
 		<minSeverity>0.001</minSeverity>
 		<initialSeverity>0.001</initialSeverity>
 		<maxSeverity>1</maxSeverity>
@@ -1734,9 +1722,9 @@
 	<HediffDef>
 		<defName>SquirmerAssistanceActive</defName>
 		<hediffClass>HediffWithComps</hediffClass>
+		<isBad>false</isBad>
 		<initialSeverity>1</initialSeverity>
 		<maxSeverity>1</maxSeverity>
-		<isBad>false</isBad>
 		<stages>
 			<li>
 				<minSeverity>0.001</minSeverity>
@@ -1758,9 +1746,9 @@
 	<HediffDef>
 		<defName>RogueInvisibilityActive</defName>
 		<hediffClass>HediffWithComps</hediffClass>
+		<isBad>false</isBad>
 		<initialSeverity>1</initialSeverity>
 		<maxSeverity>1</maxSeverity>
-		<isBad>false</isBad>
 		<comps>
 			<li Class="HediffCompProperties_Invisibility">
 				<visibleToPlayer>true</visibleToPlayer>

@@ -236,6 +236,7 @@
 	</ThingDef>
 
 	<!-- Bodysuit-->
+
 		<!--
 	<ThingDef ParentName="ArmorHelmetMakeableBase">
 		<defName>TentacleBodysuitHelmet</defName>
@@ -251,7 +252,8 @@
 		</graphicData>
 		<costList>
 			<ComponentSpacer>1</ComponentSpacer>
-			<Plasteel>25</Plasteel>
+			<Plasteel>20</Plasteel>
+			<TentacleLeather>30</TentacleLeather>
 		</costList>
 		<statBases>
 			<WorkToMake>16000</WorkToMake>
@@ -304,27 +306,7 @@
 				<li>FabricationBench</li>
 			</recipeUsers>
 		</recipeMaker>
-		<colorGenerator Class="ColorGenerator_Options">
-			<options>
-				<li>
-					<weight>10</weight>
-					<only>(0.9,0.9,0.9,1)</only>
-				</li>
-				<li>
-					<weight>10</weight>
-					<only>(0.33,0.33,0.33,1)</only>
-				</li>
-				<li>
-					<weight>10</weight>
-					<only>(0.65,0.65,0.65,1)</only>
-				</li>
-				<li>
-					<weight>6</weight>
-					<min>(0.3,0.3,0.3,1)</min>
-					<max>(0.5,0.5,0.5,1)</max>
-				</li>
-			</options>
-		</colorGenerator>
+		<colorGenerator Class="ColorGenerator_StandardApparel"/>
 		<tradeTags>
 			<li>HiTechArmor</li>
 			<li>Armor</li>
@@ -341,12 +323,13 @@
 			<texPath>Things/Items/Apparel/TentacleBodysuit_Female_south</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>1.5</drawSize>
+			<shaderType>CutoutComplex</shaderType>
 		</graphicData>
 		<techLevel>Spacer</techLevel>
 		<costList>
 			<ComponentSpacer>2</ComponentSpacer>
-			<Plasteel>65</Plasteel>
-			<Uranium>5</Uranium>
+			<Plasteel>25</Plasteel>
+			<TentacleLeather>45</TentacleLeather>
 		</costList>
 		<statBases>
 			<MaxHitPoints>240</MaxHitPoints>
@@ -400,31 +383,12 @@
 				<li>FabricationBench</li>
 			</recipeUsers>
 		</recipeMaker>
-		<colorGenerator Class="ColorGenerator_Options">
-			<options>
-				<li>
-					<weight>10</weight>
-					<only>(0.9,0.9,0.9)</only>
-				</li>
-				<li>
-					<weight>10</weight>
-					<only>(0.33,0.33,0.33)</only>
-				</li>
-				<li>
-					<weight>10</weight>
-					<only>(0.65,0.65,0.65)</only>
-				</li>
-				<li>
-					<weight>6</weight>
-					<min>(0.3,0.3,0.3)</min>
-					<max>(0.5,0.5,0.5)</max>
-				</li>
-			</options>
-		</colorGenerator>
+		<colorGenerator Class="ColorGenerator_StandardApparel"/>
 		<tradeTags>
 			<li>HiTechArmor</li>
 			<li>Armor</li>
 		</tradeTags>
 	</ThingDef>
 		-->
+
 </Defs>

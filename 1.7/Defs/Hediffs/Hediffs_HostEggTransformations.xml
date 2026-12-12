@@ -5,6 +5,7 @@
 	<HediffDef Name="EggIncubationFailureBase" Abstract="True">
 		<hediffClass>HediffWithComps</hediffClass>
 		<defaultLabelColor>(170,20,20)</defaultLabelColor>
+		<isBad>false</isBad>
 		<minSeverity>0</minSeverity>
 		<initialSeverity>0</initialSeverity>
 		<maxSeverity>1</maxSeverity>
@@ -85,6 +86,7 @@
 	<HediffDef Name="HostTypeOverrideFailureBase" Abstract="True">
 		<hediffClass>HediffWithComps</hediffClass>
 		<defaultLabelColor>(170,20,20)</defaultLabelColor>
+		<isBad>false</isBad>
 		<minSeverity>0</minSeverity>
 		<initialSeverity>0</initialSeverity>
 		<maxSeverity>1</maxSeverity>
@@ -142,12 +144,10 @@
 	<HediffDef Name="EggIncubationBase" Abstract="True">
 		<hediffClass>HediffWithComps</hediffClass>
 		<defaultLabelColor>(203,120,227)</defaultLabelColor>
-		<scenarioCanAdd>true</scenarioCanAdd>
+		<isBad>false</isBad>
 		<minSeverity>0</minSeverity>
 		<initialSeverity>0.001</initialSeverity>
 		<maxSeverity>1.5</maxSeverity>
-		<isBad>false</isBad>
-		<tendable>false</tendable>
 		<comps>
 			<li Class="HediffCompProperties_MessageAfterTicks">
 				<ticks>60</ticks>

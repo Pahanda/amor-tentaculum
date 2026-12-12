@@ -4,6 +4,7 @@
 		<hediffClass>HediffWithComps</hediffClass>
 		<defName>BroodMotherIncubationCheck</defName>
 		<defaultLabelColor>(240,189,234)</defaultLabelColor>
+		<isBad>false</isBad>
 		<minSeverity>0</minSeverity>
 		<initialSeverity>0.001</initialSeverity>
 		<maxSeverity>4</maxSeverity>
@@ -13,7 +14,7 @@
 			</li>
 		</stages>
 		<comps>
-      <li Class="EBSGFramework.HediffCompProperties_GiveOtherHediffPeriodically">
+			<li Class="EBSGFramework.HediffCompProperties_GiveOtherHediffPeriodically">
 				<hediff>BroodMotherIncubation</hediff>
 				<severity>0.03</severity>
 				<bodyParts>
@@ -46,6 +47,7 @@
 		<hediffClass>HediffWithComps</hediffClass>
 		<defName>BroodMotherIncubation</defName>
 		<defaultLabelColor>(240,189,234)</defaultLabelColor>
+		<isBad>false</isBad>
 		<minSeverity>0</minSeverity>
 		<initialSeverity>0.001</initialSeverity>
 		<maxSeverity>1.5</maxSeverity>
@@ -139,6 +141,7 @@
 		<defName>AmorBroodMotherEggLabor</defName>
 		<hediffClass>HediffWithComps</hediffClass>
 		<defaultLabelColor>(240,189,234)</defaultLabelColor>
+		<isBad>false</isBad>
 		<blocksSleeping>true</blocksSleeping>
 		<stages>
 			<li>
@@ -199,6 +202,7 @@
 		<defName>AmorBroodMotherEggDelivery</defName>
 		<hediffClass>HediffWithComps</hediffClass>
 		<defaultLabelColor>(240,189,234)</defaultLabelColor>
+		<isBad>false</isBad>
 		<blocksSleeping>true</blocksSleeping>
 		<preventsCrawling>true</preventsCrawling>
 		<stages>
