@@ -463,20 +463,25 @@ namespace AmorTentaculum
                                 i++;
                                 if (i > currentMissingParts.Count)
                                 {
-                                    LogHelper.DebugLogMessage($"Unable to find random non-orphaned limb after {i} tries.", LogHelper.LogLevel.Warning);
+                                    LogHelper.DebugLogMessage($"Unable to find random non-orphaned limb after {i} tries. Bionic replacement?", LogHelper.LogLevel.Info);
                                     break;
                                 }
                             }
 
-                            BodyPartRecord part = missingPart.Part;
-                            pawn.health.RemoveHediff(missingPart);
-                            Hediff regenHediff = pawn.health.AddHediff(RimWorld.HediffDefOf.Misc, part);
-                            float partHealth = pawn.health.hediffSet.GetPartHealth(part);
-                            regenHediff.Severity = Math.Max(partHealth - 1f, partHealth * 0.9f);
-                            pawn.health.hediffSet.Notify_Regenerated(partHealth - regenHediff.Severity);
-                            LogHelper.DebugLogMessage($"Restoring missing limb {missingPart.def.defName} in part {missingPart.Part.def.defName} for {partHealth - regenHediff.Severity}.", LogHelper.LogLevel.Debug);
+                            // Only if we actually found a valid one (this handles bionics).
+                            if (i <= currentMissingParts.Count)
+                            {
 
-                            healedOnce = true;
+                                BodyPartRecord part = missingPart.Part;
+                                pawn.health.RemoveHediff(missingPart);
+                                Hediff regenHediff = pawn.health.AddHediff(RimWorld.HediffDefOf.Misc, part);
+                                float partHealth = pawn.health.hediffSet.GetPartHealth(part);
+                                regenHediff.Severity = Math.Max(partHealth - 1f, partHealth * 0.9f);
+                                pawn.health.hediffSet.Notify_Regenerated(partHealth - regenHediff.Severity);
+                                LogHelper.DebugLogMessage($"Restoring missing limb {missingPart.def.defName} in part {missingPart.Part.def.defName} for {partHealth - regenHediff.Severity}.", LogHelper.LogLevel.Debug);
+
+                                healedOnce = true;
+                            }
                         }
                     }
                     SetNextHealingTicks(RegenerationType.Limb);
