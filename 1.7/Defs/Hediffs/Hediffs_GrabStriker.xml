@@ -71,10 +71,11 @@
     </comps>
   </AbilityDef>
 
-  	<HediffDef>
+  <HediffDef>
     <defName>AttachedA</defName>
     <hediffClass>AmorTentaculum.Hediff_StrikerAttachment</hediffClass>
     <defaultLabelColor>(1,1,1)</defaultLabelColor>
+		<isBad>false</isBad>
     <minSeverity>0</minSeverity>
     <initialSeverity>1</initialSeverity>
     <maxSeverity>1</maxSeverity>
@@ -362,6 +363,7 @@
     <defName>AttachedV</defName>
     <hediffClass>AmorTentaculum.Hediff_StrikerAttachment</hediffClass>
     <defaultLabelColor>(1,1,1)</defaultLabelColor>
+		<isBad>false</isBad>
     <minSeverity>0</minSeverity>
     <initialSeverity>1</initialSeverity>
     <maxSeverity>1</maxSeverity>
@@ -500,6 +502,7 @@
     <defName>AttachedP</defName>
     <hediffClass>AmorTentaculum.Hediff_StrikerAttachment</hediffClass>
     <defaultLabelColor>(1,1,1)</defaultLabelColor>
+		<isBad>false</isBad>
     <minSeverity>0</minSeverity>
     <initialSeverity>1</initialSeverity>
     <maxSeverity>1</maxSeverity>

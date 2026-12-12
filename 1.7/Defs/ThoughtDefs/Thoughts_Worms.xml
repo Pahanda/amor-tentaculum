@@ -3,7 +3,7 @@
       <ThoughtDef>
     <defName>IndoWormThought</defName>
     <workerClass>ThoughtWorker_Hediff</workerClass>
-    <hediff>IBworm</hediff>
+    <hediff>IndoWorm</hediff>
     <validWhileDespawned>true</validWhileDespawned>
     <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
     <stages>
@@ -16,9 +16,9 @@
   </ThoughtDef>
 
       <ThoughtDef>
-    <defName>FwormThought</defName>
+    <defName>FeedingWormThought</defName>
     <workerClass>ThoughtWorker_Hediff</workerClass>
-    <hediff>Fworm</hediff>
+    <hediff>FeedingWorm</hediff>
     <validWhileDespawned>true</validWhileDespawned>
     <nullifyingTraits>
       <li>TentacleLover</li>
@@ -37,9 +37,9 @@
   </ThoughtDef>
 
       <ThoughtDef>
-    <defName>FwormThoughtLiked</defName>
+    <defName>FeedingWormThoughtLiked</defName>
     <workerClass>ThoughtWorker_Hediff</workerClass>
-    <hediff>Fworm</hediff>
+    <hediff>FeedingWorm</hediff>
     <validWhileDespawned>true</validWhileDespawned>
 	<requiredTraits>
         <li>TentacleLover</li>

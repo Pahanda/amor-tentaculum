@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<!-- TODO: Implants need a complete rework. -->
+
+	<!-- Indoctrination worm -->
+
+	<HediffDef ParentName="ImplantHediffBase">
+		<defName>IndoWorm</defName>
+		<descriptionHyperlinks>
+			<ThingDef>IndoWorm</ThingDef>
+		</descriptionHyperlinks>
+		<countsAsAddedPartOrImplant>false</countsAsAddedPartOrImplant>
+		<stages>
+			<li>
+				<blocksMentalBreaks>true</blocksMentalBreaks>
+				<blocksInspirations>true</blocksInspirations>
+				<pctAllThoughtNullification>1</pctAllThoughtNullification>
+				<overrideMoodBase>0.9</overrideMoodBase>
+				<partEfficiencyOffset>-0.15</partEfficiencyOffset>
+				<painFactor>0.5</painFactor>
+				<hungerRateFactorOffset>-0.5</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>1</Vulnerability>
+				</statOffsets>
+				<statFactors>
+					<RestFallRateFactor>0.5</RestFallRateFactor>
+				</statFactors>
+				<disablesNeeds>
+					<li>Beauty</li>
+					<li>Outdoors</li>
+				</disablesNeeds>
+			</li>
+		</stages>
+		<spawnThingOnRemoved>IndoWorm</spawnThingOnRemoved>
+	</HediffDef>
+
+	<ThingDef ParentName="BodyPartProstheticBase">
+		<defName>IndoWorm</defName>
+		<descriptionHyperlinks><RecipeDef>InstallIndoWorm</RecipeDef></descriptionHyperlinks>
+		<tradeability>Sellable</tradeability>
+		<graphicData>
+			<texPath>Things/Items/BrainLarve/WLarvae</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<recipeMaker>
+			<researchPrerequisite>ATImplantControl</researchPrerequisite>
+			<recipeUsers>
+				<li>DrugLab</li>
+			</recipeUsers>
+			<soundWorking>Recipe_Drug</soundWorking>
+		</recipeMaker>
+		<costList>
+			<SoftResin>30</SoftResin>
+			<TentacleSlime>5</TentacleSlime>
+		</costList>
+	</ThingDef>
+
+	<RecipeDef ParentName="SurgeryInstallImplantBase">
+		<defName>InstallIndoWorm</defName>
+		<descriptionHyperlinks>
+			<ThingDef>IndoWorm</ThingDef>
+			<HediffDef>IndoWorm</HediffDef>
+		</descriptionHyperlinks>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>IndoWorm</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>IndoWorm</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<appliedOnFixedBodyParts>
+			<li>Brain</li>
+		</appliedOnFixedBodyParts>
+		<addsHediff>IndoWorm</addsHediff>
+	</RecipeDef>
+
+	<RecipeDef ParentName="SurgeryRemoveImplantBase">
+		<defName>RemoveIndoWorm</defName>
+		<descriptionHyperlinks>
+			<ThingDef>IndoWorm</ThingDef>
+			<HediffDef>IndoWorm</HediffDef>
+		</descriptionHyperlinks>
+		<removesHediff>IndoWorm</removesHediff>
+		<!-- TODO: This should probably add some sort of "wearing off" hediff. -->
+	</RecipeDef>
+
+	<!-- Breeding worm -->
+
+	<HediffDef ParentName="ImplantHediffBase">
+		<defName>BreedingWorm</defName>
+		<descriptionHyperlinks>
+			<ThingDef>BreedingWorm</ThingDef>
+		</descriptionHyperlinks>
+		<countsAsAddedPartOrImplant>false</countsAsAddedPartOrImplant>
+		<stages>
+			<li>
+				<hungerRateFactorOffset>0.15</hungerRateFactorOffset>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<offset>0.25</offset>
+					</li>
+					 <li>
+						<capacity>Moving</capacity>
+						<offset>0.25</offset>
+					</li>
+				</capMods>
+				<statOffsets>
+					<SexFrequency>6</SexFrequency>
+					<WorkSpeedGlobal>0.3</WorkSpeedGlobal>
+				</statOffsets>
+				<statFactors>
+					<MeleeDamageFactor>1.25</MeleeDamageFactor>
+				</statFactors>
+			</li>
+		</stages>
+		<spawnThingOnRemoved>BreedingWorm</spawnThingOnRemoved>
+	</HediffDef>
+
+	<ThingDef ParentName="BodyPartProstheticBase">
+		<defName>BreedingWorm</defName>
+		<descriptionHyperlinks>
+			<RecipeDef>InstallBreedingWorm</RecipeDef>
+		</descriptionHyperlinks>
+		<tradeability>Sellable</tradeability>
+		<graphicData>
+			<texPath>Things/Items/BrainLarve/WLarvae</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<recipeMaker>
+			<researchPrerequisite>ATImplantControl</researchPrerequisite>
+			<recipeUsers>
+				<li>DrugLab</li>
+			</recipeUsers>
+			<soundWorking>Recipe_Drug</soundWorking>
+		</recipeMaker>
+		<costList>
+			<SoftResin>30</SoftResin>
+			<TentacleSlime>30</TentacleSlime>
+		</costList>
+	</ThingDef>
+
+	<RecipeDef ParentName="SurgeryInstallImplantBase">
+		<defName>InstallBreedingWorm</defName>
+		<descriptionHyperlinks>
+			<ThingDef>BreedingWorm</ThingDef>
+			<HediffDef>BreedingWorm</HediffDef>
+		</descriptionHyperlinks>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>BreedingWorm</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>BreedingWorm</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<appliedOnFixedBodyParts>
+			<li>Brain</li>
+		</appliedOnFixedBodyParts>
+		<addsHediff>BreedingWorm</addsHediff>
+	</RecipeDef>
+
+	<RecipeDef ParentName="SurgeryRemoveImplantBase">
+		<defName>RemoveBreedingWorm</defName>
+		<descriptionHyperlinks>
+			<ThingDef>BreedingWorm</ThingDef>
+			 <HediffDef>BreedingWorm</HediffDef>
+		</descriptionHyperlinks>
+		<removesHediff>BreedingWorm</removesHediff>
+	</RecipeDef>
+
+	<!-- Feeding worm -->
+
+	<HediffDef ParentName="ImplantHediffBase">
+		<defName>FeedingWorm</defName>
+		<label>Feeding Tentacle</label>
+		<descriptionHyperlinks>
+			<ThingDef>FeedingWorm</ThingDef>
+		</descriptionHyperlinks>
+		<countsAsAddedPartOrImplant>false</countsAsAddedPartOrImplant>
+		<aptitudes>
+			<Social>-20</Social>
+		</aptitudes>
+		<stages>
+			<li>
+				<makeImmuneTo>
+					<li>GutWorms</li>
+				</makeImmuneTo>
+				<partEfficiencyOffset>-0.5</partEfficiencyOffset>
+				<foodPoisoningChanceFactor>0</foodPoisoningChanceFactor>
+				<capMods>
+					<li>
+						<capacity>Eating</capacity>
+						<offset>5.25</offset>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+		<spawnThingOnRemoved>FeedingWorm</spawnThingOnRemoved>
+		<renderNodeProperties>
+			<li Class="PawnRenderNodeProperties_Eye">
+				<workerClass>PawnRenderNodeWorker_HediffEye</workerClass>
+				<texPath>Things/Pawns/Parts/Addons/TentacleM</texPath>
+				<parentTagDef>Head</parentTagDef>
+				<drawSize>1</drawSize>
+				<colorType>Skin</colorType>
+				<drawData>
+					<defaultData>
+						<layer>70</layer>
+						<offset>(0, 0, -0.22)</offset>
+					</defaultData>
+					<dataWest>
+						<flip>true</flip>
+						<layer>-2</layer>
+						<offset>(-0.18, 0, -0.22)</offset>
+					</dataWest>
+					<dataEast>
+						<layer>-2</layer>
+						<offset>(0.18, 0, -0.22)</offset>
+					</dataEast>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+	</HediffDef>
+
+	<ThingDef ParentName="BodyPartProstheticBase">
+		<defName>FeedingWorm</defName>
+		<descriptionHyperlinks><RecipeDef>InstallFeedingWorm</RecipeDef></descriptionHyperlinks>
+		<tradeability>Sellable</tradeability>
+		<recipeMaker>
+			<researchPrerequisite>ATImplantBasic</researchPrerequisite>
+			<recipeUsers>
+				<li>DrugLab</li>
+			</recipeUsers>
+			<soundWorking>Recipe_Drug</soundWorking>
+		</recipeMaker>
+		<costList>
+			<SoftResin>30</SoftResin>
+			<TentacleSlime>1</TentacleSlime>
+		</costList>
+	</ThingDef>
+
+	<RecipeDef ParentName="SurgeryInstallImplantBase">
+		<defName>InstallFeedingWorm</defName>
+		<descriptionHyperlinks>
+			<ThingDef>FeedingWorm</ThingDef>
+			<HediffDef>FeedingWorm</HediffDef>
+		</descriptionHyperlinks>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>FeedingWorm</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>FeedingWorm</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<appliedOnFixedBodyParts>
+			<li>Jaw</li>
+		</appliedOnFixedBodyParts>
+		<addsHediff>FeedingWorm</addsHediff>
+	</RecipeDef>
+
+	<RecipeDef ParentName="SurgeryRemoveImplantBase">
+		<defName>RemoveFeedingWorm</defName>
+		<descriptionHyperlinks>
+			<ThingDef>FeedingWorm</ThingDef>
+			<HediffDef>FeedingWorm</HediffDef>
+		</descriptionHyperlinks>
+		<removesHediff>FeedingWorm</removesHediff>
+	</RecipeDef>
+
+</Defs>

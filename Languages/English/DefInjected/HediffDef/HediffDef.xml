@@ -32,29 +32,29 @@
 
 	<!-- Implants/Bionics -->
 
-	<IBworm.label>indoctrination worm</IBworm.label>
-	<IBworm.labelNoun>an indoctrination worm</IBworm.labelNoun>
-	<IBworm.description>A parisitic worm, attached to the brain stem. Keeps the victim content and ready to die, even under horrible conditions.</IBworm.description>
+	<IndoWorm.label>indoctrination worm</IndoWorm.label>
+	<IndoWorm.labelNoun>an indoctrination worm</IndoWorm.labelNoun>
+	<IndoWorm.description>A parisitic worm, attached to the brain stem. Keeps the victim content and ready to die, even under horrible conditions.</IndoWorm.description>
 
-	<Bworm.label>breeding worm</Bworm.label>
-	<Bworm.labelNoun>a breeding worm</Bworm.labelNoun>
-	<Bworm.description>A parisitic worm, attached to the brain stem. Keeps the victim aroused, energetic, and agressive.</Bworm.description>
+	<BreedingWorm.label>breeding worm</BreedingWorm.label>
+	<BreedingWorm.labelNoun>a breeding worm</BreedingWorm.labelNoun>
+	<BreedingWorm.description>A parisitic worm, attached to the brain stem. Keeps the victim aroused, energetic, and agressive.</BreedingWorm.description>
 
-	<Fworm.label>feeding worm</Fworm.label>
-	<Fworm.labelNoun>a feeding worm</Fworm.labelNoun>
-	<Fworm.description>A tentacle living in the esophagus. Rapidly digests food for the host and injects it as a slurry into their stomach. Grants immunity to gut worms and food poisoning.</Fworm.description>
+	<FeedingWorm.label>feeding worm</FeedingWorm.label>
+	<FeedingWorm.labelNoun>a feeding worm</FeedingWorm.labelNoun>
+	<FeedingWorm.description>A tentacle living in the esophagus. Rapidly digests food for the host and injects it as a slurry into their stomach. Grants immunity to gut worms and food poisoning.</FeedingWorm.description>
 
 	<UterineIncubator.label>uterine incubator</UterineIncubator.label>
 	<UterineIncubator.labelNoun>a uterine incubator</UterineIncubator.labelNoun>
 	<UterineIncubator.description>An artificial implant inside the Host's womb which aids in the incubation of Amor Brood Mother eggs.</UterineIncubator.description>
 
-	<ImplantAnalSpeculum.label>anal speculum</ImplantAnalSpeculum.label>
-	<ImplantAnalSpeculum.labelNoun>an anal speculum</ImplantAnalSpeculum.labelNoun>
-	<ImplantAnalSpeculum.description>An implanted speculum that permanently forces the rectum further open, allowing for additional tentacle capacity.</ImplantAnalSpeculum.description>
+	<AnalSpeculum.label>anal speculum</AnalSpeculum.label>
+	<AnalSpeculum.labelNoun>an anal speculum</AnalSpeculum.labelNoun>
+	<AnalSpeculum.description>An implanted speculum that permanently forces the rectum further open, allowing for additional tentacle capacity.</AnalSpeculum.description>
 
-	<ImplantStorageStomach.label>storage stomach</ImplantStorageStomach.label>
-	<ImplantStorageStomach.labelNoun>a storage stomach</ImplantStorageStomach.labelNoun>
-	<ImplantStorageStomach.description>A stomach replacement that lets ingested tentacles handle digestive processes for the Host. This affords the Host with additional tentacle capacity.</ImplantStorageStomach.description>
+	<StorageStomach.label>storage stomach</StorageStomach.label>
+	<StorageStomach.labelNoun>a storage stomach</StorageStomach.labelNoun>
+	<StorageStomach.description>A stomach replacement that lets ingested tentacles handle digestive processes for the Host. This affords the Host with additional tentacle capacity.</StorageStomach.description>
 
 	<!-- Worn Equipment -->
 

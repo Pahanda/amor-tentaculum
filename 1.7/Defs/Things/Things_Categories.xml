@@ -23,5 +23,11 @@
 		<parent>Manufactured</parent>
 		<iconPath>Things/Items/Catalyst/Catalyst</iconPath>
 	</ThingCategoryDef>
+
+	<StuffCategoryDef>
+		<defName>Resinous</defName>
+		<destroySoundSmall>BuildingDestroyed_Soft_Small</destroySoundSmall>
+		<destroySoundMedium>BuildingDestroyed_Soft_Medium</destroySoundMedium>
+	</StuffCategoryDef>
 	
 </Defs>

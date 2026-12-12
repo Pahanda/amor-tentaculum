@@ -3,6 +3,7 @@
 	<HediffDef Name="HostTransformBase" Abstract="True">
 		<hediffClass>HediffWithComps</hediffClass>
 		<defaultLabelColor>(255,20,147)</defaultLabelColor>
+		<isBad>false</isBad>
 		<minSeverity>0.001</minSeverity>
 		<initialSeverity>0.001</initialSeverity>
 		<maxSeverity>1</maxSeverity>
