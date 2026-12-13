@@ -18,7 +18,7 @@ namespace AmorTentaculum
             Warning = 3,
             Error = 4
         }
-        public static void DebugLogMessage(string message, LogLevel severity)
+        public static void DebugLogMessage(string message, LogLevel severity = LogLevel.Debug)
         {
             if (AmorTentaculumModSettings.enableLogging)
             {
