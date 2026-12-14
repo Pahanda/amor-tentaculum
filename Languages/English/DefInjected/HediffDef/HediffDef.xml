@@ -34,11 +34,11 @@
 
 	<IndoWorm.label>indoctrination worm</IndoWorm.label>
 	<IndoWorm.labelNoun>an indoctrination worm</IndoWorm.labelNoun>
-	<IndoWorm.description>A parisitic worm, attached to the brain stem. Keeps the victim content and ready to die, even under horrible conditions.</IndoWorm.description>
+	<IndoWorm.description>A parisitic worm attached to the brain stem. Keeps the victim content and ready to die, even under horrible conditions.</IndoWorm.description>
 
 	<BreedingWorm.label>breeding worm</BreedingWorm.label>
 	<BreedingWorm.labelNoun>a breeding worm</BreedingWorm.labelNoun>
-	<BreedingWorm.description>A parisitic worm, attached to the brain stem. Keeps the victim aroused, energetic, and agressive.</BreedingWorm.description>
+	<BreedingWorm.description>A parisitic worm attached to the brain stem. Keeps the victim aroused, energetic, and agressive.</BreedingWorm.description>
 
 	<FeedingWorm.label>feeding worm</FeedingWorm.label>
 	<FeedingWorm.labelNoun>a feeding worm</FeedingWorm.labelNoun>

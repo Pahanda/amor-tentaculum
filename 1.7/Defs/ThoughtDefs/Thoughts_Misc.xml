@@ -19,7 +19,7 @@
 	</ThoughtDef>
 
 	<!-- Placation penalty mood thought -->
-
+	<!--
 	<ThoughtDef>
 		<defName>CourtesanFilthyMindThought</defName>
 		<workerClass>ThoughtWorker_Hediff</workerClass>
@@ -38,6 +38,7 @@
 			</li>
 		</stages>
 	</ThoughtDef>
+	-->
 
 	<!-- Multiple Queen penalty thought -->
 
