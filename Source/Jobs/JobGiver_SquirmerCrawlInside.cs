@@ -68,6 +68,7 @@ namespace AmorTentaculum
                     LogHelper.DebugLogMessage($"Rejecting pawn {tempPawn.Name} for tentacle ingestion because it's too far away.", LogHelper.LogLevel.Trace);
                     continue;
                 }
+                /*
                 if (pawn.GetRoom(RegionType.Set_Passable) != tempPawn.GetRoom(RegionType.Set_Passable))
                 {
                     LogHelper.DebugLogMessage($"Rejecting pawn {tempPawn.Name} for tentacle ingestion because it's unreachable.", LogHelper.LogLevel.Trace);
@@ -82,6 +83,7 @@ namespace AmorTentaculum
                     LogHelper.DebugLogMessage($"Rejecting pawn {tempPawn.Name} for tentacle ingestion because it's not casually interactable.", LogHelper.LogLevel.Trace);
                     continue;
                 }
+                */
                 if (!tempPawn.health.hediffSet.HasHediff(InternalDefOf.TentacleStorage))
                 {
                     LogHelper.DebugLogMessage($"Rejecting pawn {tempPawn.Name} for tentacle ingestion because it does not have the Tentacle Storage hediff.", LogHelper.LogLevel.Trace);
