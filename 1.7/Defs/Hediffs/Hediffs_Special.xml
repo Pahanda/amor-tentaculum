@@ -79,7 +79,7 @@
 	<HediffDef>
 		<defName>CourtesanSeduction</defName>
 		<hediffClass>HediffWithComps</hediffClass>
-		<minSeverity>0.01</minSeverity>
+		<minSeverity>0</minSeverity>
 		<maxSeverity>1</maxSeverity>
 		<isBad>true</isBad>
 		<stages>
@@ -114,7 +114,7 @@
 	<HediffDef>
 		<defName>CourtesanFilthyMind</defName>
 		<hediffClass>HediffWithComps</hediffClass>
-		<minSeverity>0.01</minSeverity>
+		<minSeverity>0</minSeverity>
 		<maxSeverity>1</maxSeverity>
 		<isBad>true</isBad>
 		<stages>
