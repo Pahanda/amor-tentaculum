@@ -117,6 +117,7 @@
 		<minSeverity>0</minSeverity>
 		<maxSeverity>1</maxSeverity>
 		<isBad>true</isBad>
+		<everCurableByItem>false</everCurableByItem>
 		<stages>
 			<li>
 				<minSeverity>0.01</minSeverity>
@@ -160,7 +161,8 @@
 		</stages>
 		<comps>
 			<li Class="HediffCompProperties_SeverityPerDay">
-						<severityPerDay>-0.25</severityPerDay>
+				<severityPerDay>-0.25</severityPerDay>
+				<showDaysToRecover>true</showDaysToRecover>
 			</li>
 		</comps>
 	</HediffDef>
@@ -171,7 +173,8 @@
 		<defaultLabelColor>(.8,0,0)</defaultLabelColor>
 		<minSeverity>0</minSeverity>
 		<maxSeverity>1</maxSeverity>
-		<isBad>false</isBad>
+		<isBad>true</isBad>
+		<everCurableByItem>false</everCurableByItem>
 		<stages>
 			<li>
 				<statOffsets>
@@ -188,6 +191,7 @@
 		<comps>
 			<li Class="HediffCompProperties_SeverityPerDay">
 				<severityPerDay>-0.5</severityPerDay>
+				<showDaysToRecover>true</showDaysToRecover>
 			</li>
 		</comps>
 	</HediffDef>

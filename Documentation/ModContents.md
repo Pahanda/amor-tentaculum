@@ -86,6 +86,7 @@ When constructed for your own colony, will act as a powerful offensive fighter, 
 
 ### Amor Servant
 Research Tier: Basic
+
 A male host specialized for labor and crafting.  Minimal combat potential, but capable of excelling at menial labor.
 
 ### Amor Chevalier
@@ -230,7 +231,7 @@ A buildable trap that releases a swarm of hostile tentacles when triggered.  Ten
 ## Weapons
 
 ### Tentacle Whip
-A whip crafted from tentacle resin and soft flesh.  Not particularly strong for raw damage output, but will inflict paralytic poison that builds up after repeated strikes. Can be used from a distance up to three tiles.
+A whip crafted from tentacle resin and soft flesh.  Not particularly strong for raw damage output, but capable of applying paralytic poison that builds up after repeated strikes. Can be used from a distance of up to three tiles.
 
 ### Resin Sword
 A jagged sword forged from hard tentacle resin. Slower and weaker than conventional weapons, but with exceptional armor penetration.
@@ -319,10 +320,6 @@ Releases stored Tentacles as Amor Squirmers.
 ## Transfer Tentacle
 
 Targets another Host to transfer stored Tentacles.
-
-## Slime Spray
-
-Ejects a conical spray of Tentacle Slime from the host's mouth, which covers a large area.  It does some damage to what it strikes, but also puts out fires.
 
 ## Slime Spray
 

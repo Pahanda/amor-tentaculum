@@ -1491,7 +1491,7 @@
 						<rotationOffset>310</rotationOffset>
 						<flip>true</flip>
 						<layer>90</layer>
-						<offset>(0, 0, -0.5)</offset>
+						<offset>(0, 0, -0.42)</offset>
 					</dataNorth>
 					<dataEast>
 						<rotationOffset>190</rotationOffset>
@@ -1501,7 +1501,7 @@
 					</dataEast>
 					<dataSouth>
 						<rotationOffset>270</rotationOffset>
-						<offset>(-0.2, 0, -0.5)</offset>
+						<offset>(-0.2, 0, -0.4)</offset>
 						<layer>0</layer>
 					</dataSouth>
 					<dataWest>
