@@ -26,6 +26,8 @@ namespace AmorTentaculum
 
         public static GeneDef HostTentacleNeed;
 
+        public static PawnKindDef TentacleSquirmer;
+        public static PawnKindDef TentacleBorer;
 
         // These are from base RJW, but we need to reference them.
         public static BodyPartGroupDef ChestBPG;
@@ -53,5 +55,8 @@ namespace AmorTentaculum
         public static BodyPartDef Jaw;
         public static BodyPartDef Tongue;
         public static BodyPartDef Heart;
+
+        public static WorkGiverDef Mine;
+
     };
 }

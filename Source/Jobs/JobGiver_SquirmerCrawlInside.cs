@@ -11,6 +11,10 @@ namespace AmorTentaculum
 
         protected override Job TryGiveJob(Pawn pawn)
         {
+            // Bail immediately if this isn't a Squirmer.
+            if (pawn.kindDef != InternalDefOf.TentacleSquirmer)
+                return null;
+
             LogHelper.DebugLogMessage($"Entering TryGiveJob for JobGiver_SquirmerCrawlInside for pawn {pawn.Name}...", LogHelper.LogLevel.Trace);
 
             // Make sure the pawn has the proper ability.
