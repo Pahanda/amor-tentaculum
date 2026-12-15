@@ -1,0 +1,1766 @@
+<Defs>
+
+	<!-- Female Hosts-->
+
+	<HediffDef>
+		<defName>AmorQueenHost</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(203,120,227)</defaultLabelColor>
+		<isBad>false</isBad>
+		<maxSeverity>1</maxSeverity>
+		<comps>
+			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
+				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
+				<baseSeverityPerDay>0.01</baseSeverityPerDay>
+			</li>
+			<li Class="AmorTentaculum.HediffCompProperties_SelfRegeneration">
+				<passiveRegenInterval>20000~40000</passiveRegenInterval> <!-- 8 to 16 hours -->
+				<passiveRegenPower>0.1</passiveRegenPower>
+				<genitalsRegenInterval>20000~40000</genitalsRegenInterval> <!-- 8 to 16 hours -->
+				<genitalsRegenPower>0.2</genitalsRegenPower>
+				<limbRegenInterval>30000~60000</limbRegenInterval> <!-- 12 to 24 hours -->
+				<limbRegenPower>0.2</limbRegenPower>
+				<organRegenInterval>30000~60000</organRegenInterval> <!-- 12 to 24 hours -->
+				<organRegenPower>0.2</organRegenPower>
+				<permanentRegenInterval>900000~1800000</permanentRegenInterval> <!-- 15 to 30 days -->
+				
+				<anusRestoredHediffSet>
+					<li>
+						<hediff>TentacleLimbAnus</hediff>
+						<initialSeverity>1</initialSeverity>
+					</li>
+					<li>
+						<hediff>TentacleInfestedAnus</hediff>
+						<initialSeverity>0.5</initialSeverity>
+					</li>
+				</anusRestoredHediffSet>
+				<genitalsRestoredHediffSet>
+					<li>
+						<hediff>TentacleLimbVagina</hediff>
+						<initialSeverity>1</initialSeverity>
+					</li>
+					<li>
+						<hediff>AmorQueenSlimeProduction</hediff>
+						<initialSeverity>0.001</initialSeverity>
+					</li>
+					<li>
+						<hediff>TentacleInfestedVagina</hediff>
+						<initialSeverity>0.5</initialSeverity>
+					</li>
+				</genitalsRestoredHediffSet>
+
+				<organReapplySets>
+					<li>
+						<part>Stomach</part>
+						<reapplySet>
+							<li>
+								<hediff>TentacleInfestedStomach</hediff>
+								<initialSeverity>0.5</initialSeverity>
+							</li>
+						</reapplySet>
+					</li>
+				</organReapplySets>
+				
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<minSeverity>0.01</minSeverity>
+				<restFallFactor>1.25</restFallFactor>
+				<hungerRateFactorOffset>0.6</hungerRateFactorOffset>
+				<statOffsets>
+					<PsychicSensitivity>0.35</PsychicSensitivity>
+					<SexFrequency>0.7</SexFrequency>
+					<ArmorRating_Sharp>0.2</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.3</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.35</ArmorRating_Heat>
+					<ComfyTemperatureMin>-18</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.3</VacuumResistance>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.03</offset>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>0.2</minSeverity>
+				<restFallFactor>1.3</restFallFactor>
+				<hungerRateFactorOffset>0.8</hungerRateFactorOffset>
+				<statOffsets>
+					<PsychicSensitivity>0.5</PsychicSensitivity>
+					<SexFrequency>1.2</SexFrequency>
+					<ArmorRating_Sharp>0.3</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.5</ArmorRating_Heat>
+					<ComfyTemperatureMin>-22</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.6</VacuumResistance>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.05</offset>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>0.6</minSeverity>
+				<restFallFactor>1.35</restFallFactor>
+				<hungerRateFactorOffset>1.1</hungerRateFactorOffset>
+				<statOffsets>
+					<PsychicSensitivity>0.65</PsychicSensitivity>
+					<SexFrequency>1.8</SexFrequency>
+					<ArmorRating_Sharp>0.4</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.6</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.65</ArmorRating_Heat>
+					<ComfyTemperatureMin>-26</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">1</VacuumResistance>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.07</offset>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>1</minSeverity>
+				<restFallFactor>1.4</restFallFactor>
+				<hungerRateFactorOffset>1.5</hungerRateFactorOffset>
+				<statOffsets>
+					<PsychicSensitivity>0.8</PsychicSensitivity>
+					<SexFrequency>2.5</SexFrequency>
+					<ArmorRating_Sharp>0.5</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.75</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.8</ArmorRating_Heat>
+					<ComfyTemperatureMin>-30</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">1</VacuumResistance>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.1</offset>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<HediffDef>
+		<defName>AmorBaronessHost</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(203,120,227)</defaultLabelColor>
+		<isBad>false</isBad>
+		<maxSeverity>1</maxSeverity>
+		<comps>
+			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
+				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
+				<baseSeverityPerDay>0.01</baseSeverityPerDay>
+			</li>
+			<li Class="EBSGFramework.HediffCompProperties_TemporarySkillChange">
+				<skillChanges>
+					<li>
+						<skill>Shooting</skill>
+						<skillChange>2</skillChange>
+					</li>
+				</skillChanges>
+     	</li>
+			<li Class="AmorTentaculum.HediffCompProperties_SelfRegeneration">
+				<passiveRegenInterval>40000~60000</passiveRegenInterval> <!-- 16 to 24 hours -->
+				<passiveRegenPower>0.1</passiveRegenPower>
+				<genitalsRegenInterval>20000~40000</genitalsRegenInterval> <!-- 8 to 16 hours -->
+				<genitalsRegenPower>0.2</genitalsRegenPower>
+				<limbRegenInterval>30000~60000</limbRegenInterval> <!-- 12 to 24 hours -->
+				<limbRegenPower>0.1</limbRegenPower>
+				<organRegenInterval>30000~60000</organRegenInterval> <!-- 12 to 24 hours -->
+				<organRegenPower>0.1</organRegenPower>
+				<permanentRegenInterval>1800000~3600000</permanentRegenInterval> <!-- 30 to 60 days -->
+				
+				<anusRestoredHediffSet>
+					<li>
+						<hediff>TentacleLimbAnus</hediff>
+						<initialSeverity>1</initialSeverity>
+					</li>
+					<li>
+						<hediff>TentacleInfestedAnus</hediff>
+						<initialSeverity>0.5</initialSeverity>
+					</li>
+				</anusRestoredHediffSet>
+				<genitalsRestoredHediffSet>
+					<li>
+						<hediff>TentacleLimbVagina</hediff>
+						<initialSeverity>1</initialSeverity>
+					</li>
+					<li>
+						<hediff>TentacleInfestedVagina</hediff>
+						<initialSeverity>0.5</initialSeverity>
+					</li>
+				</genitalsRestoredHediffSet>
+
+				<organReapplySets>
+					<li>
+						<part>Stomach</part>
+						<reapplySet>
+							<li>
+								<hediff>TentacleInfestedStomach</hediff>
+								<initialSeverity>0.5</initialSeverity>
+							</li>
+						</reapplySet>
+					</li>
+				</organReapplySets>
+				
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<minSeverity>0.01</minSeverity>
+				<restFallFactor>1.2</restFallFactor>
+				<hungerRateFactorOffset>0.3</hungerRateFactorOffset>
+				<statOffsets>
+					<TStorage>0.1</TStorage>
+					<SexFrequency>0.2</SexFrequency>
+					<ArmorRating_Sharp>0.15</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.3</ArmorRating_Heat>
+					<ComfyTemperatureMin>-9</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.1</VacuumResistance>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.01</offset>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>0.2</minSeverity>
+				<restFallFactor>1.25</restFallFactor>
+				<hungerRateFactorOffset>0.45</hungerRateFactorOffset>
+				<statOffsets>
+					<TStorage>0.3</TStorage>
+					<SexFrequency>0.35</SexFrequency>
+					<ArmorRating_Sharp>0.2</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.35</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.4</ArmorRating_Heat>
+					<ComfyTemperatureMin>-13</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.2</VacuumResistance>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.03</offset>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>0.6</minSeverity>
+				<restFallFactor>1.3</restFallFactor>
+				<hungerRateFactorOffset>0.6</hungerRateFactorOffset>
+				<statOffsets>
+					<TStorage>0.5</TStorage>
+					<SexFrequency>0.5</SexFrequency>
+					<ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.5</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.5</ArmorRating_Heat>
+					<ComfyTemperatureMin>-17</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.3</VacuumResistance>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.05</offset>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<HediffDef>
+		<defName>AmorGovernessHost</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(203,120,227)</defaultLabelColor>
+		<isBad>false</isBad>
+		<maxSeverity>1</maxSeverity>
+		<comps>
+			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
+				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
+				<baseSeverityPerDay>0.01</baseSeverityPerDay>
+			</li>
+			<li Class="EBSGFramework.HediffCompProperties_TemporarySkillChange">
+				<skillChanges>
+					<li>
+						<skill>Social</skill>
+						<skillChange>1</skillChange>
+					</li>
+					<li>
+						<skill>Intellectual</skill>
+						<skillChange>1</skillChange>
+					</li>
+				</skillChanges>
+     	</li>
+			<li Class="AmorTentaculum.HediffCompProperties_SelfRegeneration">
+				<passiveRegenInterval>40000~60000</passiveRegenInterval>
+				<!-- 16 to 24 hours -->
+				<passiveRegenPower>0.1</passiveRegenPower>
+				<genitalsRegenInterval>20000~40000</genitalsRegenInterval>
+				<!-- 8 to 16 hours -->
+				<genitalsRegenPower>0.2</genitalsRegenPower>
+				<limbRegenInterval>30000~60000</limbRegenInterval>
+				<!-- 12 to 24 hours -->
+				<limbRegenPower>0.1</limbRegenPower>
+				<organRegenInterval>30000~60000</organRegenInterval>
+				<!-- 12 to 24 hours -->
+				<organRegenPower>0.1</organRegenPower>
+				<permanentRegenInterval>1800000~3600000</permanentRegenInterval>
+				<!-- 30 to 60 days -->
+
+				<anusRestoredHediffSet>
+					<li>
+						<hediff>TentacleLimbAnus</hediff>
+						<initialSeverity>1</initialSeverity>
+					</li>
+					<li>
+						<hediff>TentacleInfestedAnus</hediff>
+						<initialSeverity>0.5</initialSeverity>
+					</li>
+				</anusRestoredHediffSet>
+				<genitalsRestoredHediffSet>
+					<li>
+						<hediff>TentacleLimbVagina</hediff>
+						<initialSeverity>1</initialSeverity>
+					</li>
+					<li>
+						<hediff>TentacleInfestedVagina</hediff>
+						<initialSeverity>0.5</initialSeverity>
+					</li>
+				</genitalsRestoredHediffSet>
+
+				<organReapplySets>
+					<li>
+						<part>Stomach</part>
+						<reapplySet>
+							<li>
+								<hediff>TentacleInfestedStomach</hediff>
+								<initialSeverity>0.5</initialSeverity>
+							</li>
+						</reapplySet>
+					</li>
+				</organReapplySets>
+
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<minSeverity>0.01</minSeverity>
+				<restFallFactor>1.1</restFallFactor>
+				<hungerRateFactorOffset>0.2</hungerRateFactorOffset>
+				<statOffsets>
+					<ResearchSpeed>0.15</ResearchSpeed>
+					<SexFrequency>0.2</SexFrequency>
+					<ArmorRating_Sharp>0.1</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.2</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.3</ArmorRating_Heat>
+					<ComfyTemperatureMin>-8</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.1</VacuumResistance>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.01</offset>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>0.2</minSeverity>
+				<restFallFactor>1.15</restFallFactor>
+				<hungerRateFactorOffset>0.3</hungerRateFactorOffset>
+				<statOffsets>
+					<ResearchSpeed>0.2</ResearchSpeed>
+					<SexFrequency>0.3</SexFrequency>
+					<ArmorRating_Sharp>0.15</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.3</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.35</ArmorRating_Heat>
+					<ComfyTemperatureMin>-11</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.2</VacuumResistance>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.02</offset>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>0.6</minSeverity>
+				<restFallFactor>1.2</restFallFactor>
+				<hungerRateFactorOffset>0.4</hungerRateFactorOffset>
+				<statOffsets>
+					<ResearchSpeed>0.25</ResearchSpeed>
+					<SexFrequency>0.4</SexFrequency>
+					<ArmorRating_Sharp>0.2</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.4</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.45</ArmorRating_Heat>
+					<ComfyTemperatureMin>-14</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.3</VacuumResistance>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.03</offset>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<HediffDef>
+		<defName>AmorCourtesanHost</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(203,120,227)</defaultLabelColor>
+		<isBad>false</isBad>
+		<maxSeverity>1</maxSeverity>
+		<comps>
+			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
+				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
+				<baseSeverityPerDay>0.01</baseSeverityPerDay>
+			</li>
+			<li Class="EBSGFramework.HediffCompProperties_TemporarySkillChange">
+				<skillChanges>
+					<li>
+						<skill MayRequire="rjw.sexperience">Sex</skill>
+						<skillChange>2</skillChange>
+					</li>
+					<li>
+						<skill>Social</skill>
+						<skillChange>1</skillChange>
+					</li>
+				</skillChanges>
+     	</li>
+			<li Class="AmorTentaculum.HediffCompProperties_SelfRegeneration">
+				<passiveRegenInterval>40000~60000</passiveRegenInterval>
+				<!-- 16 to 24 hours -->
+				<passiveRegenPower>0.1</passiveRegenPower>
+				<genitalsRegenInterval>20000~40000</genitalsRegenInterval>
+				<!-- 8 to 16 hours -->
+				<genitalsRegenPower>0.2</genitalsRegenPower>
+				<limbRegenInterval>30000~60000</limbRegenInterval>
+				<!-- 12 to 24 hours -->
+				<limbRegenPower>0.1</limbRegenPower>
+				<organRegenInterval>30000~60000</organRegenInterval>
+				<!-- 12 to 24 hours -->
+				<organRegenPower>0.1</organRegenPower>
+				<permanentRegenInterval>1800000~3600000</permanentRegenInterval>
+				<!-- 30 to 60 days -->
+
+				<anusRestoredHediffSet>
+					<li>
+						<hediff>TentacleLimbAnus</hediff>
+						<initialSeverity>1</initialSeverity>
+					</li>
+					<li>
+						<hediff>TentacleInfestedAnus</hediff>
+						<initialSeverity>0.5</initialSeverity>
+					</li>
+				</anusRestoredHediffSet>
+				<genitalsRestoredHediffSet>
+					<li>
+						<hediff>TentacleLimbVagina</hediff>
+						<initialSeverity>1</initialSeverity>
+					</li>
+					<li>
+						<hediff>TentacleInfestedVagina</hediff>
+						<initialSeverity>0.5</initialSeverity>
+					</li>
+				</genitalsRestoredHediffSet>
+
+				<organReapplySets>
+					<li>
+						<part>Stomach</part>
+						<reapplySet>
+							<li>
+								<hediff>TentacleInfestedStomach</hediff>
+								<initialSeverity>0.5</initialSeverity>
+							</li>
+						</reapplySet>
+					</li>
+				</organReapplySets>
+
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<minSeverity>0.01</minSeverity>
+				<restFallFactor>1.15</restFallFactor>
+				<hungerRateFactorOffset>0.20</hungerRateFactorOffset>
+				<statOffsets>
+					<PawnBeauty>1</PawnBeauty>
+					<SexFrequency>0.4</SexFrequency>
+					<ArmorRating_Sharp>0.15</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.2</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.3</ArmorRating_Heat>
+					<ComfyTemperatureMin>-7</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.1</VacuumResistance>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.01</offset>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>0.2</minSeverity>
+				<restFallFactor>1.2</restFallFactor>
+				<hungerRateFactorOffset>0.35</hungerRateFactorOffset>
+				<statOffsets>
+					<PawnBeauty>1</PawnBeauty>
+					<SexFrequency>0.7</SexFrequency>
+					<ArmorRating_Sharp>0.2</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.3</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.4</ArmorRating_Heat>
+					<ComfyTemperatureMin>-11</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.2</VacuumResistance>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.02</offset>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>0.6</minSeverity>
+				<restFallFactor>1.25</restFallFactor>
+				<hungerRateFactorOffset>0.5</hungerRateFactorOffset>
+				<statOffsets>
+					<PawnBeauty>2</PawnBeauty>
+					<SexFrequency>1</SexFrequency>
+					<ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.4</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.5</ArmorRating_Heat>
+					<ComfyTemperatureMin>-15</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.3</VacuumResistance>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.03</offset>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<!-- Male Hosts-->
+
+	<HediffDef>
+		<defName>AmorBaronHost</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(203,120,227)</defaultLabelColor>
+		<isBad>false</isBad>
+		<maxSeverity>1</maxSeverity>
+		<comps>
+			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
+				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
+				<baseSeverityPerDay>0.01</baseSeverityPerDay>
+			</li>
+			<li Class="EBSGFramework.HediffCompProperties_TemporarySkillChange">
+				<skillChanges>
+					<li>
+						<skill>Medicine</skill>
+						<skillChange>1</skillChange>
+					</li>
+					<li>
+						<skill>Melee</skill>
+						<skillChange>1</skillChange>
+					</li>
+				</skillChanges>
+ 			</li>
+			<li Class="AmorTentaculum.HediffCompProperties_SelfRegeneration">
+				<passiveRegenInterval>40000~60000</passiveRegenInterval>
+				<!-- 16 to 24 hours -->
+				<passiveRegenPower>0.1</passiveRegenPower>
+				<genitalsRegenInterval>20000~40000</genitalsRegenInterval>
+				<!-- 8 to 16 hours -->
+				<genitalsRegenPower>0.2</genitalsRegenPower>
+				<limbRegenInterval>30000~60000</limbRegenInterval>
+				<!-- 12 to 24 hours -->
+				<limbRegenPower>0.1</limbRegenPower>
+				<organRegenInterval>30000~60000</organRegenInterval>
+				<!-- 12 to 24 hours -->
+				<organRegenPower>0.1</organRegenPower>
+				<permanentRegenInterval>1800000~3600000</permanentRegenInterval>
+				<!-- 30 to 60 days -->
+
+				<anusRestoredHediffSet>
+					<li>
+						<hediff>TentacleLimbAnus</hediff>
+						<initialSeverity>1</initialSeverity>
+					</li>
+					<li>
+						<hediff>TentacleInfestedAnus</hediff>
+						<initialSeverity>0.5</initialSeverity>
+					</li>
+				</anusRestoredHediffSet>
+
+				<organReapplySets>
+					<li>
+						<part>Stomach</part>
+						<reapplySet>
+							<li>
+								<hediff>TentacleInfestedStomach</hediff>
+								<initialSeverity>0.5</initialSeverity>
+							</li>
+						</reapplySet>
+					</li>
+				</organReapplySets>
+
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<minSeverity>0.01</minSeverity>
+				<restFallFactor>1.1</restFallFactor>
+				<hungerRateFactorOffset>0.2</hungerRateFactorOffset>
+				<statOffsets>
+					<IncomingDamageFactor>-0.15</IncomingDamageFactor>
+					<SexFrequency>0.2</SexFrequency>
+					<Vulnerability>-0.2</Vulnerability>
+					<ArmorRating_Sharp>0.15</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.2</ArmorRating_Heat>
+					<ComfyTemperatureMin>-7</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.1</VacuumResistance>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.01</offset>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>0.2</minSeverity>
+				<restFallFactor>1.15</restFallFactor>
+				<hungerRateFactorOffset>0.35</hungerRateFactorOffset>
+				<statOffsets>
+					<IncomingDamageFactor>-0.2</IncomingDamageFactor>
+					<SexFrequency>0.3</SexFrequency>
+					<Vulnerability>-0.35</Vulnerability>
+					<ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.35</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.3</ArmorRating_Heat>
+					<ComfyTemperatureMin>-10</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.2</VacuumResistance>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.02</offset>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>0.6</minSeverity>
+				<restFallFactor>1.2</restFallFactor>
+				<hungerRateFactorOffset>0.5</hungerRateFactorOffset>
+				<statOffsets>
+					<IncomingDamageFactor>-0.25</IncomingDamageFactor>
+					<SexFrequency>0.4</SexFrequency>
+					<Vulnerability>-0.5</Vulnerability>
+					<ArmorRating_Sharp>0.35</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.4</ArmorRating_Heat>
+					<ComfyTemperatureMin>-13</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.3</VacuumResistance>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.03</offset>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<HediffDef>
+		<defName>AmorRogueHost</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(203,120,227)</defaultLabelColor>
+		<isBad>false</isBad>
+		<maxSeverity>1</maxSeverity>
+		<comps>
+			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
+				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
+				<baseSeverityPerDay>0.01</baseSeverityPerDay>
+			</li>
+			<li Class="EBSGFramework.HediffCompProperties_TemporarySkillChange">
+				<skillChanges>
+					<li>
+						<skill>Melee</skill>
+						<skillChange>1</skillChange>
+					</li>
+					<li>
+						<skill>Social</skill>
+						<skillChange>1</skillChange>
+					</li>
+				</skillChanges>
+ 			</li>
+			<li Class="AmorTentaculum.HediffCompProperties_SelfRegeneration">
+				<passiveRegenInterval>40000~60000</passiveRegenInterval>
+				<!-- 16 to 24 hours -->
+				<passiveRegenPower>0.1</passiveRegenPower>
+				<genitalsRegenInterval>20000~40000</genitalsRegenInterval>
+				<!-- 8 to 16 hours -->
+				<genitalsRegenPower>0.2</genitalsRegenPower>
+				<limbRegenInterval>30000~60000</limbRegenInterval>
+				<!-- 12 to 24 hours -->
+				<limbRegenPower>0.1</limbRegenPower>
+				<organRegenInterval>30000~60000</organRegenInterval>
+				<!-- 12 to 24 hours -->
+				<organRegenPower>0.1</organRegenPower>
+				<permanentRegenInterval>1800000~3600000</permanentRegenInterval>
+				<!-- 30 to 60 days -->
+
+				<anusRestoredHediffSet>
+					<li>
+						<hediff>TentacleLimbAnus</hediff>
+						<initialSeverity>1</initialSeverity>
+					</li>
+					<li>
+						<hediff>TentacleInfestedAnus</hediff>
+						<initialSeverity>0.5</initialSeverity>
+					</li>
+				</anusRestoredHediffSet>
+
+				<organReapplySets>
+					<li>
+						<part>Stomach</part>
+						<reapplySet>
+							<li>
+								<hediff>TentacleInfestedStomach</hediff>
+								<initialSeverity>0.5</initialSeverity>
+							</li>
+						</reapplySet>
+					</li>
+				</organReapplySets>
+
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<minSeverity>0.01</minSeverity>
+				<restFallFactor>1.05</restFallFactor>
+				<hungerRateFactorOffset>0.1</hungerRateFactorOffset>
+				<statOffsets>
+					<MeleeDodgeChance>1</MeleeDodgeChance>
+					<SexFrequency>0.15</SexFrequency>
+					<Vulnerability>-0.1</Vulnerability>
+					<ArmorRating_Sharp>0.15</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.25</ArmorRating_Heat>
+					<ComfyTemperatureMin>-7</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.1</VacuumResistance>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>0.2</minSeverity>
+				<restFallFactor>1.1</restFallFactor>
+				<hungerRateFactorOffset>0.2</hungerRateFactorOffset>
+				<statOffsets>
+					<MeleeDodgeChance>2</MeleeDodgeChance>
+					<SexFrequency>0.2</SexFrequency>
+					<Vulnerability>-0.15</Vulnerability>
+					<ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.3</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.3</ArmorRating_Heat>
+					<ComfyTemperatureMin>-9</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.2</VacuumResistance>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>0.6</minSeverity>
+				<restFallFactor>1.15</restFallFactor>
+				<hungerRateFactorOffset>0.30</hungerRateFactorOffset>
+				<statOffsets>
+					<MeleeDodgeChance>3</MeleeDodgeChance>
+					<SexFrequency>0.25</SexFrequency>
+					<Vulnerability>-0.2</Vulnerability>
+					<ArmorRating_Sharp>0.3</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.35</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.35</ArmorRating_Heat>
+					<ComfyTemperatureMin>-11</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.3</VacuumResistance>
+				</statOffsets>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<HediffDef>
+		<defName>AmorChevalierHost</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(203,120,227)</defaultLabelColor>
+		<isBad>false</isBad>
+		<maxSeverity>1</maxSeverity>
+		<comps>
+			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
+				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
+				<baseSeverityPerDay>0.01</baseSeverityPerDay>
+			</li>
+			<li Class="EBSGFramework.HediffCompProperties_TemporarySkillChange">
+				<skillChanges>
+					<li>
+						<skill>Melee</skill>
+						<skillChange>2</skillChange>
+					</li>
+				</skillChanges>
+     	</li>
+			<li Class="AmorTentaculum.HediffCompProperties_SelfRegeneration">
+				<passiveRegenInterval>40000~60000</passiveRegenInterval>
+				<!-- 16 to 24 hours -->
+				<passiveRegenPower>0.1</passiveRegenPower>
+				<genitalsRegenInterval>20000~40000</genitalsRegenInterval>
+				<!-- 8 to 16 hours -->
+				<genitalsRegenPower>0.2</genitalsRegenPower>
+				<limbRegenInterval>30000~60000</limbRegenInterval>
+				<!-- 12 to 24 hours -->
+				<limbRegenPower>0.1</limbRegenPower>
+				<organRegenInterval>30000~60000</organRegenInterval>
+				<!-- 12 to 24 hours -->
+				<organRegenPower>0.1</organRegenPower>
+				<permanentRegenInterval>1800000~3600000</permanentRegenInterval>
+				<!-- 30 to 60 days -->
+
+				<anusRestoredHediffSet>
+					<li>
+						<hediff>TentacleLimbAnus</hediff>
+						<initialSeverity>1</initialSeverity>
+					</li>
+					<li>
+						<hediff>TentacleInfestedAnus</hediff>
+						<initialSeverity>0.5</initialSeverity>
+					</li>
+				</anusRestoredHediffSet>
+
+				<organReapplySets>
+					<li>
+						<part>Stomach</part>
+						<reapplySet>
+							<li>
+								<hediff>TentacleInfestedStomach</hediff>
+								<initialSeverity>0.5</initialSeverity>
+							</li>
+						</reapplySet>
+					</li>
+				</organReapplySets>
+
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<minSeverity>0.01</minSeverity>
+				<restFallFactor>1.1</restFallFactor>
+				<hungerRateFactorOffset>0.15</hungerRateFactorOffset>
+				<statOffsets>
+					<MeleeHitChance>1</MeleeHitChance>
+					<SexFrequency>0.25</SexFrequency>
+					<Vulnerability>-0.15</Vulnerability>
+					<ArmorRating_Sharp>0.2</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.25</ArmorRating_Heat>
+					<ComfyTemperatureMin>-6</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.1</VacuumResistance>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>0.2</minSeverity>
+				<restFallFactor>1.15</restFallFactor>
+				<hungerRateFactorOffset>0.25</hungerRateFactorOffset>
+				<statOffsets>
+					<MeleeHitChance>2</MeleeHitChance>
+					<SexFrequency>0.35</SexFrequency>
+					<Vulnerability>-0.25</Vulnerability>
+					<ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.3</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.35</ArmorRating_Heat>
+					<ComfyTemperatureMin>-8</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.2</VacuumResistance>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.01</offset>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>0.6</minSeverity>
+				<restFallFactor>1.2</restFallFactor>
+				<hungerRateFactorOffset>0.35</hungerRateFactorOffset>
+				<statOffsets>
+					<MeleeHitChance>3</MeleeHitChance>
+					<SexFrequency>0.45</SexFrequency>
+					<Vulnerability>-0.35</Vulnerability>
+					<ArmorRating_Sharp>0.3</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.4</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.45</ArmorRating_Heat>
+					<ComfyTemperatureMin>-10</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.3</VacuumResistance>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.02</offset>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<HediffDef>
+		<defName>AmorServantHost</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(203,120,227)</defaultLabelColor>
+		<isBad>false</isBad>
+		<maxSeverity>1</maxSeverity>
+		<comps>
+			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
+				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
+				<baseSeverityPerDay>0.01</baseSeverityPerDay>
+			</li>
+			<li Class="EBSGFramework.HediffCompProperties_TemporarySkillChange">
+				<skillChanges>
+					<li>
+						<skill>Intellectual</skill>
+						<skillChange>-2</skillChange>
+						<passionChange>-1</passionChange>
+					</li>
+				</skillChanges>
+     	</li>
+			<li Class="AmorTentaculum.HediffCompProperties_SelfRegeneration">
+				<passiveRegenInterval>40000~60000</passiveRegenInterval>
+				<!-- 16 to 24 hours -->
+				<passiveRegenPower>0.1</passiveRegenPower>
+				<genitalsRegenInterval>20000~40000</genitalsRegenInterval>
+				<!-- 8 to 16 hours -->
+				<genitalsRegenPower>0.2</genitalsRegenPower>
+				<limbRegenInterval>30000~60000</limbRegenInterval>
+				<!-- 12 to 24 hours -->
+				<limbRegenPower>0.1</limbRegenPower>
+				<organRegenInterval>30000~60000</organRegenInterval>
+				<!-- 12 to 24 hours -->
+				<organRegenPower>0.1</organRegenPower>
+				<permanentRegenInterval>1800000~3600000</permanentRegenInterval>
+				<!-- 30 to 60 days -->
+
+				<anusRestoredHediffSet>
+					<li>
+						<hediff>TentacleLimbAnus</hediff>
+						<initialSeverity>1</initialSeverity>
+					</li>
+					<li>
+						<hediff>TentacleInfestedAnus</hediff>
+						<initialSeverity>0.5</initialSeverity>
+					</li>
+				</anusRestoredHediffSet>
+
+				<organReapplySets>
+					<li>
+						<part>Stomach</part>
+						<reapplySet>
+							<li>
+								<hediff>TentacleInfestedStomach</hediff>
+								<initialSeverity>0.5</initialSeverity>
+							</li>
+						</reapplySet>
+					</li>
+				</organReapplySets>
+
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<minSeverity>0.01</minSeverity>
+				<restFallFactor>1.05</restFallFactor>
+				<hungerRateFactorOffset>0.1</hungerRateFactorOffset>
+				<statOffsets>
+					<GeneralLaborSpeed>0.1</GeneralLaborSpeed>
+					<SexFrequency>0.1</SexFrequency>
+					<ArmorRating_Sharp>0.05</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.15</ArmorRating_Heat>
+					<ComfyTemperatureMin>-5</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.1</VacuumResistance>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>0.2</minSeverity>
+				<restFallFactor>1.1</restFallFactor>
+				<hungerRateFactorOffset>0.15</hungerRateFactorOffset>
+				<statOffsets>
+					<GeneralLaborSpeed>0.2</GeneralLaborSpeed>
+					<SexFrequency>0.15</SexFrequency>
+					<ArmorRating_Sharp>0.1</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.15</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.2</ArmorRating_Heat>
+					<ComfyTemperatureMin>-7</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.2</VacuumResistance>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.01</offset>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>0.6</minSeverity>
+				<restFallFactor>1.1</restFallFactor>
+				<hungerRateFactorOffset>0.20</hungerRateFactorOffset>
+				<statOffsets>
+					<GeneralLaborSpeed>0.3</GeneralLaborSpeed>
+					<SexFrequency>0.2</SexFrequency>
+					<ArmorRating_Sharp>0.15</ArmorRating_Sharp>
+					<ArmorRating_Blunt>0.2</ArmorRating_Blunt>
+					<ArmorRating_Heat>0.25</ArmorRating_Heat>
+					<ComfyTemperatureMin>-9</ComfyTemperatureMin>
+					<VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.3</VacuumResistance>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.02</offset>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<!-- Miscellaneous-->
+		
+	<HediffDef>
+		<defName>TentacleStorage</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(203,120,227)</defaultLabelColor>
+		<isBad>false</isBad>
+		<initialSeverity>1</initialSeverity>
+		<maxSeverity>1</maxSeverity>
+		<stages>
+			<li>
+				<becomeVisible>false</becomeVisible>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<HediffDef>
+		<defName>OrganElasticity</defName>
+		<defaultLabelColor>(255,182,193)</defaultLabelColor>
+		<hediffClass>HediffWithComps</hediffClass>
+		<isBad>false</isBad>
+		<minSeverity>1</minSeverity>
+		<maxSeverity>10</maxSeverity>
+		<initialSeverity>1</initialSeverity>
+		<stages>
+			<li>
+				<minSeverity>1</minSeverity>
+				<painOffset>-0.05</painOffset>
+				<statOffsets>
+					<TStorage>0.02</TStorage>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>2</minSeverity>
+				<painOffset>-0.1</painOffset>
+				<statOffsets>
+					<TStorage>0.06</TStorage>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>3</minSeverity>
+				<painOffset>-0.2</painOffset>
+				<statOffsets>
+					<TStorage>0.14</TStorage>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>4</minSeverity>
+				<painOffset>-0.4</painOffset>
+				<statOffsets>
+					<TStorage>0.30</TStorage>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>5</minSeverity>
+				<painOffset>-0.5</painOffset>
+				<statOffsets>
+					<TStorage>0.62</TStorage>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>6</minSeverity>
+				<painOffset>-0.75</painOffset>
+				<statOffsets>
+					<TStorage>1.26</TStorage>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>7</minSeverity>
+				<painOffset>-0.9</painOffset>
+				<statOffsets>
+					<TStorage>2.3</TStorage>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>8</minSeverity>
+				<painOffset>-1.1</painOffset>
+				<statOffsets>
+					<TStorage>3.6</TStorage>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>9</minSeverity>
+				<painOffset>-1.6</painOffset>
+				<statOffsets>
+					<TStorage>4.2</TStorage>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>10</minSeverity>
+				<painOffset>-2.5</painOffset>
+				<statOffsets>
+					<TStorage>5.0</TStorage>
+				</statOffsets>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<HediffDef>
+		<defName>AmorQueenSlimeProduction</defName>
+		<defaultLabelColor>(203,120,227)</defaultLabelColor>
+		<initialSeverity>0.001</initialSeverity>
+		<isBad>false</isBad>
+		<keepOnBodyPartRestoration>True</keepOnBodyPartRestoration>
+		<stages />
+		<hediffClass>HediffWithComps</hediffClass>
+		<comps>
+			<li Class="EBSGFramework.HediffCompProperties_CreateItems">
+				<intervalTicks>10000</intervalTicks>
+				<!-- Every 4 in-game hours. -->
+				<intervalThings>
+					<!-- 
+					This may look a little strange, but EBSG doesn't support a "range" for the count - so we add three weighted options for the 
+					spawn to pick from with different counts, but set a chance value so they won't fire every time.  It's not very random, but we want it 
+					to *appear* random to the player.  
+					
+					The math works out to 
+						6 (attempts per game day) * 
+						1/3 (chance for each potential spawn to fire) *
+						2 ( expected value per fire sequence - ( 1 chances for 1 + 2 chances for 2 + 1 chance for 3) / 4 (total chances) )
+						= 4 ( expected resource total per day )
+					
+					So your colony can expect roughly 4 slime resources per Queen per day.  This is not sustainable as a food source, but can be used
+					in a pinch.  The primary use for slime is egg manufacturing, so your pawns should save it for that.
+						
+					Yes, I made you do math in the comment of a porn mod.  Deal with it.
+					-->
+					<li>
+						<li>
+							<thing>TentacleSlime</thing>
+							<count>1</count>
+							<weight>1</weight>
+							<chance>0.333</chance>
+						</li>
+						<li>
+							<thing>TentacleSlime</thing>
+							<count>2</count>
+							<weight>2</weight>
+							<chance>0.333</chance>
+						</li>
+						<li>
+							<thing>TentacleSlime</thing>
+							<count>3</count>
+							<weight>1</weight>
+							<chance>0.333</chance>
+						</li>
+					</li>
+				</intervalThings>
+			</li>
+		</comps>
+	</HediffDef>
+
+	<HediffDef>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defName>AmorQueenRival</defName>
+		<label>Queen rivalry</label>
+		<description>The presence of another Queen is causing extreme irritation. Things might get out of control if this situation isn't resolved quickly...</description>
+		<initialSeverity>0.01</initialSeverity>
+		<maxSeverity>1</maxSeverity>
+		<everCurableByItem>False</everCurableByItem>
+		<stages>
+			<li>
+				<minSeverity>0.01</minSeverity>
+				<socialFightChanceFactor>0.5</socialFightChanceFactor>
+				<mentalStateGivers>
+				</mentalStateGivers>
+				<statOffsets>
+					<Vulnerability>-0.5</Vulnerability>
+					<SexFrequency>-0.5</SexFrequency>
+				</statOffsets>
+				<capMods>
+				<li>
+					<capacity>Consciousness</capacity>
+					<offset>-0.05</offset>
+				</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>0.5</minSeverity>
+				<socialFightChanceFactor>1</socialFightChanceFactor>
+				<mentalStateGivers>
+				</mentalStateGivers>
+				<statOffsets>
+					<Vulnerability>-1</Vulnerability>
+					<SexFrequency>-1</SexFrequency>
+				</statOffsets>
+				<capMods>
+				<li>
+					<capacity>Consciousness</capacity>
+					<offset>-0.1</offset>
+				</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>1</minSeverity>
+				<socialFightChanceFactor>2</socialFightChanceFactor>
+				<mentalStateGivers>
+					<li>
+						<mentalState>MurderousRage</mentalState>
+						<mtbDays>1</mtbDays>
+					</li>
+				</mentalStateGivers>
+				<statOffsets>
+					<Vulnerability>-2</Vulnerability>
+					<SexFrequency>-2</SexFrequency>
+				</statOffsets>
+				<capMods>
+				<li>
+					<capacity>Consciousness</capacity>
+					<offset>-0.20</offset>
+				</li>
+				</capMods>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_SeverityPerDay">
+					<severityPerDay>0.33</severityPerDay>
+			</li>
+		</comps>
+	</HediffDef>
+
+	<HediffDef>
+		<defName>TentacleLimbVagina</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(255,182,193)</defaultLabelColor>
+		<isBad>false</isBad>
+		<minSeverity>1</minSeverity>
+		<initialSeverity>1</initialSeverity>
+		<maxSeverity>5</maxSeverity>
+		<keepOnBodyPartRestoration>True</keepOnBodyPartRestoration>
+		<stages>
+			<li>
+				<minSeverity>1</minSeverity>
+				<statOffsets>
+					<MoveSpeed>0.1</MoveSpeed>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Manipulation</capacity>
+						<postFactor>1.03</postFactor>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>2</minSeverity>
+				<statOffsets>
+					<MoveSpeed>0.15</MoveSpeed>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Manipulation</capacity>
+						<postFactor>1.05</postFactor>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>3</minSeverity>
+				<statOffsets>
+					<MoveSpeed>0.2</MoveSpeed>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Manipulation</capacity>
+						<postFactor>1.07</postFactor>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>4</minSeverity>
+				<statOffsets>
+					<MoveSpeed>0.25</MoveSpeed>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Manipulation</capacity>
+						<postFactor>1.1</postFactor>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>5</minSeverity>
+				<statOffsets>
+					<MoveSpeed>0.3</MoveSpeed>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Manipulation</capacity>
+						<postFactor>1.15</postFactor>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+		<renderNodeProperties>
+			<li Class="PawnRenderNodeProperties_Spastic">
+				<texPaths>
+					<li>Things/Pawns/Parts/Addons/TentacleA</li>
+				</texPaths>
+				<parentTagDef>Body</parentTagDef>
+				<overrideMeshSize>1</overrideMeshSize>
+				<drawSize>2</drawSize>
+				<colorType>Skin</colorType>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<useSkinShader>true</useSkinShader>
+				<useRottenColor>true</useRottenColor>
+				<rotationRange>-8~8</rotationRange>
+				<durationTicksRange>10~35</durationTicksRange>
+				<nextSpasmTicksRange>5~25</nextSpasmTicksRange>
+				<drawData>
+					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+					<defaultData>
+						<layer>49</layer>
+					</defaultData>
+					<dataNorth>
+						<rotationOffset>0</rotationOffset>
+						<flip>true</flip>
+						<layer>0</layer>
+						<offset>(0, 0, -0.5)</offset>
+					</dataNorth>
+					<dataEast>
+						<flip>true</flip>
+						<layer>0</layer>
+						<rotationOffset>50</rotationOffset>
+						<offset>(0.12, 0, -0.37)</offset>
+					</dataEast>
+					<dataSouth>
+						<rotationOffset>180</rotationOffset>
+						<offset>(0, 0, -0.5)</offset>
+					</dataSouth>
+					<dataWest>
+						<rotationOffset>50</rotationOffset>
+						<offset>(-0.12, 0, -0.37)</offset>
+						<layer>0</layer>
+					</dataWest>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+		<comps>
+			<li Class="HediffCompProperties_VerbGiver">
+				<tools>
+					<li>
+						<label>tentaclespike</label>
+						<capacities>
+							<li>Stab</li>
+						</capacities>
+						<armorPenetration>0.5</armorPenetration>
+						<power>20.5</power>
+						<cooldownTime>2</cooldownTime>
+						<chanceFactor>0.8</chanceFactor>
+					</li>
+				</tools>
+			</li>
+			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
+				<modSettingMultiplier>hostAcclimationSpeedFactor</modSettingMultiplier>
+				<baseSeverityPerDay>0.025</baseSeverityPerDay>
+			</li>
+		</comps>
+	</HediffDef>
+
+	<HediffDef>
+		<defName>TentacleLimbAnus</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(255,182,193)</defaultLabelColor>
+		<isBad>false</isBad>
+		<minSeverity>1</minSeverity>
+		<initialSeverity>1</initialSeverity>
+		<maxSeverity>5</maxSeverity>
+		<keepOnBodyPartRestoration>True</keepOnBodyPartRestoration>
+		<stages>
+			<li>
+				<minSeverity>1</minSeverity>
+				<statOffsets>
+					<MoveSpeed>0.1</MoveSpeed>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Manipulation</capacity>
+						<postFactor>1.05</postFactor>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>2</minSeverity>
+				<statOffsets>
+					<MoveSpeed>0.15</MoveSpeed>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Manipulation</capacity>
+						<postFactor>1.1</postFactor>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>3</minSeverity>
+				<statOffsets>
+					<MoveSpeed>0.2</MoveSpeed>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Manipulation</capacity>
+						<postFactor>1.15</postFactor>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>4</minSeverity>
+				<statOffsets>
+					<MoveSpeed>0.25</MoveSpeed>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Manipulation</capacity>
+						<postFactor>1.2</postFactor>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>5</minSeverity>
+				<statOffsets>
+					<MoveSpeed>0.3</MoveSpeed>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Manipulation</capacity>
+						<postFactor>1.25</postFactor>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+		<renderNodeProperties>
+			<li Class="PawnRenderNodeProperties_Spastic">
+				<texPaths>
+					<li>Things/Pawns/Parts/Addons/TentacleB</li>
+				</texPaths>
+				<parentTagDef>Body</parentTagDef>
+				<overrideMeshSize>1</overrideMeshSize>
+				<drawSize>2</drawSize>
+				<colorType>Skin</colorType>
+				<rotDrawMode>Fresh, Rotting</rotDrawMode>
+				<useSkinShader>true</useSkinShader>
+				<useRottenColor>true</useRottenColor>
+				<rotationRange>-8~8</rotationRange>
+				<durationTicksRange>5~20</durationTicksRange>
+				<nextSpasmTicksRange>5~25</nextSpasmTicksRange>
+				<drawData>
+					<scaleOffsetByBodySize>true</scaleOffsetByBodySize>
+					<defaultData>
+						<layer>49</layer>
+					</defaultData>
+					<dataNorth>
+						<rotationOffset>310</rotationOffset>
+						<flip>true</flip>
+						<layer>90</layer>
+						<offset>(0, 0, -0.42)</offset>
+					</dataNorth>
+					<dataEast>
+						<rotationOffset>190</rotationOffset>
+						<flip>true</flip>
+						<offset>(-0.25, 0, -0.3)</offset>
+						<layer>0</layer>
+					</dataEast>
+					<dataSouth>
+						<rotationOffset>270</rotationOffset>
+						<offset>(-0.2, 0, -0.4)</offset>
+						<layer>0</layer>
+					</dataSouth>
+					<dataWest>
+						<rotationOffset>190</rotationOffset>
+						<flip>false</flip>
+						<offset>(0.25, 0, -0.3)</offset>
+						<layer>0</layer>
+					</dataWest>
+				</drawData>
+			</li>
+		</renderNodeProperties>
+		<comps>
+			<li Class="HediffCompProperties_VerbGiver">
+				<tools>
+					<li>
+						<label>tentaclespike</label>
+						<capacities>
+							<li>Stab</li>
+						</capacities>
+						<armorPenetration>0.4</armorPenetration>
+						<power>17.5</power>
+						<cooldownTime>2</cooldownTime>
+						<chanceFactor>0.8</chanceFactor>
+					</li>
+				</tools>
+			</li>
+			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
+				<modSettingMultiplier>hostAcclimationSpeedFactor</modSettingMultiplier>
+				<baseSeverityPerDay>0.025</baseSeverityPerDay>
+			</li>
+		</comps>
+	</HediffDef>
+
+	<!-- Tentacle-infested body parts -->
+	
+	<HediffDef>
+		<defName>TentacleInfestedAnus</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(255,20,147)</defaultLabelColor>
+		<isBad>false</isBad>
+		<minSeverity>0.001</minSeverity>
+		<initialSeverity>0.001</initialSeverity>
+		<maxSeverity>1</maxSeverity>
+		<keepOnBodyPartRestoration>True</keepOnBodyPartRestoration>
+		<stages>
+			<li>
+				<minSeverity>0.001</minSeverity>
+				<painOffset>0.05</painOffset>
+				<statOffsets>
+					<MoveSpeed>-0.01</MoveSpeed>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>0.25</minSeverity>
+				<painOffset>0.2</painOffset>
+				<statOffsets>
+					<MoveSpeed>-0.02</MoveSpeed>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>0.5</minSeverity>
+				<painOffset>0.3</painOffset>
+				<statOffsets>
+					<MoveSpeed>-0.03</MoveSpeed>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>0.75</minSeverity>
+				<painOffset>0.2</painOffset>
+				<statOffsets>
+					<TStorage>0.01</TStorage>
+					<MoveSpeed>-0.02</MoveSpeed>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>1</minSeverity>
+				<painOffset>0.01</painOffset>
+				<statOffsets>
+					<TStorage>0.02</TStorage>
+					<MoveSpeed>-0.01</MoveSpeed>
+				</statOffsets>
+			</li>
+		</stages>
+		<comps>
+			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
+				<modSettingMultiplier>hostAcclimationSpeedFactor</modSettingMultiplier>
+				<baseSeverityPerDay>0.25</baseSeverityPerDay>
+			</li>
+		</comps>
+	</HediffDef>
+
+	<HediffDef>
+		<defName>TentacleInfestedStomach</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(255,20,147)</defaultLabelColor>
+		<isBad>false</isBad>
+		<minSeverity>0.001</minSeverity>
+		<initialSeverity>0.001</initialSeverity>
+		<maxSeverity>1</maxSeverity>
+		<keepOnBodyPartRestoration>True</keepOnBodyPartRestoration>
+		<stages>
+			<li>
+				<minSeverity>0.001</minSeverity>
+				<painOffset>0.05</painOffset>
+				<partEfficiencyOffset>-0.2</partEfficiencyOffset>
+				<statOffsets>
+					<MoveSpeed>-0.01</MoveSpeed>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>0.25</minSeverity>
+				<painOffset>0.2</painOffset>
+				<partEfficiencyOffset>-0.3</partEfficiencyOffset>
+				<statOffsets>
+					<VEF_FoodCapacityMultiplier>0.1</VEF_FoodCapacityMultiplier>
+					<MoveSpeed>-0.02</MoveSpeed>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>0.5</minSeverity>
+				<painOffset>0.3</painOffset>
+				<vomitMtbDays>0.08</vomitMtbDays>
+				<partEfficiencyOffset>-0.8</partEfficiencyOffset>
+				<statOffsets>
+					<VEF_FoodCapacityMultiplier>0.3</VEF_FoodCapacityMultiplier>
+					<MoveSpeed>-0.03</MoveSpeed>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>0.75</minSeverity>
+				<painOffset>0.2</painOffset>
+				<partEfficiencyOffset>-0.8</partEfficiencyOffset>
+				<statOffsets>
+					<TStorage>0.01</TStorage>
+					<VEF_FoodCapacityMultiplier>0.5</VEF_FoodCapacityMultiplier>
+					<MoveSpeed>-0.03</MoveSpeed>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>1</minSeverity>
+				<painOffset>0.01</painOffset>
+				<partEfficiencyOffset>-0.7</partEfficiencyOffset>
+				<statOffsets>
+					<TStorage>0.02</TStorage>
+					<VEF_FoodCapacityMultiplier>0.5</VEF_FoodCapacityMultiplier>
+					<MoveSpeed>-0.02</MoveSpeed>
+				</statOffsets>
+			</li>
+		</stages>
+		<comps>
+			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
+				<modSettingMultiplier>hostAcclimationSpeedFactor</modSettingMultiplier>
+				<baseSeverityPerDay>0.25</baseSeverityPerDay>
+			</li>
+		</comps>
+	</HediffDef>
+
+	<HediffDef>
+		<defName>TentacleInfestedVagina</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(255,20,147)</defaultLabelColor>
+		<isBad>false</isBad>
+		<minSeverity>0.001</minSeverity>
+		<initialSeverity>0.001</initialSeverity>
+		<maxSeverity>1</maxSeverity>
+		<keepOnBodyPartRestoration>True</keepOnBodyPartRestoration>
+		<stages>
+			<li>
+				<minSeverity>0.001</minSeverity>
+				<painOffset>0.05</painOffset>
+				<statOffsets>
+					<MoveSpeed>-0.01</MoveSpeed>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>0.25</minSeverity>
+				<painOffset>0.2</painOffset>
+				<partEfficiencyOffset>0.2</partEfficiencyOffset>
+				<statOffsets>
+					<MoveSpeed>-0.02</MoveSpeed>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>0.5</minSeverity>
+				<painOffset>0.5</painOffset>
+				<partEfficiencyOffset>0.3</partEfficiencyOffset>
+				<statOffsets>
+					<MoveSpeed>-0.3</MoveSpeed>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>0.75</minSeverity>
+				<painOffset>0.2</painOffset>
+				<partEfficiencyOffset>0.5</partEfficiencyOffset>
+				<statOffsets>
+					<TStorage>0.01</TStorage>
+					<MoveSpeed>-0.03</MoveSpeed>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>1</minSeverity>
+				<painOffset>0.01</painOffset>
+				<partEfficiencyOffset>0.5</partEfficiencyOffset>
+				<statOffsets>
+					<TStorage>0.02</TStorage>
+					<MoveSpeed>-0.02</MoveSpeed>
+				</statOffsets>
+			</li>
+		</stages>
+		<comps>
+			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
+				<modSettingMultiplier>hostAcclimationSpeedFactor</modSettingMultiplier>
+				<baseSeverityPerDay>0.25</baseSeverityPerDay>
+			</li>
+		</comps>
+	</HediffDef>
+
+	<HediffDef>
+		<defName>SquirmerAssistanceActive</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<isBad>false</isBad>
+		<initialSeverity>1</initialSeverity>
+		<maxSeverity>1</maxSeverity>
+		<stages>
+			<li>
+				<minSeverity>0.001</minSeverity>
+				<statFactors>
+					<WorkSpeedGlobal>1.5</WorkSpeedGlobal>
+				</statFactors>
+			</li>
+		</stages>
+		<comps>
+			<li Class="AmorTentaculum.HediffCompProperties_ResourceDrain">
+				<resourceGene>HostTentacleNeed</resourceGene>
+				<drainIntervalTicks>60</drainIntervalTicks>
+				<resourceDrain>0.0005</resourceDrain>
+				<stopMessage>SquirmerAssistanceStopped</stopMessage>
+			</li>
+		</comps>
+	</HediffDef>
+
+	<HediffDef>
+		<defName>RogueInvisibilityActive</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<isBad>false</isBad>
+		<initialSeverity>1</initialSeverity>
+		<maxSeverity>1</maxSeverity>
+		<comps>
+			<li Class="HediffCompProperties_Invisibility">
+				<visibleToPlayer>true</visibleToPlayer>
+			</li>
+			<li Class="HediffCompProperties_DisappearsOnDeath" />
+			<li Class="AmorTentaculum.HediffCompProperties_ResourceDrain">
+				<resourceGene>HostTentacleNeed</resourceGene>
+				<drainIntervalTicks>60</drainIntervalTicks>
+				<resourceDrain>0.001</resourceDrain>
+				<stopMessage>RogueInvisibilityStopped</stopMessage>
+			</li>
+		</comps>
+	</HediffDef>
+
+</Defs>

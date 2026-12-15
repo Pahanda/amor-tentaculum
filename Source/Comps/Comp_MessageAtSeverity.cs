@@ -38,7 +38,7 @@ namespace AmorTentaculum
             base.CompPostMake();
             if (Props.messageConditionals.Count == 0)
             {
-                LogHelper.DebugLogMessage("HediffComp_MessageAtSeverity has no messageConditionals defined.", "error");
+                LogHelper.DebugLogMessage("HediffComp_MessageAtSeverity has no messageConditionals defined.", LogHelper.LogLevel.Error);
             }
             foreach (MessageSetConditional condition in Props.messageConditionals)
             {
@@ -101,7 +101,7 @@ namespace AmorTentaculum
         public override void CompExposeData()
         {
             base.CompExposeData();
-            Scribe_Values.Look(ref fired, "fired", new List<bool>());
+            Scribe_Collections.Look(ref fired, "fired", LookMode.Value);
         }
 
         private TaggedString GetLetterText(int index)

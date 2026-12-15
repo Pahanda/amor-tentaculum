@@ -1,0 +1,190 @@
+<Defs>
+
+   <ThingDef ParentName="BuildingBase">
+    <defName>THeater</defName>
+    <category>Building</category>
+    <graphicData>
+      <texPath>Things/Buildings/Heater/HeaterT</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.2,1.2)</drawSize>
+      <drawRotated>false</drawRotated>
+      <allowFlip>false</allowFlip>
+      <shadowData>
+        <volume>(0,0,0)</volume>
+      </shadowData>
+      <damageData>
+        <rect>(0.2,0,0.6,0.1)</rect>
+      </damageData>
+    </graphicData>
+    <rotatable>false</rotatable>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>30</pathCost>
+    <constructEffect>ConstructDirt</constructEffect>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <fillPercent>0.40</fillPercent>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToBuild>200</WorkToBuild>
+      <Flammability>1</Flammability>
+    </statBases>
+    <selectable>true</selectable>
+    <costList>
+      <SoftResin>50</SoftResin>
+      <TentacleSlime>1</TentacleSlime>
+    </costList>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+    </building>
+    <soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <placeWorkers>
+      <li>PlaceWorker_CoolerSimple</li>
+    </placeWorkers>
+    <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+    <comps>
+      <li Class="CompProperties_HeatPusher">
+        <compClass>CompHeatPusherPowered</compClass>
+        <heatPerSecond>10</heatPerSecond>
+        <heatPushMinTemperature>-60</heatPushMinTemperature>
+      </li>
+      <li Class="CompProperties_ThrownFleckEmitter">
+        <fleck>Smoke</fleck>
+        <offsetMin>(-2,0,3)</offsetMin>
+        <offsetMax>(2,0,3)</offsetMax>
+        <emissionInterval>15</emissionInterval>
+        <burstCount>2</burstCount>
+        <scale>1~2</scale>
+        <rotationRate>-30~30</rotationRate>
+        <velocityX>-40~40</velocityX>
+        <velocityY>0.5~1</velocityY>
+        <colorA>(203,120,227,1)</colorA>
+        <colorB>(203,20,227,1)</colorB>
+      </li>
+    </comps>
+    <designationCategory>Tentacles</designationCategory>
+    <designationHotKey>Misc4</designationHotKey>
+    <researchPrerequisites>
+      <li>ATStructUtility</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+   <ThingDef ParentName="BuildingBase">
+    <defName>TCooler</defName>
+    <category>Building</category>
+    <graphicData>
+      <texPath>Things/Buildings/Heater/CoolerT</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>false</drawRotated>
+      <allowFlip>false</allowFlip>
+      <drawSize>(2,2)</drawSize>
+      <shadowData>
+        <volume>(0,0,0)</volume>
+      </shadowData>
+      <damageData>
+        <rect>(0.2,0,0.6,0.1)</rect>
+      </damageData>
+    </graphicData>
+    <rotatable>false</rotatable>
+    <size>(2,2)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>30</pathCost>
+    <constructEffect>ConstructDirt</constructEffect>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <fillPercent>0.40</fillPercent>
+    <statBases>
+      <MaxHitPoints>80</MaxHitPoints>
+      <WorkToBuild>200</WorkToBuild>
+      <Flammability>1</Flammability>
+    </statBases>
+    <selectable>true</selectable>
+    <costList>
+      <SoftResin>50</SoftResin>
+    </costList>
+    <building>
+      <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+    </building>
+    <soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <placeWorkers>
+      <li>PlaceWorker_CoolerSimple</li>
+    </placeWorkers>
+    <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+    <comps>
+      <li Class="CompProperties_HeatPusher">
+        <compClass>CompHeatPusherPowered</compClass>
+        <heatPerSecond>-22</heatPerSecond>
+        <heatPushMinTemperature>-90</heatPushMinTemperature>
+      </li>
+      <li Class="CompProperties_Glower">
+        <glowRadius>2</glowRadius>
+        <glowColor>(173, 216, 230, 2)</glowColor>
+      </li>
+    </comps>
+    <designationCategory>Tentacles</designationCategory>
+    <designationHotKey>Misc4</designationHotKey>
+    <researchPrerequisites>
+      <li>ATStructUtility</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+	<!--
+  <ThingDef ParentName="DoorBase">
+    <defName>sphincterdoor</defName>
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Buildings/Sphincter/DoorTS</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <damageData>
+        <enabled>false</enabled>
+      </damageData>
+    </graphicData>
+    <uiIconPath>Things/Buildings/Sphincter/DoorTSUI</uiIconPath>
+    <costList>
+      <HardResin>40</HardResin>
+      <TentacleSlime>1</TentacleSlime>
+    </costList>
+    <costStuffCount>25</costStuffCount>
+    <comps>
+      <li Class="CompProperties_Styleable" />
+    </comps>
+    <designationHotKey>Misc2</designationHotKey>
+    <researchPrerequisites>
+      <li>Autodoors</li>
+      <li>ATStructUtility</li>
+    </researchPrerequisites>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+  </ThingDef>
+	 -->
+	<!--
+    <TerrainDef ParentName="FloorBase">
+    <defName>TentFloor</defName>
+    <label>tentacle floor</label>
+    <description>A warm, wriggling floor. Enhances cleanliness as the tentacles eat dust and bactiria. Might suck your toes.</description>
+    <texturePath>Things/Buildings/Floor/TentFloor</texturePath>
+    <edgeType>Hard</edgeType>
+    <renderPrecedence>240</renderPrecedence>
+    <pathCost>0.98</pathCost>
+    <statBases>
+      <Beauty>1</Beauty>
+      <Cleanliness>0.2</Cleanliness>
+      <WorkToBuild>400</WorkToBuild>
+      <FilthMultiplier>0.05</FilthMultiplier>
+    </statBases>
+    <costList>
+      <SoftResin>5</SoftResin>
+    </costList>
+        <researchPrerequisites>
+      <li>ATStructUtility</li>
+    </researchPrerequisites>
+  </TerrainDef>
+	 -->
+
+</Defs>

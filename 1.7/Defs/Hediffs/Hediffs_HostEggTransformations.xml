@@ -1,0 +1,1051 @@
+<Defs>
+
+	<!-- Incubation failure -->
+	
+	<HediffDef Name="EggIncubationFailureBase" Abstract="True">
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(170,20,20)</defaultLabelColor>
+		<isBad>false</isBad>
+		<minSeverity>0</minSeverity>
+		<initialSeverity>0</initialSeverity>
+		<maxSeverity>1</maxSeverity>
+		<stages>
+			<li>
+				<minSeverity>0.001</minSeverity>
+				<painOffset>2</painOffset>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<setMax>0.1</setMax>
+					</li>
+				</capMods>
+				<hediffGivers>
+					<li Class="HediffGiver_Random">
+						<hediff>OrganDecay</hediff>
+						<mtbDays>0.4</mtbDays>
+						<partsToAffect>
+							<li>Stomach</li>
+							<li>Anus</li>
+							<li>Genitals</li>
+							<li>Neck</li>
+							<li>Jaw</li>
+							<li>Heart</li>
+							<li>Liver</li>
+							<li>Brain</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+				</hediffGivers>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_SeverityPerDay">
+				<severityPerDay>-0.1</severityPerDay>
+			</li>
+			<li Class="HediffCompProperties_MessageAfterTicks">
+				<ticks>60</ticks>
+				<letterType>HostRejection</letterType>
+			</li>
+		</comps>
+	</HediffDef>
+
+	<HediffDef Name="QueenEggIncubationFailure" ParentName="EggIncubationFailureBase">
+		<defName>QueenEggIncubationFailure</defName>
+	</HediffDef>
+
+	<HediffDef Name="BaronessEggIncubationFailure" ParentName="EggIncubationFailureBase">
+		<defName>BaronessEggIncubationFailure</defName>
+	</HediffDef>
+
+	<HediffDef Name="GovernessEggIncubationFailure" ParentName="EggIncubationFailureBase">
+		<defName>GovernessEggIncubationFailure</defName>
+	</HediffDef>
+
+	<HediffDef Name="CourtesanEggIncubationFailure" ParentName="EggIncubationFailureBase">
+		<defName>CourtesanEggIncubationFailure</defName>
+	</HediffDef>
+
+	<HediffDef Name="BaronEggIncubationFailure" ParentName="EggIncubationFailureBase">
+		<defName>BaronEggIncubationFailure</defName>
+	</HediffDef>
+
+	<HediffDef Name="RogueEggIncubationFailure" ParentName="EggIncubationFailureBase">
+		<defName>RogueEggIncubationFailure</defName>
+	</HediffDef>
+
+	<HediffDef Name="ChevalierEggIncubationFailure" ParentName="EggIncubationFailureBase">
+		<defName>ChevalierEggIncubationFailure</defName>
+	</HediffDef>
+
+	<HediffDef Name="ServantEggIncubationFailure" ParentName="EggIncubationFailureBase">
+		<defName>ServantEggIncubationFailure</defName>
+	</HediffDef>
+
+	<!-- Override failures -->
+	
+	<HediffDef Name="HostTypeOverrideFailureBase" Abstract="True">
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(170,20,20)</defaultLabelColor>
+		<isBad>false</isBad>
+		<minSeverity>0</minSeverity>
+		<initialSeverity>0</initialSeverity>
+		<maxSeverity>1</maxSeverity>
+		<stages>
+			<li>
+				<minSeverity>0.001</minSeverity>
+				<painOffset>0.25</painOffset>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_SeverityPerDay">
+				<severityPerDay>0.333</severityPerDay>
+			</li>
+			<li Class="HediffCompProperties_MessageAfterTicks">
+				<ticks>120</ticks>
+				<letterType>HostRejection</letterType>
+			</li>
+		</comps>
+	</HediffDef>
+
+	<HediffDef Name="QueenEggOverrideFailure" ParentName="HostTypeOverrideFailureBase">
+		<defName>QueenEggOverrideFailure</defName>
+	</HediffDef>
+
+	<HediffDef Name="BaronessEggOverrideFailure" ParentName="HostTypeOverrideFailureBase">
+		<defName>BaronessEggOverrideFailure</defName>
+	</HediffDef>
+
+	<HediffDef Name="GovernessEggOverrideFailure" ParentName="HostTypeOverrideFailureBase">
+		<defName>GovernessEggOverrideFailure</defName>
+	</HediffDef>
+
+	<HediffDef Name="CourtesanEggOverrideFailure" ParentName="HostTypeOverrideFailureBase">
+		<defName>CourtesanEggOverrideFailure</defName>
+	</HediffDef>
+
+	<HediffDef Name="BaronEggOverrideFailure" ParentName="HostTypeOverrideFailureBase">
+		<defName>BaronEggOverrideFailure</defName>
+	</HediffDef>
+	
+	<HediffDef Name="RogueEggOverrideFailure" ParentName="HostTypeOverrideFailureBase">
+		<defName>RogueEggOverrideFailure</defName>
+	</HediffDef>
+	
+	<HediffDef Name="ChevalierEggOverrideFailure" ParentName="HostTypeOverrideFailureBase">
+		<defName>ChevalierEggOverrideFailure</defName>
+	</HediffDef>
+	
+	<HediffDef Name="ServantEggOverrideFailure" ParentName="HostTypeOverrideFailureBase">
+		<defName>ServantEggOverrideFailure</defName>
+	</HediffDef>
+	
+	<!-- All checks have passed, incubate that egg! -->
+	
+	<HediffDef Name="EggIncubationBase" Abstract="True">
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(203,120,227)</defaultLabelColor>
+		<isBad>false</isBad>
+		<minSeverity>0</minSeverity>
+		<initialSeverity>0.001</initialSeverity>
+		<maxSeverity>1.5</maxSeverity>
+		<comps>
+			<li Class="HediffCompProperties_MessageAfterTicks">
+				<ticks>60</ticks>
+				<letterType>HostPregnancy</letterType>
+			</li>
+		</comps>
+	</HediffDef>
+
+	<HediffDef Name="QueenEggIncubation" ParentName="EggIncubationBase">
+		<defName>QueenEggIncubation</defName>
+		<comps>
+			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
+				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
+				<baseSeverityPerDay>0.1</baseSeverityPerDay>
+			</li>
+			<li Class="EBSGFramework.HediffCompProperties_CreateOtherHediffs">
+				<hediffSets>
+					<li>
+						<hediffDef>QueenTransform</hediffDef>
+						<validSeverity>1.48~1.51</validSeverity>
+						<severityPerDay>0</severityPerDay>
+						<initialSeverity>0.1</initialSeverity>
+					</li>
+				</hediffSets>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<minSeverity>0.001</minSeverity>
+			</li>
+			<li>
+				<minSeverity>0.5</minSeverity>
+				<hungerRateFactorOffset>0.15</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.1</Vulnerability>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>0.6</minSeverity>
+				<restFallFactor>1.05</restFallFactor>
+				<hungerRateFactorOffset>0.25</hungerRateFactorOffset>
+				<statOffsets>
+					<PsychicSensitivity>0.1</PsychicSensitivity>
+					<Vulnerability>0.2</Vulnerability>
+				</statOffsets>
+				<hediffGivers>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedStomach</hediff>
+						<mtbDays>3</mtbDays>
+						<partsToAffect>
+							<li>Stomach</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+				</hediffGivers>
+				<painOffset>0.02</painOffset>
+			</li>
+			<li>
+				<minSeverity>0.9</minSeverity>
+				<restFallFactor>1.1</restFallFactor>
+				<hungerRateFactorOffset>0.35</hungerRateFactorOffset>
+				<statOffsets>
+					<PsychicSensitivity>0.2</PsychicSensitivity>
+					<Vulnerability>0.3</Vulnerability>
+					<SexFrequency>0.5</SexFrequency>
+				</statOffsets>
+				<hediffGivers>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedStomach</hediff>
+						<mtbDays>2</mtbDays>
+						<partsToAffect>
+							<li>Stomach</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedAnus</hediff>
+						<mtbDays>1</mtbDays>
+						<partsToAffect>
+							<li>Anus</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+				</hediffGivers>
+				<painOffset>0.03</painOffset>
+			</li>
+			<li>
+				<minSeverity>1.3</minSeverity>
+				<restFallFactor>1.2</restFallFactor>
+				<hungerRateFactorOffset>0.5</hungerRateFactorOffset>
+				<statOffsets>
+					<PsychicSensitivity>0.3</PsychicSensitivity>
+					<Vulnerability>0.5</Vulnerability>
+					<SexFrequency>1</SexFrequency>
+				</statOffsets>
+				<hediffGivers>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedStomach</hediff>
+						<mtbDays>0.1</mtbDays>
+						<partsToAffect>
+							<li>Stomach</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedVagina</hediff>
+						<mtbDays>0.1</mtbDays>
+						<partsToAffect>
+							<li>Genitals</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedAnus</hediff>
+						<mtbDays>0.1</mtbDays>
+						<partsToAffect>
+							<li>Anus</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+				</hediffGivers>
+				<painOffset>0.1</painOffset>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<HediffDef Name="BaronessEggIncubation" ParentName="EggIncubationBase">
+		<defName>BaronessEggIncubation</defName>
+		<comps>
+			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
+				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
+				<baseSeverityPerDay>0.15</baseSeverityPerDay>
+			</li>
+			<li Class="EBSGFramework.HediffCompProperties_CreateOtherHediffs">
+				<hediffSets>
+					<li>
+						<hediffDef>BaronessTransform</hediffDef>
+						<validSeverity>1.48~1.51</validSeverity>
+						<severityPerDay>0</severityPerDay>
+						<initialSeverity>0.1</initialSeverity>
+					</li>
+				</hediffSets>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<minSeverity>0.001</minSeverity>
+			</li>
+			<li>
+				<minSeverity>0.5</minSeverity>
+				<hungerRateFactorOffset>0.15</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.15</Vulnerability>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>0.6</minSeverity>
+				<restFallFactor>1.05</restFallFactor>
+				<hungerRateFactorOffset>0.25</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.25</Vulnerability>
+				</statOffsets>
+				<hediffGivers>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedStomach</hediff>
+						<mtbDays>2</mtbDays>
+						<partsToAffect>
+							<li>Stomach</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+				</hediffGivers>
+				<painOffset>0.02</painOffset>
+			</li>
+			<li>
+				<minSeverity>0.9</minSeverity>
+				<restFallFactor>1.1</restFallFactor>
+				<hungerRateFactorOffset>0.35</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.35</Vulnerability>
+					<SexFrequency>0.3</SexFrequency>
+				</statOffsets>
+				<hediffGivers>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedStomach</hediff>
+						<mtbDays>1</mtbDays>
+						<partsToAffect>
+							<li>Stomach</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedAnus</hediff>
+						<mtbDays>1</mtbDays>
+						<partsToAffect>
+							<li>Anus</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+				</hediffGivers>
+				<painOffset>0.03</painOffset>
+			</li>
+			<li>
+				<minSeverity>1.3</minSeverity>
+				<restFallFactor>1.2</restFallFactor>
+				<hungerRateFactorOffset>0.45</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.5</Vulnerability>
+					<SexFrequency>0.45</SexFrequency>
+				</statOffsets>
+				<hediffGivers>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedStomach</hediff>
+						<mtbDays>0.1</mtbDays>
+						<partsToAffect>
+							<li>Stomach</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedVagina</hediff>
+						<mtbDays>0.1</mtbDays>
+						<partsToAffect>
+							<li>Genitals</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedAnus</hediff>
+						<mtbDays>0.1</mtbDays>
+						<partsToAffect>
+							<li>Anus</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+				</hediffGivers>
+				<painOffset>0.1</painOffset>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<HediffDef Name="GovernessEggIncubation" ParentName="EggIncubationBase">
+		<defName>GovernessEggIncubation</defName>
+		<comps>
+			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
+				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
+				<baseSeverityPerDay>0.1875</baseSeverityPerDay>
+			</li>
+			<li Class="EBSGFramework.HediffCompProperties_CreateOtherHediffs">
+				<hediffSets>
+					<li>
+						<hediffDef>GovernessTransform</hediffDef>
+						<validSeverity>1.48~1.51</validSeverity>
+						<severityPerDay>0</severityPerDay>
+						<initialSeverity>0.1</initialSeverity>
+					</li>
+				</hediffSets>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<minSeverity>0.001</minSeverity>
+			</li>
+			<li>
+				<minSeverity>0.5</minSeverity>
+				<hungerRateFactorOffset>0.15</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.15</Vulnerability>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>0.6</minSeverity>
+				<restFallFactor>1.05</restFallFactor>
+				<hungerRateFactorOffset>0.15</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.2</Vulnerability>
+				</statOffsets>
+				<hediffGivers>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedStomach</hediff>
+						<mtbDays>2</mtbDays>
+						<partsToAffect>
+							<li>Stomach</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+				</hediffGivers>
+				<painOffset>0.02</painOffset>
+			</li>
+			<li>
+				<minSeverity>0.9</minSeverity>
+				<restFallFactor>1.1</restFallFactor>
+				<hungerRateFactorOffset>0.25</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.3</Vulnerability>
+					<SexFrequency>0.2</SexFrequency>
+				</statOffsets>
+				<hediffGivers>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedStomach</hediff>
+						<mtbDays>1</mtbDays>
+						<partsToAffect>
+							<li>Stomach</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedAnus</hediff>
+						<mtbDays>1</mtbDays>
+						<partsToAffect>
+							<li>Anus</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+				</hediffGivers>
+				<painOffset>0.03</painOffset>
+			</li>
+			<li>
+				<minSeverity>1.3</minSeverity>
+				<restFallFactor>1.2</restFallFactor>
+				<hungerRateFactorOffset>0.35</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.4</Vulnerability>
+					<SexFrequency>0.35</SexFrequency>
+				</statOffsets>
+				<hediffGivers>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedStomach</hediff>
+						<mtbDays>0.1</mtbDays>
+						<partsToAffect>
+							<li>Stomach</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedVagina</hediff>
+						<mtbDays>0.1</mtbDays>
+						<partsToAffect>
+							<li>Genitals</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedAnus</hediff>
+						<mtbDays>0.1</mtbDays>
+						<partsToAffect>
+							<li>Anus</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+				</hediffGivers>
+				<painOffset>0.1</painOffset>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<HediffDef Name="CourtesanEggIncubation" ParentName="EggIncubationBase">
+		<defName>CourtesanEggIncubation</defName>
+		<comps>
+			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
+				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
+				<baseSeverityPerDay>0.15</baseSeverityPerDay>
+			</li>
+			<li Class="EBSGFramework.HediffCompProperties_CreateOtherHediffs">
+				<hediffSets>
+					<li>
+						<hediffDef>CourtesanTransform</hediffDef>
+						<validSeverity>1.48~1.51</validSeverity>
+						<severityPerDay>0</severityPerDay>
+						<initialSeverity>0.1</initialSeverity>
+					</li>
+				</hediffSets>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<minSeverity>0.001</minSeverity>
+			</li>
+			<li>
+				<minSeverity>0.5</minSeverity>
+				<hungerRateFactorOffset>0.1</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.1</Vulnerability>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>0.6</minSeverity>
+				<restFallFactor>1.05</restFallFactor>
+				<hungerRateFactorOffset>0.2</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.1</Vulnerability>
+					<SexFrequency>0.2</SexFrequency>
+				</statOffsets>
+				<hediffGivers>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedStomach</hediff>
+						<mtbDays>3</mtbDays>
+						<partsToAffect>
+							<li>Stomach</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+				</hediffGivers>
+				<painOffset>0.02</painOffset>
+			</li>
+			<li>
+				<minSeverity>0.9</minSeverity>
+				<restFallFactor>1.1</restFallFactor>
+				<hungerRateFactorOffset>0.3</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.25</Vulnerability>
+					<SexFrequency>0.45</SexFrequency>
+				</statOffsets>
+				<hediffGivers>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedStomach</hediff>
+						<mtbDays>1</mtbDays>
+						<partsToAffect>
+							<li>Stomach</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedAnus</hediff>
+						<mtbDays>1</mtbDays>
+						<partsToAffect>
+							<li>Anus</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+				</hediffGivers>
+				<painOffset>0.03</painOffset>
+			</li>
+			<li>
+				<minSeverity>1.3</minSeverity>
+				<restFallFactor>1.2</restFallFactor>
+				<hungerRateFactorOffset>0.4</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.35</Vulnerability>
+					<SexFrequency>0.7</SexFrequency>
+				</statOffsets>
+				<hediffGivers>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedStomach</hediff>
+						<mtbDays>0.1</mtbDays>
+						<partsToAffect>
+							<li>Stomach</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedVagina</hediff>
+						<mtbDays>0.1</mtbDays>
+						<partsToAffect>
+							<li>Genitals</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedAnus</hediff>
+						<mtbDays>0.1</mtbDays>
+						<partsToAffect>
+							<li>Anus</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+				</hediffGivers>
+				<painOffset>0.1</painOffset>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<HediffDef Name="BaronEggIncubation" ParentName="EggIncubationBase">
+		<defName>BaronEggIncubation</defName>
+		<comps>
+			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
+				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
+				<baseSeverityPerDay>0.15</baseSeverityPerDay>
+			</li>
+			<li Class="EBSGFramework.HediffCompProperties_CreateOtherHediffs">
+				<hediffSets>
+					<li>
+						<hediffDef>BaronTransform</hediffDef>
+						<validSeverity>1.48~1.51</validSeverity>
+						<severityPerDay>0</severityPerDay>
+						<initialSeverity>0.1</initialSeverity>
+					</li>
+				</hediffSets>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<minSeverity>0.001</minSeverity>
+			</li>
+			<li>
+				<minSeverity>0.5</minSeverity>
+				<hungerRateFactorOffset>0.1</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.1</Vulnerability>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>0.6</minSeverity>
+				<restFallFactor>1.05</restFallFactor>
+				<hungerRateFactorOffset>0.2</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.1</Vulnerability>
+				</statOffsets>
+				<hediffGivers>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedStomach</hediff>
+						<mtbDays>2</mtbDays>
+						<partsToAffect>
+							<li>Stomach</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+				</hediffGivers>
+				<painOffset>0.02</painOffset>
+			</li>
+			<li>
+				<minSeverity>0.9</minSeverity>
+				<restFallFactor>1.1</restFallFactor>
+				<hungerRateFactorOffset>0.3</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.15</Vulnerability>
+					<SexFrequency>0.5</SexFrequency>
+				</statOffsets>
+				<hediffGivers>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedStomach</hediff>
+						<mtbDays>1</mtbDays>
+						<partsToAffect>
+							<li>Stomach</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedAnus</hediff>
+						<mtbDays>1</mtbDays>
+						<partsToAffect>
+							<li>Anus</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+				</hediffGivers>
+				<painOffset>0.03</painOffset>
+			</li>
+			<li>
+				<minSeverity>1.3</minSeverity>
+				<restFallFactor>1.2</restFallFactor>
+				<hungerRateFactorOffset>0.4</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.25</Vulnerability>
+					<SexFrequency>0.5</SexFrequency>
+				</statOffsets>
+				<hediffGivers>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedStomach</hediff>
+						<mtbDays>0.1</mtbDays>
+						<partsToAffect>
+							<li>Stomach</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedAnus</hediff>
+						<mtbDays>0.1</mtbDays>
+						<partsToAffect>
+							<li>Anus</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+				</hediffGivers>
+				<painOffset>0.1</painOffset>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<HediffDef Name="RogueEggIncubation" ParentName="EggIncubationBase">
+		<defName>RogueEggIncubation</defName>
+		<comps>
+			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
+				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
+				<baseSeverityPerDay>0.2</baseSeverityPerDay>
+			</li>
+			<li Class="EBSGFramework.HediffCompProperties_CreateOtherHediffs">
+				<hediffSets>
+					<li>
+						<hediffDef>RogueTransform</hediffDef>
+						<validSeverity>1.48~1.51</validSeverity>
+						<severityPerDay>0</severityPerDay>
+						<initialSeverity>0.1</initialSeverity>
+					</li>
+				</hediffSets>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<minSeverity>0.001</minSeverity>
+			</li>
+			<li>
+				<minSeverity>0.5</minSeverity>
+				<hungerRateFactorOffset>0.1</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.1</Vulnerability>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>0.6</minSeverity>
+				<restFallFactor>1.05</restFallFactor>
+				<hungerRateFactorOffset>0.15</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.1</Vulnerability>
+				</statOffsets>
+				<hediffGivers>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedStomach</hediff>
+						<mtbDays>1.5</mtbDays>
+						<partsToAffect>
+							<li>Stomach</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+				</hediffGivers>
+				<painOffset>0.02</painOffset>
+			</li>
+			<li>
+				<minSeverity>0.9</minSeverity>
+				<restFallFactor>1.1</restFallFactor>
+				<hungerRateFactorOffset>0.25</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.2</Vulnerability>
+					<SexFrequency>0.25</SexFrequency>
+				</statOffsets>
+				<hediffGivers>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedStomach</hediff>
+						<mtbDays>1</mtbDays>
+						<partsToAffect>
+							<li>Stomach</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedAnus</hediff>
+						<mtbDays>1</mtbDays>
+						<partsToAffect>
+							<li>Anus</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+				</hediffGivers>
+				<painOffset>0.03</painOffset>
+			</li>
+			<li>
+				<minSeverity>1.3</minSeverity>
+				<restFallFactor>1.2</restFallFactor>
+				<hungerRateFactorOffset>0.3</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.3</Vulnerability>
+					<SexFrequency>0.4</SexFrequency>
+				</statOffsets>
+				<hediffGivers>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedStomach</hediff>
+						<mtbDays>0.1</mtbDays>
+						<partsToAffect>
+							<li>Stomach</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedAnus</hediff>
+						<mtbDays>0.1</mtbDays>
+						<partsToAffect>
+							<li>Anus</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+				</hediffGivers>
+				<painOffset>0.1</painOffset>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<HediffDef Name="ChevalierEggIncubation" ParentName="EggIncubationBase">
+		<defName>ChevalierEggIncubation</defName>
+		<comps>
+			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
+				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
+				<baseSeverityPerDay>0.1875</baseSeverityPerDay>
+			</li>
+			<li Class="EBSGFramework.HediffCompProperties_CreateOtherHediffs">
+				<hediffSets>
+					<li>
+						<hediffDef>ChevalierTransform</hediffDef>
+						<validSeverity>1.48~1.51</validSeverity>
+						<severityPerDay>0</severityPerDay>
+						<initialSeverity>0.1</initialSeverity>
+					</li>
+				</hediffSets>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<minSeverity>0.001</minSeverity>
+			</li>
+			<li>
+				<minSeverity>0.5</minSeverity>
+				<hungerRateFactorOffset>0.1</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.05</Vulnerability>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>0.6</minSeverity>
+				<restFallFactor>1.05</restFallFactor>
+				<hungerRateFactorOffset>0.2</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.2</Vulnerability>
+				</statOffsets>
+				<hediffGivers>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedStomach</hediff>
+						<mtbDays>2</mtbDays>
+						<partsToAffect>
+							<li>Stomach</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+				</hediffGivers>
+				<painOffset>0.02</painOffset>
+			</li>
+			<li>
+				<minSeverity>0.9</minSeverity>
+				<restFallFactor>1.1</restFallFactor>
+				<hungerRateFactorOffset>0.25</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.15</Vulnerability>
+					<SexFrequency>0.3</SexFrequency>
+				</statOffsets>
+				<hediffGivers>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedStomach</hediff>
+						<mtbDays>1</mtbDays>
+						<partsToAffect>
+							<li>Stomach</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedAnus</hediff>
+						<mtbDays>1</mtbDays>
+						<partsToAffect>
+							<li>Anus</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+				</hediffGivers>
+				<painOffset>0.03</painOffset>
+			</li>
+			<li>
+				<minSeverity>1.3</minSeverity>
+				<restFallFactor>1.2</restFallFactor>
+				<hungerRateFactorOffset>0.35</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.3</Vulnerability>
+					<SexFrequency>0.6</SexFrequency>
+				</statOffsets>
+				<hediffGivers>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedStomach</hediff>
+						<mtbDays>0.1</mtbDays>
+						<partsToAffect>
+							<li>Stomach</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedAnus</hediff>
+						<mtbDays>0.1</mtbDays>
+						<partsToAffect>
+							<li>Anus</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+				</hediffGivers>
+				<painOffset>0.1</painOffset>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<HediffDef Name="ServantEggIncubation" ParentName="EggIncubationBase">
+		<defName>ServantEggIncubation</defName>
+		<comps>
+			<li Class="AmorTentaculum.HediffCompProperties_MultipliedSeverityPerDay">
+				<modSettingMultiplier>hostIncubationSpeedFactor</modSettingMultiplier>
+				<baseSeverityPerDay>0.3</baseSeverityPerDay>
+			</li>
+			<li Class="EBSGFramework.HediffCompProperties_CreateOtherHediffs">
+				<hediffSets>
+					<li>
+						<hediffDef>ServantTransform</hediffDef>
+						<validSeverity>1.48~1.51</validSeverity>
+						<severityPerDay>0</severityPerDay>
+						<initialSeverity>0.1</initialSeverity>
+					</li>
+				</hediffSets>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<minSeverity>0.001</minSeverity>
+			</li>
+			<li>
+				<minSeverity>0.5</minSeverity>
+				<hungerRateFactorOffset>0.1</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.1</Vulnerability>
+				</statOffsets>
+			</li>
+			<li>
+				<minSeverity>0.6</minSeverity>
+				<restFallFactor>1.05</restFallFactor>
+				<hungerRateFactorOffset>0.15</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.2</Vulnerability>
+				</statOffsets>
+				<hediffGivers>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedStomach</hediff>
+						<mtbDays>0.5</mtbDays>
+						<partsToAffect>
+							<li>Stomach</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+				</hediffGivers>
+				<painOffset>0.02</painOffset>
+			</li>
+			<li>
+				<minSeverity>0.9</minSeverity>
+				<restFallFactor>1.1</restFallFactor>
+				<hungerRateFactorOffset>0.2</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.3</Vulnerability>
+					<SexFrequency>0.2</SexFrequency>
+				</statOffsets>
+				<hediffGivers>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedStomach</hediff>
+						<mtbDays>0.5</mtbDays>
+						<partsToAffect>
+							<li>Stomach</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedAnus</hediff>
+						<mtbDays>0.5</mtbDays>
+						<partsToAffect>
+							<li>Anus</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+				</hediffGivers>
+				<painOffset>0.03</painOffset>
+			</li>
+			<li>
+				<minSeverity>1.3</minSeverity>
+				<restFallFactor>1.2</restFallFactor>
+				<hungerRateFactorOffset>0.25</hungerRateFactorOffset>
+				<statOffsets>
+					<Vulnerability>0.5</Vulnerability>
+					<SexFrequency>0.3</SexFrequency>
+				</statOffsets>
+				<hediffGivers>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedStomach</hediff>
+						<mtbDays>0.1</mtbDays>
+						<partsToAffect>
+							<li>Stomach</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+					<li Class="HediffGiver_Random">
+						<hediff>TentacleInfestedAnus</hediff>
+						<mtbDays>0.1</mtbDays>
+						<partsToAffect>
+							<li>Anus</li>
+						</partsToAffect>
+						<countToAffect>1</countToAffect>
+					</li>
+				</hediffGivers>
+				<painOffset>0.1</painOffset>
+			</li>
+		</stages>
+	</HediffDef>
+	
+</Defs>

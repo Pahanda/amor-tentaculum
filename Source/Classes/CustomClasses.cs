@@ -5,13 +5,25 @@ namespace AmorTentaculum
     
     public class HediffSetConditional
     {
-        public HediffDef hediff;
+        public HediffDef hediff = new HediffDef();
         public float severity = -1f;
         public List<HediffDef> hediffConditionals = new List<HediffDef>();
-        public String hediffComparator;
+        public String hediffComparator = "";
         public List<String> genderConditionals = new List<String>();
-        public String genderComparator;
+        public String genderComparator = "";
 
+    }
+
+    public class HediffReapplySet
+    {
+        public HediffDef hediff = new HediffDef();
+        public float initialSeverity = -1f;
+    }
+
+    public class OrganReapplySet
+    {
+        public List<HediffReapplySet> reapplySet = new List<HediffReapplySet>();
+        public BodyPartDef part = new BodyPartDef();
     }
 
     public class MessageSetConditional

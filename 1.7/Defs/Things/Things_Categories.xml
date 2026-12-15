@@ -1,0 +1,33 @@
+<Defs>
+
+	<ThingCategoryDef>
+		<defName>TentacleResources</defName>
+		<parent>ResourcesRaw</parent>
+		<iconPath>Things/Items/TentacleSlime/TentacleSlimeA</iconPath>
+	</ThingCategoryDef>
+
+	<ThingCategoryDef>
+		<defName>TentacleProducedResources</defName>
+		<parent>TentacleResources</parent>
+		<iconPath>Things/Items/HardResin/HardResinA</iconPath>
+	</ThingCategoryDef>
+
+	<ThingCategoryDef>
+		<defName>HostProducedResources</defName>
+		<parent>TentacleResources</parent>
+		<iconPath>Things/Items/TentacleSlime/TentacleSlimeA</iconPath>
+	</ThingCategoryDef>
+
+	<ThingCategoryDef>
+		<defName>CraftedTentacleProducts</defName>
+		<parent>Manufactured</parent>
+		<iconPath>Things/Items/Catalyst/Catalyst</iconPath>
+	</ThingCategoryDef>
+
+	<StuffCategoryDef>
+		<defName>Resinous</defName>
+		<destroySoundSmall>BuildingDestroyed_Soft_Small</destroySoundSmall>
+		<destroySoundMedium>BuildingDestroyed_Soft_Medium</destroySoundMedium>
+	</StuffCategoryDef>
+	
+</Defs>

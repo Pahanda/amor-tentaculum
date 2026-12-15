@@ -173,11 +173,11 @@ namespace AmorTentaculum
                 "If enabled, debug messages will be logged to the console. Only enable this if you need to.");
 
             debugLogLevel = Int32.Parse(listingStandard.TextEntryLabeled(
-                "Min Debug Log Level (0 = Debug, 1 = Info, 2 = Warning, 3 = Error)",
+                "Min Debug Log Level (0 = Trace, 1 = Debug, 2 = Info, 3 = Warning, 4 = Error)",
                 debugLogLevel.ToString()
             ));
             if (debugLogLevel < 0) debugLogLevel = 0;
-            if (debugLogLevel > 3) debugLogLevel = 3;
+            if (debugLogLevel > 4) debugLogLevel = 4;
 
             listingStandard.GapLine(16f);
 

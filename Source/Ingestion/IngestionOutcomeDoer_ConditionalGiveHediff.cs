@@ -15,7 +15,7 @@ namespace AmorTentaculum
 
         protected override void DoIngestionOutcomeSpecial(Pawn pawn, Thing ingested, int ingestedCount)
         {
-            LogHelper.DebugLogMessage("Performing check for ingestion outcome conditional hediff.", "info");
+            LogHelper.DebugLogMessage("Performing check for ingestion outcome conditional hediff.", LogHelper.LogLevel.Debug);
             foreach (HediffSetConditional conditionalSet in conditionalSets)
             {
                 int hediffMatched = 0;
@@ -53,7 +53,7 @@ namespace AmorTentaculum
                 }
                 if (sexBreakout)
                 {
-                    LogHelper.DebugLogMessage("NOT applying conditional hediff to pawn (reason: tripped gender flags).", "debug");
+                    LogHelper.DebugLogMessage("NOT applying conditional hediff to pawn (reason: tripped gender flags).", LogHelper.LogLevel.Trace);
                     continue;
                 } else
                 {
@@ -105,11 +105,11 @@ namespace AmorTentaculum
 
                 if (doApply)
                 {
-                    LogHelper.DebugLogMessage("Applying conditional hediff to pawn.", "debug");
+                    LogHelper.DebugLogMessage("Applying conditional hediff to pawn.", LogHelper.LogLevel.Trace);
                     pawn.health.AddHediff(hediffToApply);
                 } else
                 {
-                    LogHelper.DebugLogMessage("NOT applying conditional hediff to pawn (reason: tripped hediff flags).", "debug");
+                    LogHelper.DebugLogMessage("NOT applying conditional hediff to pawn (reason: tripped hediff flags).", LogHelper.LogLevel.Trace);
                 }
 
             }

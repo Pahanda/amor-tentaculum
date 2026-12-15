@@ -87,7 +87,7 @@ namespace AmorTentaculum
             disappearsAfterTicks = Props.hediffDurationRange.RandomInRange;
             seed = Rand.Int;
             ticksToDisappear = disappearsAfterTicks;
-            LogHelper.DebugLogMessage("Created time-expiring hediff with duration " + disappearsAfterTicks, "debug");
+            LogHelper.DebugLogMessage("Created time-expiring hediff with duration " + disappearsAfterTicks, LogHelper.LogLevel.Debug);
         }
 
         public void ResetElapsedTicks()

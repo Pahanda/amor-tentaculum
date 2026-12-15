@@ -11,37 +11,37 @@
 	<InstallIndoWorm.description>Implant an Indoctrination Worm in the patient's brain.</InstallIndoWorm.description>
 	<InstallIndoWorm.jobString>implanting indoctrination worm.</InstallIndoWorm.jobString>
 
-	<RemoveIBworm.label>remove indoctrination worm</RemoveIBworm.label>
-	<RemoveIBworm.description>Remove an Indoctrination Worm from the patient's brain.</RemoveIBworm.description>
-	<RemoveIBworm.jobString>removing indoctrination worm.</RemoveIBworm.jobString>
+	<RemoveIndoWorm.label>remove indoctrination worm</RemoveIndoWorm.label>
+	<RemoveIndoWorm.description>Remove an Indoctrination Worm from the patient's brain.</RemoveIndoWorm.description>
+	<RemoveIndoWorm.jobString>removing indoctrination worm.</RemoveIndoWorm.jobString>
 
-	<InstallBreedWorm.label>implant breeding worm</InstallBreedWorm.label>
-	<InstallBreedWorm.description>Implant a Breeding Worm in the patient's brain.</InstallBreedWorm.description>
-	<InstallBreedWorm.jobString>implanting breeding worm.</InstallBreedWorm.jobString>
+	<InstallBreedingWorm.label>implant breeding worm</InstallBreedingWorm.label>
+	<InstallBreedingWorm.description>Implant a Breeding Worm in the patient's brain.</InstallBreedingWorm.description>
+	<InstallBreedingWorm.jobString>implanting breeding worm.</InstallBreedingWorm.jobString>
 
-	<RemoveBworm.label>remove breeding worm</RemoveBworm.label>
-	<RemoveBworm.description>Remove a Breeding Worm from the patient's brain.</RemoveBworm.description>
-	<RemoveBworm.jobString>removing breeding worm.</RemoveBworm.jobString>
+	<RemoveBreedingWorm.label>remove breeding worm</RemoveBreedingWorm.label>
+	<RemoveBreedingWorm.description>Remove a Breeding Worm from the patient's brain.</RemoveBreedingWorm.description>
+	<RemoveBreedingWorm.jobString>removing breeding worm.</RemoveBreedingWorm.jobString>
 
-	<InstallFeedWorm.label>install feeding tentacle</InstallFeedWorm.label>
-	<InstallFeedWorm.description>Install a Feeding Tentacle in the user's esophagus.</InstallFeedWorm.description>
-	<InstallFeedWorm.jobString>installing feeding tentacle.</InstallFeedWorm.jobString>
+	<InstallFeedingWorm.label>install feeding tentacle</InstallFeedingWorm.label>
+	<InstallFeedingWorm.description>Install a Feeding Tentacle in the user's esophagus.</InstallFeedingWorm.description>
+	<InstallFeedingWorm.jobString>installing feeding tentacle.</InstallFeedingWorm.jobString>
 
-	<RemoveFeedWorm.label>remove feeding tentacle</RemoveFeedWorm.label>
-	<RemoveFeedWorm.description>Remove a Feeding Tentacle from the users's esophagus.</RemoveFeedWorm.description>
-	<RemoveFeedWorm.jobString>removing feeding tentacle.</RemoveFeedWorm.jobString>
+	<RemoveFeedingWorm.label>remove feeding tentacle</RemoveFeedingWorm.label>
+	<RemoveFeedingWorm.description>Remove a Feeding Tentacle from the users's esophagus.</RemoveFeedingWorm.description>
+	<RemoveFeedingWorm.jobString>removing feeding tentacle.</RemoveFeedingWorm.jobString>
 
 	<InstallUterineIncubator.label>install uterine incubator</InstallUterineIncubator.label>
 	<InstallUterineIncubator.description>Install an uterine incubator in the patient's womb.</InstallUterineIncubator.description>
 	<InstallUterineIncubator.jobString>installing uterine incubator.</InstallUterineIncubator.jobString>
 
-	<InstallTAnusEnhance.label>install anal speculum</InstallTAnusEnhance.label>
-	<InstallTAnusEnhance.description>Install a speculum in the patient's anus.</InstallTAnusEnhance.description>
-	<InstallTAnusEnhance.jobString>installing anal speculum.</InstallTAnusEnhance.jobString>
+	<InstallAnalSpeculum.label>install anal speculum</InstallAnalSpeculum.label>
+	<InstallAnalSpeculum.description>Install a speculum in the patient's anus.</InstallAnalSpeculum.description>
+	<InstallAnalSpeculum.jobString>installing anal speculum.</InstallAnalSpeculum.jobString>
 
-	<InstallTStomachEnhance.label>install storage stomach</InstallTStomachEnhance.label>
-	<InstallTStomachEnhance.description>Replace the patient's stomach with a storage stomach.</InstallTStomachEnhance.description>
-	<InstallTStomachEnhance.jobString>installing storage stomach.</InstallTStomachEnhance.jobString>
+	<InstallStorageStomach.label>install storage stomach</InstallStorageStomach.label>
+	<InstallStorageStomach.description>Replace the patient's stomach with a storage stomach.</InstallStorageStomach.description>
+	<InstallStorageStomach.jobString>installing storage stomach.</InstallStorageStomach.jobString>
 
 	<!-- Striker and Stinger surgeries -->
 	<RemoveStingerThrall.jobString>Attempts to remove a Stinger without harming the host.</RemoveStingerThrall.jobString>

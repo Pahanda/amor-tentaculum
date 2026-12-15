@@ -1,0 +1,169 @@
+<Defs>
+
+	<!-- Valkyrie & Defender-->
+
+	<HediffDef Name="DefenderGuardEffects" Abstract="True">
+		<hediffClass>HediffWithComps</hediffClass>
+		<isBad>false</isBad>
+		<initialSeverity>1</initialSeverity>
+		<stages>
+			<li>
+				<minSeverity>0.001</minSeverity>
+				<regeneration>1000</regeneration>
+				<totalBleedFactor>0.1</totalBleedFactor>
+				<statOffsets>
+					<IncomingDamageFactor>-0.5</IncomingDamageFactor>
+				</statOffsets>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<HediffDef Name="ValkyrieRallyEffects" Abstract="True">
+		<hediffClass>HediffWithComps</hediffClass>
+		<isBad>false</isBad>
+		<initialSeverity>1</initialSeverity>
+		<stages>
+			<li>
+				<minSeverity>0.001</minSeverity>
+				<statFactors>
+					<PsychicSensitivity>2</PsychicSensitivity>
+				</statFactors>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<postFactor>2</postFactor>
+					</li>
+					<li>
+						<capacity>Manipulation</capacity>
+						<postFactor>2</postFactor>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<HediffDef ParentName="DefenderGuardEffects">
+		<defName>DefenderPersonalGuard</defName>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>1200</disappearsAfterTicks>
+			</li>
+		</comps>
+	</HediffDef>
+
+	<HediffDef>
+		<defName>DefenderAllyGuard</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<initialSeverity>1</initialSeverity>
+		<isBad>false</isBad>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>1200</disappearsAfterTicks>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<minSeverity>0.001</minSeverity>
+				<regeneration>200</regeneration>
+				<totalBleedFactor>0.5</totalBleedFactor>
+				<statOffsets>
+					<IncomingDamageFactor>-0.1</IncomingDamageFactor>
+				</statOffsets>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<HediffDef ParentName="ValkyrieRallyEffects">
+		<defName>ValkyriePersonalRally</defName>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>1200</disappearsAfterTicks>
+			</li>
+		</comps>
+	</HediffDef>
+
+	<HediffDef>
+		<defName>ValkyrieAllyRally</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<initialSeverity>1</initialSeverity>
+		<isBad>false</isBad>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>1200</disappearsAfterTicks>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<minSeverity>0.001</minSeverity>
+				<statFactors>
+					<PsychicSensitivity>1.2</PsychicSensitivity>
+				</statFactors>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<postFactor>1.2</postFactor>
+					</li>
+					<li>
+						<capacity>Manipulation</capacity>
+						<postFactor>1.1</postFactor>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<HediffDef ParentName="ValkyrieRallyEffects">
+		<defName>DefenderEnrage</defName>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>5000</disappearsAfterTicks>
+			</li>
+		</comps>
+	</HediffDef>
+
+	<HediffDef ParentName="DefenderGuardEffects">
+		<defName>ValkyrieEnrage</defName>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>5000</disappearsAfterTicks>
+			</li>
+		</comps>
+	</HediffDef>
+
+	<!-- War womb-->
+
+	<HediffDef>
+		<defName>WarWombCumDazed</defName>
+		<label>Covered in Cum and Tentacles</label>
+		<description>The War Womb's projectiles detonate into a rain of small tentacles and cum, temporarily impairing movement and sight, and making the target horny.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(1,0.65,0.9)</defaultLabelColor>
+		<isBad>true</isBad>
+		<everCurableByItem>False</everCurableByItem>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>900</disappearsAfterTicks>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<label>Covered in Cum and Tentacles</label>
+				<statOffsets>
+					<Vulnerability>1</Vulnerability>
+					<SexFrequency>1</SexFrequency>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.3</offset>
+					</li>
+					<li>
+						<capacity>Sight</capacity>
+						<offset>-0.3</offset>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+	</HediffDef>
+
+</Defs>

@@ -1,0 +1,121 @@
+<Defs>
+	<ThingDef ParentName="BaseBullet">
+		<defName>WarWombCumProjectile</defName>
+		<label>explosive cum</label>
+		<graphicData>
+			<texPath>Things/Items/TentacleSlime/TentacleSlimeA</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>0.6</drawSize>
+			<color>(1,0.65,0.9)</color>
+		</graphicData>
+		<thingClass>Projectile_Explosive</thingClass>
+		<projectile>
+			<damageDef>WarWombCumExplosion</damageDef>
+			<damageAmountBase>36</damageAmountBase>
+			<speed>25</speed>
+			<explosionRadius>7.2</explosionRadius>
+			<soundExplode>Explosion_FirefoamPopper</soundExplode>
+			<postExplosionSpawnThingDef>Filth_WarWombCum</postExplosionSpawnThingDef>
+			<postExplosionSpawnChance>1</postExplosionSpawnChance>
+			<postExplosionSpawnThingCount>1</postExplosionSpawnThingCount>
+		</projectile>
+	</ThingDef>
+	<ThingDef ParentName="BaseFilth">
+		<defName>Filth_WarWombCum</defName>
+		<label>slimy white liquid</label>
+		<statBases>
+			<Beauty>-25</Beauty>
+			<Cleanliness>-5</Cleanliness>
+		</statBases>
+		<graphicData>
+			<texPath>Things/Filth/PoolSoft</texPath>
+			<color>(255,255,255,180)</color>
+		</graphicData>
+		<filth>
+			<disappearsInDays>35~40</disappearsInDays>
+			<rainWashes>true</rainWashes>
+			<cleaningWorkToReduceThickness>70</cleaningWorkToReduceThickness>
+			<canFilthAttach>true</canFilthAttach>
+			<cleaningSound>Interact_CleanFilth_Fluid</cleaningSound>
+		</filth>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseBullet">
+		<defName>Barbs</defName>
+		<graphicData>
+			<texPath>Things/Projectile/PiercingSpine</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>RangedStab</damageDef>
+			<damageAmountBase>2</damageAmountBase>
+			<armorPenetrationBase>7</armorPenetrationBase>
+			<stoppingPower>0.1</stoppingPower>
+			<speed>80</speed>
+			<extraDamages>
+				 <li>
+				<def>ParalyticPoisonDamage</def>
+				<amount>1</amount>
+				</li>
+			</extraDamages>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseBullet">
+		<defName>AmorHunterSpit</defName>
+		<label>spit</label>
+		<graphicData>
+			<texPath>Things/Mote/AcidSpray</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>AmorHunterAcidDamage</damageDef>
+			<damageAmountBase>5</damageAmountBase>
+			<armorPenetrationBase>0.3</armorPenetrationBase>
+			<stoppingPower>0.6</stoppingPower>
+			<speed>60</speed>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseGun">
+		<defName>AmorHunterSpitWeapon</defName>
+		<label>hunter spit</label>
+		<smeltable>false</smeltable>
+		<generateCommonality>0</generateCommonality>
+		<tradeability>None</tradeability>
+		<smeltable>false</smeltable>
+		<relicChance>0</relicChance>
+		<destroyOnDrop>true</destroyOnDrop>
+		<graphicData>
+			<texPath>Things/Mote/AcidSpray</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>0.6</drawSize>
+			<color>(0,0,0,0)</color>
+			<shaderType>Transparent</shaderType>
+		</graphicData>
+		<statBases>
+			<MarketValue>1</MarketValue>
+			<Mass>0.1</Mass>
+			<AccuracyTouch>0.98</AccuracyTouch>
+			<AccuracyShort>0.95</AccuracyShort>
+			<AccuracyMedium>0.9</AccuracyMedium>
+			<AccuracyLong>0.85</AccuracyLong>
+			<RangedWeapon_Cooldown>3.5</RangedWeapon_Cooldown>
+		</statBases>
+		<weaponTags>
+			<li>AmorHunter</li>
+		</weaponTags>
+		<verbs>
+			<li>
+			<verbClass>Verb_Shoot</verbClass>
+			<hasStandardCommand>true</hasStandardCommand>
+			<defaultProjectile>AmorHunterSpit</defaultProjectile>
+			<warmupTime>0.8</warmupTime>
+			<range>15</range>
+			<burstShotCount>2</burstShotCount>
+			<soundCast>AcidSpray_Resolve</soundCast>
+			</li>
+		</verbs>
+	</ThingDef>
+
+</Defs>

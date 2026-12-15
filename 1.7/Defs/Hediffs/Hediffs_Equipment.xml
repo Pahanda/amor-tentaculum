@@ -1,0 +1,30 @@
+<Defs>
+
+	<HediffDef>
+		<defName>TentacleCollarNumb</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<isBad>false</isBad>
+		<stages>
+			<li>
+				<statOffsets>
+					<Vulnerability>0.25</Vulnerability>
+					<SexFrequency>0.15</SexFrequency>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<setMax>0.95</setMax>
+					</li>
+					<li>
+						<capacity>Talking</capacity>
+						<setMax>0.05</setMax>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_RemoveIfApparelDropped" />
+		</comps>
+	</HediffDef>
+
+</Defs>
