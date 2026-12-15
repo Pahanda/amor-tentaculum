@@ -23,7 +23,7 @@ internal static class AmorTentaculumHunterWeaponDropPatch
         ref ThingWithComps resultingEq,
         ref bool __result)
     {
-        if (eq.def != HunterThingDefOf.AmorHunterSpitWeapon)
+        if (eq.def != InternalDefOf.AmorHunterSpitWeapon)
             return true;
 
         resultingEq = null!;
