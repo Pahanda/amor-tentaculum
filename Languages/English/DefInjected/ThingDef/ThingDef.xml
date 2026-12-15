@@ -11,6 +11,10 @@
 	<THeater.description>A tentacle structure that generates heat. Requires no fuel or power, but generates less heat than industrial counterparts. Emits a slightly suspicious odor.</THeater.description>
 	<TCooler.label>amor frigus</TCooler.label>
 	<TCooler.description>A tentacle structure that sucks in heat. Requires no fuel or power, but chills the air far below safe limits.</TCooler.description>
+	<TentacleTrophyFemale.label>tentacle trophy (female)</TentacleTrophyFemale.label>
+	<TentacleTrophyFemale.description>A female tentacle trophy that arouses nearby pawns and supresses slaves. Pawns with certain traits or beliefs get a mood boost, while others may feel uncomfortable.</TentacleTrophyFemale.description>
+	<TentacleTrophyMale.label>tentacle trophy (male)</TentacleTrophyMale.label>
+	<TentacleTrophyMale.description>A male tentacle trophy that arouses nearby pawns and supresses slaves. Pawns with certain traits or beliefs get a mood boost, while others may feel uncomfortable.</TentacleTrophyMale.description>
 	<!--
 	<sphincterdoor.label>sphincter door</sphincterdoor.label>
 	<sphincterdoor.description>Divides rooms. This organic tentacle sphincter allows people to move through the door without slowing down, although they may feel a little strange about the process.</sphincterdoor.description>
