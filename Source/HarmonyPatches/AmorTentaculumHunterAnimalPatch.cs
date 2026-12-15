@@ -20,7 +20,7 @@ internal static class AmorTentaculumHunterAnimalPatch
     [HarmonyPostfix]
     private static void Postfix(RaceProperties __instance, ref bool __result)
     {
-        if (__instance == HunterThingDefOf.TentacleHunter.race)
+        if (__instance == InternalDefOf.TentacleHunter.race)
             __result = true;
     }
 }

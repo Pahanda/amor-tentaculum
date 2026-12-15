@@ -29,6 +29,9 @@ namespace AmorTentaculum
         public static PawnKindDef TentacleSquirmer;
         public static PawnKindDef TentacleBorer;
 
+        public static ThingDef AmorHunterSpitWeapon;
+        public static ThingDef TentacleHunter;
+
         // These are from base RJW, but we need to reference them.
         public static BodyPartGroupDef ChestBPG;
         public static BodyPartGroupDef AnusBPG;
