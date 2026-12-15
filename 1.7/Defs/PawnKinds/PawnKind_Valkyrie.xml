@@ -12,16 +12,6 @@
       <li>
         <bodyGraphicData>
           <texPath>Things/Pawns/Valkyrie/Valkyrie</texPath>
-          <drawSize>2.5</drawSize>
-        </bodyGraphicData>
-        <dessicatedBodyGraphicData>
-          <texPath>Things/Pawn/Animal/Cobra/Dessicated_Cobra</texPath>
-          <drawSize>2.5</drawSize>
-        </dessicatedBodyGraphicData>
-      </li>
-      <li>
-        <bodyGraphicData>
-          <texPath>Things/Pawns/Valkyrie/Valkyrie</texPath>
           <drawSize>3.2</drawSize>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>

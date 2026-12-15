@@ -47,12 +47,8 @@
       <lifeExpectancy>10</lifeExpectancy>
       <lifeStageAges>
         <li>
-          <def>AnimalJuvenile</def>
-          <minAge>0</minAge>
-        </li>
-        <li>
           <def>AnimalAdult</def>
-          <minAge>0.4</minAge>
+          <minAge>0</minAge>
           <soundWounded>Pawn_Cobra_Wounded</soundWounded>
           <soundDeath>Pawn_Cobra_Death</soundDeath>
           <soundCall>Pawn_Cobra_Call</soundCall>

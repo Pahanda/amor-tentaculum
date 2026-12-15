@@ -36,6 +36,7 @@ public class CompHunterRangedWeapon : ThingComp
 public static class HunterThingDefOf
 {
     public static ThingDef AmorHunterSpitWeapon = null!;
+    public static ThingDef TentacleHunter = null!;
 
     static HunterThingDefOf()
     {
