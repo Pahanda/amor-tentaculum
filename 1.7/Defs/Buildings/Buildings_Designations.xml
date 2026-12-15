@@ -21,5 +21,9 @@
 	<DesignatorDropdownGroupDef>
 		<defName>BossSummonBuildings</defName>
 	</DesignatorDropdownGroupDef>
+
+	<DesignatorDropdownGroupDef>
+		<defName>TentacleTrophy</defName>
+	</DesignatorDropdownGroupDef>
 	
 </Defs>

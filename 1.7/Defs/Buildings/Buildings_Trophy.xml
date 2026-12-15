@@ -8,6 +8,7 @@
     <drawerType>RealtimeOnly</drawerType>
     <size>(1,1)</size>
     <fillPercent>0.3</fillPercent>
+		<designatorDropdown>TentacleTrophy</designatorDropdown>
     <statBases>
       <MaxHitPoints>100</MaxHitPoints>
       <WorkToBuild>2400</WorkToBuild>
@@ -22,9 +23,6 @@
       <TentacleCatalyst>1</TentacleCatalyst>
       
     </costList>
-    <thingCategories>
-      <li>BuildingsMisc</li>
-    </thingCategories>
     <designationCategory>Tentacles</designationCategory>
     <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
     <researchPrerequisites>
@@ -51,7 +49,7 @@
     <graphicData>
       <texPath>Things/Buildings/Trophy/TentacleTrophyFemale</texPath>
       <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>(1.25,2)</drawSize>
+      <drawSize>(1.75,2)</drawSize>
       <drawOffset>(0,0,0.5)</drawOffset>
     </graphicData>
   </ThingDef>

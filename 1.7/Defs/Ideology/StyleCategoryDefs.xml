@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-  <StyleCategoryDef>
+  <StyleCategoryDef MayRequire="Ludeon.RimWorld.Ideology">
     <defName>Tent</defName>
     <label>tentacle</label>
     <iconPath>Ideo/UI/StyleCategories/Tent</iconPath>

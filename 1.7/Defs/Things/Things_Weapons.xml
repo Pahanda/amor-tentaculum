@@ -24,7 +24,7 @@
 			<VEF_MeleeWeaponRange>3</VEF_MeleeWeaponRange>
 		</statBases>
 		<equippedStatOffsets>
-			<SuppressionPower>0.15</SuppressionPower>
+			<SuppressionPower MayRequire="Ludeon.RimWorld.Ideology">0.15</SuppressionPower>
 		</equippedStatOffsets>
 		<relicChance>1</relicChance>
 		<equippedAngleOffset>-25</equippedAngleOffset>

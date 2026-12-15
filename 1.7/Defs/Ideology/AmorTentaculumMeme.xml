@@ -1,12 +1,16 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-	<MemeDef MayRequire="Ludeon.RimWorld.Ideology">
+
+	<!-- Meme-->
+
+	<MemeDef>
 		<defName>AmorTentaculumSupremacy</defName>
 		<label>Amor Worship</label>
 		<description>The Amor Tentaculum are meant to live and die alongside us. Open your arms and legs in acceptance of their blessings.</description>
 		<iconPath>Ideo/Memes/AmorTentacle_Meme</iconPath>
-		<groupDef>Misc</groupDef>
+		<groupDef MayRequire="Ludeon.RimWorld.Ideology">Misc</groupDef>
 		<impact>2</impact>
+		<randomizationSelectionWeightFactor>0</randomizationSelectionWeightFactor>
 		<generalRules>
 			<rulesStrings>
 				<li>memeAdjective->tentacular</li>
@@ -16,10 +20,11 @@
 		</generalRules>
 		<requireOne>
 			<li>
-				<li>AmorTentaculum_Accepted</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">AmorTentaculum_Accepted</li>
 			</li>
 			<li>
-				<li>AmorHostPresence_Honorable</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">AmorHostPresence_Acceptable</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">AmorHostPresence_Honorable</li>
 			</li>
 		</requireOne>
 		<symbolPacks>
@@ -49,47 +54,17 @@
 		<label>Amor Tentaculum creature killed</label>
 	</HistoryEventDef>
 
-	<PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
-		<defName>AmorTentaculum_Accepted</defName>
-		<issue>AmorTentaculum</issue>
-		<label>Accepted</label>
-		<description>Only fools would despise the creatures of Amor Tentaculum; they are useful to the colony in... many ways</description>
-		<impact>Medium</impact>
-		<displayOrderInIssue>10</displayOrderInIssue>
-		<displayOrderInImpact>100</displayOrderInImpact>
-		<associatedMemes>
-			<li>AmorTentaculumSupremacy</li>
-		</associatedMemes>
-		<requiredMemes>
-			<li>AmorTentaculumSupremacy</li>
-		</requiredMemes>
-		<comps>
-			<li Class="PreceptComp_SituationalThought">
-				<thought>grabberAThought_Accepted</thought>
-			</li>
-			<li Class="PreceptComp_SituationalThought">
-				<thought>grabberMThought_Accepted</thought>
-			</li>
-			<li Class="PreceptComp_SituationalThought">
-				<thought>grabberPThought_Accepted</thought>
-			</li>
-			<li Class="PreceptComp_SituationalThought">
-				<thought>grabberVThought_Accepted</thought>
-			</li>
-			<li Class="PreceptComp_SituationalThought">
-				<thought>TentacleTrophyPleasureThought_Accepted</thought>
-			</li>
-		</comps>
-	</PreceptDef>
+	<!-- Precept Tentacles-->
 
 	<PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
 		<defName>AmorTentaculum_Despised</defName>
 		<issue>AmorTentaculum</issue>
 		<label>despised</label>
-		<description>The creatures of Amor Tentaculum are an abomination, a plague that deserves to be exterminated.</description>
-		<impact>Low</impact>
+		<description>The Amor Tentaculum are an abomination, a plague that deserves to be exterminated.</description>
+		<impact>Medium</impact>
 		<displayOrderInIssue>20</displayOrderInIssue>
 		<displayOrderInImpact>100</displayOrderInImpact>
+
 		<comps>
 			<li Class="PreceptComp_SelfTookMemoryThought">
 				<eventDef>AmorTentaculumCreatureKilled</eventDef>
@@ -115,10 +90,42 @@
 	</ThoughtDef>
 
 	<PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+		<defName>AmorTentaculum_Accepted</defName>
+		<issue>AmorTentaculum</issue>
+		<label>Accepted</label>
+		<description>Only fools would despise the Amor Tentaculum; they are useful to the colony in... many ways</description>
+		<impact>Medium</impact>
+		<displayOrderInIssue>10</displayOrderInIssue>
+		<displayOrderInImpact>100</displayOrderInImpact>
+		<associatedMemes>
+			<li>AmorTentaculumSupremacy</li>
+		</associatedMemes>
+		<comps>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>grabberAThought_Accepted</thought>
+			</li>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>grabberMThought_Accepted</thought>
+			</li>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>grabberPThought_Accepted</thought>
+			</li>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>grabberVThought_Accepted</thought>
+			</li>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>TentacleTrophyPleasureThought_Accepted</thought>
+			</li>
+		</comps>
+	</PreceptDef>
+
+	<!-- Precept Host Presence-->
+
+	<PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
 		<defName>AmorHostPresence_Abhorrent</defName>
 		<issue>AmorHostPresence</issue>
 		<label>abhorrent</label>
-		<description>Hosts of the Amor are a blight upon the world. we should not tolerate their presence.</description>
+		<description>Tentacle Hosts are a blight upon the world. We should not tolerate their presence.</description>
 		<impact>Low</impact>
 		<displayOrderInIssue>40</displayOrderInIssue>
 		<displayOrderInImpact>1000</displayOrderInImpact>
@@ -173,18 +180,23 @@
 		<description>The presence of hosts is a normal, unremarkable part of life.</description>
 		<impact>Low</impact>
 		<displayOrderInIssue>10</displayOrderInIssue>
-		<defaultSelectionWeight>1</defaultSelectionWeight>
+		<defaultSelectionWeight>0.2</defaultSelectionWeight>
 	</PreceptDef>
 <!-- TODO EXALTED -->
 	<PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
 		<defName>AmorHostPresence_Honorable</defName>
 		<issue>AmorHostPresence</issue>
 		<label>honorable</label>
-		<description>Being a Host to the Amor is a not just an honor: it's a duty. what are wombs for if not to be filled with tentacles?</description>
+		<description>Being a Host is a not just an honor: it's a duty. what are wombs for if not to be filled with tentacles?</description>
 		<impact>Medium</impact>
 		<displayOrderInIssue>0</displayOrderInIssue>
 		<displayOrderInImpact>1000</displayOrderInImpact>
-		<defaultSelectionWeight>1</defaultSelectionWeight>
+		<requiredMemes>
+			<li>AmorTentaculumSupremacy</li>
+		</requiredMemes>
+		<associatedMemes>
+			<li>AmorTentaculumSupremacy</li>
+		</associatedMemes>
 		<comps>
 			<li Class="PreceptComp_SituationalThought">
 				<thought>AmorHostPresence_Honorable_HostsInColony</thought>
@@ -252,7 +264,7 @@
 			<li>
 				<label>no hosts in colony</label>
 				<description>The colony is clean of the Tainted ones. I feel at ease.</description>
-				<baseMoodEffect>3</baseMoodEffect>
+				<baseMoodEffect>2</baseMoodEffect>
 			</li>
 		</stages>
 	</ThoughtDef>
