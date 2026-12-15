@@ -32,4 +32,30 @@
 		</stages>
 	</HediffDef>
 
+		<HediffDef>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defName>TentacleTrophyAura</defName>
+		<label>tentacle trophy influence</label>
+		<description>The display of deabuchery of the living trophy intensifies sexual urges of pawns that see it and supresses slaves. mood is increased or decreased based on the pawn's traits and beliefs.</description>
+		<defaultLabelColor>(0.95, 0.35, 0.65)</defaultLabelColor>
+		<isBad>false</isBad>
+		<initialSeverity>0.01</initialSeverity>
+		<maxSeverity>1</maxSeverity>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>255</disappearsAfterTicks>
+				<showRemainingTime>false</showRemainingTime>
+			</li>
+			<li Class="HediffCompProperties_DisappearsOnDeath" />
+		</comps>
+		<stages>
+			<li>
+				<statFactors>
+					<SexFrequency>1.1</SexFrequency>
+					<SlaveSuppressionFallRate MayRequire="Ludeon.RimWorld.Ideology">0.5</SlaveSuppressionFallRate>
+				</statFactors>
+			</li>
+		</stages>
+	</HediffDef>
+
 </Defs>

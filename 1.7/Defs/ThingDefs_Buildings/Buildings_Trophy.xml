@@ -1,0 +1,68 @@
+<Defs>
+  <ThingDef ParentName="BuildingBase" Name="TentacleTrophyBase" Abstract="True">
+    <category>Building</category>
+    <altitudeLayer>BuildingOnTop</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <rotatable>false</rotatable>
+    <tickerType>Normal</tickerType>
+    <drawerType>RealtimeOnly</drawerType>
+    <size>(1,1)</size>
+    <fillPercent>0.3</fillPercent>
+    <statBases>
+      <MaxHitPoints>100</MaxHitPoints>
+      <WorkToBuild>2400</WorkToBuild>
+      <Mass>8</Mass>
+      <Flammability>0</Flammability>
+      <Beauty>4</Beauty>
+    </statBases>
+    <costList>
+      <SoftResin>50</SoftResin>
+      <HardResin>25</HardResin>
+      <TentacleSlime>3</TentacleSlime>
+      <TentacleCatalyst>1</TentacleCatalyst>
+      
+    </costList>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <designationCategory>Tentacles</designationCategory>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+    <researchPrerequisites>
+      <li>ATStructUtility</li>
+    </researchPrerequisites>
+    <uiIconScale>0.5</uiIconScale>
+    <comps>
+      <li Class="CompProperties_CauseHediff_AoE">
+        <range>10</range>
+        <hediff>TentacleTrophyAura</hediff>
+        <ignoreMechs>true</ignoreMechs>
+        <checkInterval>250</checkInterval>
+        <drawLines>false</drawLines>
+      </li>
+    </comps>
+    <placeWorkers>
+      <li>PlaceWorker_ShowCauseHediffAoE</li>
+    </placeWorkers>
+    <drawPlaceWorkersWhileSelected>true</drawPlaceWorkersWhileSelected>
+  </ThingDef>
+
+  <ThingDef ParentName="TentacleTrophyBase">
+    <defName>TentacleTrophyFemale</defName>
+    <graphicData>
+      <texPath>Things/Buildings/Trophy/TentacleTrophyFemale</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.25,2)</drawSize>
+      <drawOffset>(0,0,0.5)</drawOffset>
+    </graphicData>
+  </ThingDef>
+
+  <ThingDef ParentName="TentacleTrophyBase">
+    <defName>TentacleTrophyMale</defName>
+    <graphicData>
+      <texPath>Things/Buildings/Trophy/TentacleTrophyMale</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.75,2)</drawSize>
+      <drawOffset>(0,0,0.5)</drawOffset>
+    </graphicData>
+  </ThingDef>
+</Defs>

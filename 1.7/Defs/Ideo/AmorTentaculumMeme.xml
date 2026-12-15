@@ -76,6 +76,9 @@
 			<li Class="PreceptComp_SituationalThought">
 				<thought>grabberVThought_Accepted</thought>
 			</li>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>TentacleTrophyPleasureThought_Accepted</thought>
+			</li>
 		</comps>
 	</PreceptDef>
 
@@ -91,6 +94,9 @@
 			<li Class="PreceptComp_SelfTookMemoryThought">
 				<eventDef>AmorTentaculumCreatureKilled</eventDef>
 				<thought>AmorTentaculum_Despised</thought>
+			</li>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>TentacleTrophyPleasureThought_Despised</thought>
 			</li>
 		</comps>
 	</PreceptDef>

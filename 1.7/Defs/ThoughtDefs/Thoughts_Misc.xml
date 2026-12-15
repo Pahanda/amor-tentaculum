@@ -116,4 +116,84 @@
 		</stages>
 	</ThoughtDef>
 
+	<!-- Tentacle trophy thought -->
+	<ThoughtDef>
+		<defName>TentacleTrophyPleasureThought</defName>
+		<workerClass>ThoughtWorker_Hediff</workerClass>
+		<hediff>TentacleTrophyAura</hediff>
+		<stackLimit>1</stackLimit>
+		<nullifyingTraits>
+			<li>Masochist</li>
+			<li>Nymphomaniac</li>
+			<li>Zoophile</li>
+			<li>TentacleLover</li>
+		</nullifyingTraits>
+		<nullifyingPrecepts>
+			<li MayRequire="Ludeon.RimWorld.Ideology">AmorTentaculum_Accepted</li>
+			<li MayRequire="Ludeon.RimWorld.Ideology">AmorTentaculum_Despised</li>
+		</nullifyingPrecepts>
+		<validWhileDespawned>true</validWhileDespawned>
+		<stages>
+			<li>
+				<baseMoodEffect>-2</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+
+	<ThoughtDef>
+		<defName>TentacleTrophyPleasureThoughtLiked</defName>
+		<workerClass>ThoughtWorker_Hediff</workerClass>
+		<hediff>TentacleTrophyAura</hediff>
+		<stackLimit>1</stackLimit>
+		<requiredTraits>
+			<li>Masochist</li>
+			<li>Nymphomaniac</li>
+			<li>Zoophile</li>
+			<li>TentacleLover</li>
+		</requiredTraits>
+		<validWhileDespawned>true</validWhileDespawned>
+		<stages>
+			<li>
+				<baseMoodEffect>8</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+
+	<ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+		<defName>TentacleTrophyPleasureThought_Accepted</defName>
+		<workerClass>AmorTentaculum.ThoughtWorker_Precept_AmorHostExperience</workerClass>
+		<hediff>TentacleTrophyAura</hediff>
+		<stackLimit>1</stackLimit>
+		<nullifyingTraits>
+			<li>Masochist</li>
+			<li>Nymphomaniac</li>
+			<li>Zoophile</li>
+			<li>TentacleLover</li>
+		</nullifyingTraits>
+		<validWhileDespawned>true</validWhileDespawned>
+		<stages>
+			<li>
+				<baseMoodEffect>4</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+
+	<ThoughtDef MayRequire="Ludeon.RimWorld.Ideology">
+		<defName>TentacleTrophyPleasureThought_Despised</defName>
+		<workerClass>AmorTentaculum.ThoughtWorker_Precept_AmorHostExperience</workerClass>
+		<hediff>TentacleTrophyAura</hediff>
+		<stackLimit>1</stackLimit>
+		<nullifyingTraits>
+			<li>Masochist</li>
+			<li>Nymphomaniac</li>
+			<li>Zoophile</li>
+			<li>TentacleLover</li>
+		</nullifyingTraits>
+		<validWhileDespawned>true</validWhileDespawned>
+		<stages>
+			<li>
+				<baseMoodEffect>-8</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
 </Defs>
