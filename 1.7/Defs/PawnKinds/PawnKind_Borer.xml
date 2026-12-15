@@ -20,5 +20,8 @@
         </dessicatedBodyGraphicData>
       </li>
     </lifeStages>
+		<abilities>
+			<li>BorerSiegeStrike</li>
+		</abilities>
   </PawnKindDef>
 </Defs>

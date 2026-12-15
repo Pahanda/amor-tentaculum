@@ -63,6 +63,7 @@
 		<iconPath>Abilities/LarvalTransformation</iconPath>
 		<jobDef>CastAbilityOnThing</jobDef>
 		<targetRequired>False</targetRequired>
+		<aiCanUse>false</aiCanUse>
 		<canUseAoeToGetTargets>False</canUseAoeToGetTargets>
 		<category>Tentacle</category>
 		<stunTargetWhileCasting>True</stunTargetWhileCasting>
@@ -76,8 +77,6 @@
 		<jobDef>CastAbilityOnThing</jobDef>
 		<targetRequired>False</targetRequired>
 		<stunTargetWhileCasting>True</stunTargetWhileCasting>
-		<displayGizmoWhileUndrafted>True</displayGizmoWhileUndrafted>
-		<disableGizmoWhileUndrafted>False</disableGizmoWhileUndrafted>
 		<verbProperties>
 			<verbClass>Verb_CastAbility</verbClass>
 			<range>999</range>
@@ -335,4 +334,43 @@
 		</comps>
 	</AbilityDef>
 
+	<AbilityDef>
+		<defName>BorerSiegeStrike</defName>
+		<!-- TODO: This is obviously a placeholder texture. -->
+		<iconPath>Abilities/HyperRegeneration</iconPath>
+		<category>Tentacle</category>
+		<targetRequired>true</targetRequired>
+		<aiCanUse>false</aiCanUse>
+		<stunTargetWhileCasting>true</stunTargetWhileCasting>
+		<cooldownTicksRange>1250</cooldownTicksRange>
+		<displayOrder>100</displayOrder>
+		<hostile>true</hostile>
+		<displayGizmoWhileUndrafted>True</displayGizmoWhileUndrafted>
+		<disableGizmoWhileUndrafted>False</disableGizmoWhileUndrafted>
+		<casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>
+		<warmupStartSound>FireSpew_Warmup</warmupStartSound>
+		<verbProperties>
+			<verbClass>Verb_CastAbility</verbClass>
+			<range>9.9</range>
+			<warmupTime>2</warmupTime>
+			<requireLineOfSight>true</requireLineOfSight>
+			<soundCast>Coagulate_Cast</soundCast>
+			<targetParams>
+				<canTargetPawns>true</canTargetPawns>
+				<canTargetAnimals>true</canTargetAnimals>
+				<canTargetBuildings>true</canTargetBuildings>
+				<canTargetMechs>true</canTargetMechs>
+				<canTargetLocations>false</canTargetLocations>
+				<neverTargetHostileFaction>false</neverTargetHostileFaction>
+			</targetParams>
+		</verbProperties>
+		<comps>
+			<li Class="CompProperties_AbilityLaunchProjectile">
+				<projectileDef>SiegeStriker</projectileDef>
+				<!-- <effecterDef>Damage_HitFleshGruesome</effecterDef>
+				<scale>0.5</scale>-->
+			</li>
+		</comps>
+	</AbilityDef>
+	
 </Defs>
