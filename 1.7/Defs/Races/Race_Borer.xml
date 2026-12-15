@@ -15,6 +15,7 @@
       <li Class="VEF.AnimalBehaviours.CompProperties_FixedGender">
         <gender>Male</gender>
       </li>
+			<li Class="VEF.AnimalBehaviours.CompProperties_Draftable" />
     </comps>
     <uiIconScale>1.1</uiIconScale>
     <tools>

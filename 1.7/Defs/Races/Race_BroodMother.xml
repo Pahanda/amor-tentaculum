@@ -55,33 +55,10 @@
       </li>
     </tools>
     <comps>
-      <!--
-			<li Class="VEF.AnimalBehaviours.CompProperties_InitialHediff">
-				<applyToAGivenBodypart>True</applyToAGivenBodypart>
-				<part>Genitals</part>
-				<hediffname>TentacleBroodMotherVagina</hediffname>
-				<hediffseverity>1</hediffseverity>
-			</li>
-			-->
       <li Class="VEF.AnimalBehaviours.CompProperties_Draftable" />
       <li Class="VEF.AnimalBehaviours.CompProperties_FixedGender">
         <gender>Female</gender>
       </li>
-      <!--
-			<li Class="VEF.AnimalBehaviours.CompProperties_AnimalProduct">
-				<resourceDef>HardResin</resourceDef>
-				<gatheringIntervalDays>4</gatheringIntervalDays>
-				<resourceAmount>25</resourceAmount>
-				<customResourceString>Resin</customResourceString>
-				<isRandom>true</isRandom>
-				<randomItems>
-					<li>HardResin</li>
-					<li>HardResin</li>
-					<li>HardResin</li>
-					<li>SoftResin</li>
-				</randomItems>
-			</li>
-			-->
     </comps>
     <race>
       <body>BroodMotherBody</body>

@@ -48,6 +48,8 @@
 | Abilities | Animal | Genital Latch | ![](../Textures/Abilities/GenitalLatch.png) | `Textures/Abilities` | |
 | Abilities | Animal | Larval Transformation | ![](../Textures/Abilities/LarvalTransformation.png) | `Textures/Abilities` | Will eventually want one for each type of Tentacle evolution (everything except Brood Mother). |
 | Ability | Animal | Crawl Inside (Squirmer Only) | ![](../Textures/Abilities/ButtVore.png) | `Textures/Abilities` | |
+| Ability | Animal | Siege Strike (Borer Only) | NYI | `Textures/Abilities` | In Soviet Russia, Borer fucks you(r walls)! |
+| Ability | Animal | Siege Strike Projectile | NYI | NYI | Something organic; spat out by the Borer at short range and is an amped-up Thump Cannon. |
 | Ability | Host | Ingest Tentacle | ![](../Textures/Abilities/TentacleIngest.png) | `Textures/Abilities` | |
 | Ability | Host | Expel Tentacle | ![](../Textures/Abilities/TentacleExpel.png) | `Textures/Abilities` | |
 | Ability | Host | Seducing/Placating Kiss | ![](../Textures/Abilities/TentacleKiss.png) | `Textures/Abilities` | |

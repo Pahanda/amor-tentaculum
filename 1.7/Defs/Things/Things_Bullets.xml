@@ -1,0 +1,21 @@
+<Defs>
+
+	<ThingDef ParentName="BaseBullet">
+		<defName>SiegeStriker</defName>
+		<thingClass>Projectile_HellsphereCannon</thingClass>
+		<graphicData>
+			<texPath>Things/Projectile/PiercingSpine</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bomb</damageDef>
+			<explosionRadius>2.9</explosionRadius>
+			<damageAmountBase>75</damageAmountBase>
+			<armorPenetrationBase>5</armorPenetrationBase>
+			<stoppingPower>5</stoppingPower>
+			<speed>75</speed>
+			<soundExplode>ThumpCannon_Impact</soundExplode>
+		</projectile>
+	</ThingDef>
+	
+</Defs>
