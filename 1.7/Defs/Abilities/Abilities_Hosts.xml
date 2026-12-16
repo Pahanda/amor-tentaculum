@@ -452,7 +452,7 @@
 					</li>
 				</hediffsToGive>
 			</li>
-			<li Class="EBSGFramework.CompProperties_AbilityOffsetNeed">
+			<li Class="EBSGFramework.CompProperties_AbilityOffsetNeed" MayRequire="Ludeon.RimWorld.Ideology">
 				<needOffsets>
 					<li>
 						<need>Suppression</need>
