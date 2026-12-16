@@ -129,7 +129,7 @@
 		<impact>Low</impact>
 		<displayOrderInIssue>40</displayOrderInIssue>
 		<displayOrderInImpact>1000</displayOrderInImpact>
-		<defaultSelectionWeight>1</defaultSelectionWeight>
+		<defaultSelectionWeight>0.3</defaultSelectionWeight>
 		<comps>
 			<li Class="PreceptComp_SituationalThought">
 				<thought>AmorHostPresence_Abhorrent_HostsInColony</thought>
@@ -180,7 +180,7 @@
 		<description>The presence of hosts is a normal, unremarkable part of life.</description>
 		<impact>Low</impact>
 		<displayOrderInIssue>10</displayOrderInIssue>
-		<defaultSelectionWeight>0.2</defaultSelectionWeight>
+		<defaultSelectionWeight>1</defaultSelectionWeight>
 	</PreceptDef>
 <!-- TODO EXALTED -->
 	<PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
@@ -251,7 +251,7 @@
 			<li>
 				<label>hosts in colony</label>
 				<description>We're keeping hosts among us. I can't trust my back when these freaks are around</description>
-				<baseMoodEffect>-3</baseMoodEffect>
+				<baseMoodEffect>-7</baseMoodEffect>
 			</li>
 		</stages>
 	</ThoughtDef>
