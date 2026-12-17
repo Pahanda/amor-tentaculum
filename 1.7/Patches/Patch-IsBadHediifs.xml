@@ -1,0 +1,108 @@
+<Patch>
+
+	<!-- 
+	We need to patch a bunch of hediffs to make sure that our regeneration comp doesn't heal them.
+	
+	Note that this would technically be a bug on the mod author's part; these should be properly flagged
+	as "not bad", so that things like the Mech Healer Serum don't try to heal them.
+	
+	But in lieu of reporting a bunch of quirky stuff to a bunch of mod authors (and potentially breaking
+	other things), we'll do it ourselves...
+	-->
+	
+	<!-- RJW Genes (no MayRequire because this is a dependency) -->
+	
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/HediffDef[defName="rjw_genes_aphrodisiac_pheromone"]</xpath>
+		<value>
+			<isBad>false</isBad>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/HediffDef[defName="rjw_genes_disease_carrier_storage"]</xpath>
+		<value>
+			<isBad>false</isBad>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/HediffDef[defName="rjw_genes_evergrowth_sideeffect"]</xpath>
+		<value>
+			<isBad>false</isBad>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/HediffDef[defName="rjw_genes_fertilin_lost"]</xpath>
+		<value>
+			<isBad>false</isBad>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/HediffDef[defName="rjw_genes_succubus_drained"]</xpath>
+		<value>
+			<isBad>false</isBad>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/HediffDef[defName="rjw_genes_fertilin_craving"]</xpath>
+		<value>
+			<isBad>false</isBad>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/HediffDef[defName="rjw_genes_naked_prowess"]</xpath>
+		<value>
+			<isBad>false</isBad>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/HediffDef[defName="rjw_genes_disease_carrier_storage"]</xpath>
+		<value>
+			<isBad>false</isBad>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/HediffDef[defName="LimbicStimulator"]</xpath>
+		<value>
+			<isBad>false</isBad>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/HediffDef[defName="LimbicStimulator"]</xpath>
+		<value>
+			<isBad>false</isBad>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/HediffDef[defName="OvaryAgitator"]</xpath>
+		<value>
+			<isBad>false</isBad>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/HediffDef[defName="LimbicStimulator"]</xpath>
+		<value>
+			<isBad>false</isBad>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/HediffDef[defName="Scrambler"]</xpath>
+		<value>
+			<isBad>false</isBad>
+		</value>
+	</Operation>
+
+	<!-- Insert additional mods here... -->
+	
+</Patch>
