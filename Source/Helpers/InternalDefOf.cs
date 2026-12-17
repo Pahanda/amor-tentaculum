@@ -32,6 +32,8 @@ namespace AmorTentaculum
         public static ThingDef AmorHunterSpitWeapon;
         public static ThingDef TentacleHunter;
 
+        public static JobDef AT_BorerDeepDrilling;
+
         // These are from base RJW, but we need to reference them.
         public static BodyPartGroupDef ChestBPG;
         public static BodyPartGroupDef AnusBPG;
