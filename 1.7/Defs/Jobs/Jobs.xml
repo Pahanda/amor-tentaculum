@@ -1,0 +1,18 @@
+<Defs>
+
+	<JobDef>
+		<defName>AT_BorerDeepDrilling</defName>
+		<driverClass>AmorTentaculum.JobDriver_BorerDeepDrilling</driverClass>
+		<reportString>burrowing and drilling.</reportString>
+		<allowOpportunisticPrefix>true</allowOpportunisticPrefix>
+		<modExtensions>
+			<li Class="AmorTentaculum.DefExtension_BorerDeepDrilling">
+				<skippedResources>
+					<li MayRequire="VanillaExpanded.VChemfuelE">VCHE_Deepchem</li>
+					<li MayRequire="VanillaExpanded.HelixienGas">VHGE_Helixien</li>
+				</skippedResources>
+			</li>
+		</modExtensions>
+	</JobDef>
+
+</Defs>
