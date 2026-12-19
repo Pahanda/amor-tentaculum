@@ -21,16 +21,27 @@ namespace AmorTentaculum
         public static HediffDef TentacleAnus;
         public static HediffDef TentaclePenis;
         public static HediffDef TentacleVagina;
+        public static HediffDef ValkyriePsychicStormDowned;
+        public static HediffDef ValkyriePsychicStormTraitDowned;
+        public static HediffDef AmorConsort;
+        public static HediffDef DefenderEnrage;
+        public static HediffDef ValkyrieEnrage;
 
         public static AbilityDef AbilityTentacleUnbirth;
 
         public static GeneDef HostTentacleNeed;
+
+        public static TraitDef TentacleLover;
 
         public static PawnKindDef TentacleSquirmer;
         public static PawnKindDef TentacleBorer;
 
         public static ThingDef AmorHunterSpitWeapon;
         public static ThingDef TentacleHunter;
+        public static ThingDef TentacleDefender;
+        public static ThingDef TentacleValkyrie;
+
+        public static PawnRelationDef AmorConsortRelation;
 
         // These are from base RJW, but we need to reference them.
         public static BodyPartGroupDef ChestBPG;
@@ -58,8 +69,16 @@ namespace AmorTentaculum
         public static BodyPartDef Jaw;
         public static BodyPartDef Tongue;
         public static BodyPartDef Heart;
+        public static BodyPartDef Brain;
 
         public static WorkGiverDef Mine;
+
+        public static DamageDef Blunt;
+
+        public static TraitDef Masochist;
+
+        public static EffecterDef? NearbyFactionBuffAnimalWarcallVisual =>
+            DefDatabase<EffecterDef>.GetNamedSilentFail("NearbyFactionBuff_AnimalWarcallVisual");
 
     };
 }

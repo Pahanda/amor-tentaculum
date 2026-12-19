@@ -2,6 +2,99 @@
 
 	<!-- Valkyrie & Defender-->
 
+	<HediffDef>
+		<defName>AmorConsort</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<isBad>false</isBad>
+		<initialSeverity>0.001</initialSeverity>
+		<maxSeverity>2</maxSeverity>
+		<comps>
+			<li Class="AmorTentaculum.HediffCompProperties_ConsortLink" />
+		</comps>
+		<stages>
+			<li>
+				<minSeverity>0.001</minSeverity>
+			</li>
+			<li>
+				<minSeverity>1</minSeverity>
+				<statOffsets>
+					<IncomingDamageFactor>-0.1</IncomingDamageFactor>
+					<SexFrequency>0.1</SexFrequency>
+				</statOffsets>
+				<regeneration>200</regeneration>
+				<totalBleedFactor>0.5</totalBleedFactor>
+			</li>
+			<li>
+				<minSeverity>2</minSeverity>
+				<statOffsets>
+					<SexFrequency>0.1</SexFrequency>
+				</statOffsets>
+				<statFactors>
+					<PsychicSensitivity>1.2</PsychicSensitivity>
+				</statFactors>
+				<capMods>
+					<li>
+						<capacity>Moving</capacity>
+						<postFactor>1.2</postFactor>
+					</li>
+					<li>
+						<capacity>Manipulation</capacity>
+						<postFactor>1.1</postFactor>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<HediffDef>
+		<defName>ValkyriePsychicStormDowned</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<isBad>true</isBad>
+		<initialSeverity>1</initialSeverity>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>600</disappearsAfterTicks>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<setMax>0.1</setMax>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<HediffDef>
+		<defName>ValkyriePsychicStormTraitDowned</defName>
+		<hediffClass>HediffWithComps</hediffClass>
+		<isBad>true</isBad>
+		<everCurableByItem>False</everCurableByItem>
+		<initialSeverity>1</initialSeverity>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>60000</disappearsAfterTicks>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<statOffsets>
+					<Vulnerability>2</Vulnerability>
+					<SexFrequency>2</SexFrequency>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<setMax>0.1</setMax>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+	</HediffDef>
+
 	<HediffDef Name="DefenderGuardEffects" Abstract="True">
 		<hediffClass>HediffWithComps</hediffClass>
 		<isBad>false</isBad>
@@ -46,7 +139,7 @@
 		<defName>DefenderPersonalGuard</defName>
 		<comps>
 			<li Class="HediffCompProperties_Disappears">
-				<disappearsAfterTicks>1200</disappearsAfterTicks>
+				<disappearsAfterTicks>2400</disappearsAfterTicks>
 			</li>
 		</comps>
 	</HediffDef>
@@ -58,7 +151,7 @@
 		<isBad>false</isBad>
 		<comps>
 			<li Class="HediffCompProperties_Disappears">
-				<disappearsAfterTicks>1200</disappearsAfterTicks>
+				<disappearsAfterTicks>2400</disappearsAfterTicks>
 			</li>
 		</comps>
 		<stages>
@@ -77,7 +170,7 @@
 		<defName>ValkyriePersonalRally</defName>
 		<comps>
 			<li Class="HediffCompProperties_Disappears">
-				<disappearsAfterTicks>1200</disappearsAfterTicks>
+				<disappearsAfterTicks>2400</disappearsAfterTicks>
 			</li>
 		</comps>
 	</HediffDef>
@@ -89,7 +182,7 @@
 		<isBad>false</isBad>
 		<comps>
 			<li Class="HediffCompProperties_Disappears">
-				<disappearsAfterTicks>1200</disappearsAfterTicks>
+				<disappearsAfterTicks>2400</disappearsAfterTicks>
 			</li>
 		</comps>
 		<stages>

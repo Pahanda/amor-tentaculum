@@ -47,7 +47,7 @@ namespace AmorTentaculum
             Map map = caster.Map
                 ?? throw new InvalidOperationException("The nearby faction buff ability requires the caster to be on a map.");
 
-            caster.health.AddHediff(selfBuff);
+            AddOrRefreshHediff(caster, selfBuff);
 
             if (Props.activationEffecter != null)
             {
@@ -67,6 +67,15 @@ namespace AmorTentaculum
                 if (pawn.Position.DistanceTo(caster.Position) <= Props.radius)
                     pawn.health.AddHediff(friendlyBuff);
             }
+        }
+
+        private static void AddOrRefreshHediff(Pawn pawn, HediffDef hediffDef)
+        {
+            Hediff? existing = pawn.health.hediffSet.GetFirstHediffOfDef(hediffDef);
+            if (existing != null)
+                pawn.health.RemoveHediff(existing);
+
+            pawn.health.AddHediff(hediffDef);
         }
     }
 }

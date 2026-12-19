@@ -79,6 +79,9 @@
 			<li Class="PreceptComp_SituationalThought">
 				<thought>TentacleTrophyPleasureThought_Accepted</thought>
 			</li>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>AmorConsortThought_Accepted</thought>
+			</li>
 		</comps>
 	</PreceptDef>
 
@@ -97,6 +100,9 @@
 			</li>
 			<li Class="PreceptComp_SituationalThought">
 				<thought>TentacleTrophyPleasureThought_Despised</thought>
+			</li>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>AmorConsortThought_Despised</thought>
 			</li>
 		</comps>
 	</PreceptDef>

@@ -22,6 +22,8 @@
     </lifeStages>
     <abilities>
       <li>DefenderGuard</li>
+      <li>DefenderChooseConsort</li>
+      <li>DefenderStomp</li>
     </abilities>
   </PawnKindDef>
 </Defs>

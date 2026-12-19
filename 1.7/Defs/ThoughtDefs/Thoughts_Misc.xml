@@ -1,5 +1,18 @@
 <Defs>
 
+	<ThoughtDef>
+		<defName>ValkyriePsychicStormTraitMood</defName>
+		<workerClass>ThoughtWorker_Hediff</workerClass>
+		<hediff>ValkyriePsychicStormTraitDowned</hediff>
+		<stackLimit>1</stackLimit>
+		<validWhileDespawned>true</validWhileDespawned>
+		<stages>
+			<li>
+				<baseMoodEffect>100</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+
 	<!-- Seduction penalty mood thought -->
 
 	<ThoughtDef>

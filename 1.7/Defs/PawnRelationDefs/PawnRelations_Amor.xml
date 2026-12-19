@@ -1,0 +1,11 @@
+<Defs>
+	<PawnRelationDef>
+		<defName>AmorConsortRelation</defName>
+		<label>consort</label>
+		<labelFemale>consort</labelFemale>
+		<importance>195</importance>
+		<opinionOffset>0</opinionOffset>
+		<implied>false</implied>
+		<reflexive>true</reflexive>
+	</PawnRelationDef>
+</Defs>
