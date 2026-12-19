@@ -8,6 +8,7 @@ namespace AmorTentaculum
     // more functionality (including the ability to pick resource types, etc.).
     public class JobGiver_BorerDeepDrilling : ThinkNode_JobGiver
     {
+
         public override float GetPriority(Pawn pawn)
         {
             return 5.9f;
@@ -21,6 +22,10 @@ namespace AmorTentaculum
             // Or if the Borer is otherwise incapacitated.
             if (!pawn.health.capacities.CapableOf(PawnCapacityDefOf.Manipulation))
                 return null;
+            // Or if the Borer is not supposed to be drilling.
+            Comp_BorerResourceSelection comp = pawn.GetComp<Comp_BorerResourceSelection>();
+            if (comp.targetResource == "disabled")
+                return null;
 
             return DoDrillingJob(pawn);
         }
@@ -29,11 +34,21 @@ namespace AmorTentaculum
         {
             JobDef drillJob = InternalDefOf.AT_BorerDeepDrilling;
             Job result = null;
-            if (pawn.Map.deepResourceGrid.ThingDefAt(pawn.Position) != null && !drillJob.GetModExtension<DefExtension_BorerDeepDrilling>().skippedResources.Contains(pawn.Map.deepResourceGrid.ThingDefAt(pawn.Position)))
+            Comp_BorerResourceSelection comp = pawn.GetComp<Comp_BorerResourceSelection>();
+            ThingDef targetResource = ThingDef.Named(comp.targetResource);
+
+            if (pawn.Map.deepResourceGrid.ThingDefAt(pawn.Position) != null &&
+                (comp.targetResource == "random" || pawn.Map.deepResourceGrid.ThingDefAt(pawn.Position) == targetResource) &&
+                !drillJob.GetModExtension<DefExtension_BorerDeepDrilling>().skippedResources.Contains(pawn.Map.deepResourceGrid.ThingDefAt(pawn.Position)))
             {
                 return JobMaker.MakeJob(drillJob, pawn.Position);
             }
-            IEnumerable<IntVec3> source = pawn.Map.AllCells.Where((IntVec3 x) => pawn.CanReach(x, PathEndMode.OnCell, Danger.Deadly) && pawn.Map.deepResourceGrid.ThingDefAt(x) != null && !pawn.Map.deepResourceGrid.ThingDefAt(x).destroyOnDrop && x.InAllowedArea(pawn) && !drillJob.GetModExtension<DefExtension_BorerDeepDrilling>().skippedResources.Contains(pawn.Map.deepResourceGrid.ThingDefAt(x)));
+            IEnumerable<IntVec3> source = pawn.Map.AllCells.Where((IntVec3 x) => pawn.CanReach(x, PathEndMode.OnCell, Danger.Deadly) &&
+                pawn.Map.deepResourceGrid.ThingDefAt(x) != null &&
+                (comp.targetResource == "random" || pawn.Map.deepResourceGrid.ThingDefAt(x) == targetResource) &&
+                !pawn.Map.deepResourceGrid.ThingDefAt(x).destroyOnDrop &&
+                x.InAllowedArea(pawn) && 
+                !drillJob.GetModExtension<DefExtension_BorerDeepDrilling>().skippedResources.Contains(pawn.Map.deepResourceGrid.ThingDefAt(x)));
             if (source.Any())
             {
                 result = JobMaker.MakeJob(drillJob, GenCollection.MinBy(source, (IntVec3 c) => c.DistanceTo(pawn.Position)));

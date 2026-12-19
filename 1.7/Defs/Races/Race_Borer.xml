@@ -16,6 +16,7 @@
         <gender>Male</gender>
       </li>
 			<li Class="VEF.AnimalBehaviours.CompProperties_Draftable" />
+			<li Class="AmorTentaculum.CompProperties_BorerResourceSelection" />
     </comps>
     <uiIconScale>1.1</uiIconScale>
     <tools>
