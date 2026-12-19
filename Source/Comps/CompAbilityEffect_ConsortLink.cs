@@ -111,7 +111,7 @@ namespace AmorTentaculum
             HediffComp_ConsortLink? secondLink = secondHediff.TryGetComp<HediffComp_ConsortLink>();
             if (firstLink == null || secondLink == null)
             {
-                Log.Error($"Could not create mutual consort link between {first.LabelShort} and {second.LabelShort}: {consortDef.defName} is missing {nameof(HediffComp_ConsortLink)}.");
+                LogHelper.DebugLogMessage($"Could not create mutual consort link between {first.LabelShort} and {second.LabelShort}: {consortDef.defName} is missing {nameof(HediffComp_ConsortLink)}.", LogHelper.LogLevel.Error);
                 first.health.RemoveHediff(firstHediff);
                 second.health.RemoveHediff(secondHediff);
                 return false;
@@ -189,7 +189,7 @@ namespace AmorTentaculum
             }
 
             if (!ConsortLinkUtility.TryLink(caster, targetPawn))
-                Log.Error($"Failed to link {caster.LabelShort} to consort {targetPawn.LabelShort}.");
+                LogHelper.DebugLogMessage($"Failed to link {caster.LabelShort} to consort {targetPawn.LabelShort}.", LogHelper.LogLevel.Error);
         }
 
         private bool CanStartLink(Pawn caster)

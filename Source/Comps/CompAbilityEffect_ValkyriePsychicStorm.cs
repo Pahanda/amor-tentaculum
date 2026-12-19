@@ -153,7 +153,7 @@ namespace AmorTentaculum
             float sensitivity = target.GetStatValue(StatDefOf.PsychicSensitivity);
             if (float.IsNaN(sensitivity))
             {
-                Log.Error($"Psychic Storm could not resolve {target.LabelShort}: PsychicSensitivity was NaN.");
+                LogHelper.DebugLogMessage($"Psychic Storm could not resolve {target.LabelShort}: PsychicSensitivity was NaN.", LogHelper.LogLevel.Error);
                 return;
             }
             // OUTCOME CALCULATION
