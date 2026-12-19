@@ -43,6 +43,8 @@ namespace AmorTentaculum
 
         public static PawnRelationDef AmorConsortRelation;
 
+        public static JobDef AT_BorerDeepDrilling;
+
         // These are from base RJW, but we need to reference them.
         public static BodyPartGroupDef ChestBPG;
         public static BodyPartGroupDef AnusBPG;

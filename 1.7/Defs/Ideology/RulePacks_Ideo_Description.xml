@@ -9,7 +9,7 @@
 		</segments>
 		<rules>
 			<include>
-				<li>IdeoDescriptionGlobal</li>
+				<li MayRequire="Ludeon.RimWorld.Ideology">IdeoDescriptionGlobal</li>
 			</include>
 			<rulesStrings>
 

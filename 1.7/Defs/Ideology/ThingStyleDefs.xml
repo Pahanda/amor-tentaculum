@@ -27,7 +27,7 @@
     </graphicData>
   </ThingStyleDef>
   
-  <ThingStyleDef ParentName="IdeoColumnStyleBase">
+  <ThingStyleDef ParentName="IdeoColumnStyleBase" MayRequire="Ludeon.RimWorld.Ideology">
     <defName>Tent_Column</defName>
     <graphicData>
 		<texPath>Ideo/Sculp/TentaclePillar</texPath>
@@ -54,7 +54,7 @@
     </graphicData>
   </ThingStyleDef>
 
-	<ThingStyleDef ParentName="IdeoTableStyleBase">
+<ThingStyleDef ParentName="IdeoTableStyleBase" MayRequire="Ludeon.RimWorld.Ideology">
         <defName>Tent_Table1x2c</defName>
         <graphicData>
             <texPath>Ideo/Table/Tent_Table1x2</texPath>

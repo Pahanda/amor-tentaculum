@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-  <MemeDef>
+  <MemeDef MayRequire="Ludeon.RimWorld.Ideology">
     <defName>Structure_Tent</defName>
     <label>tentacle</label>
     <description>The amor tentacles love us, they are divine beings to whom we must surrender or bodies to their holy ecstasy.</description>
@@ -12,7 +12,10 @@
     <symbolPackOverride>true</symbolPackOverride>
     <worshipRoomLabel>incubation chamber</worshipRoomLabel>
 	<randomizationSelectionWeightFactor>2</randomizationSelectionWeightFactor>
-    <requireAnyRitualSeat><li>KneelPillow</li><li>KneelSheet</li></requireAnyRitualSeat>
+    <requireAnyRitualSeat>
+<li>KneelPillow</li>
+<li>KneelSheet</li>
+</requireAnyRitualSeat>
     <generalRules>
       <rulesStrings>
 	    <li>r_ideoName(p=99)->[globalAdjective] [packIdeoName]</li>

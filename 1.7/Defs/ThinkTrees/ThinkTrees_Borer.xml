@@ -17,6 +17,12 @@
 								<li Class="AmorTentaculum.JobGiver_BorerMining" />
 							</subNodes>
 						</li>
+						<li Class="ThinkNode_Tagger">
+							<tagToGive>TrainedAnimalBehavior</tagToGive>
+							<subNodes>
+								<li Class="AmorTentaculum.JobGiver_BorerDeepDrilling" />
+							</subNodes>
+						</li>
 					</subNodes>
 				</li>
 			</subNodes>
