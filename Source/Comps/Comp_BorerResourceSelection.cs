@@ -25,7 +25,6 @@ namespace AmorTentaculum
         public new CompProperties_BorerResourceSelection Props => props as CompProperties_BorerResourceSelection;
         public List<ThingDef> validDeepResources = null;
         public string targetResource = null;
-        private ThingDef TargetResource => DefDatabase<ThingDef>.GetNamed(targetResource);
         public Command_Action command = null;
 
         public override void PostSpawnSetup(bool respawningAfterLoad)
@@ -107,8 +106,8 @@ namespace AmorTentaculum
             }
             else
             {
-                var def = TargetResource;
-                command.defaultLabel = $"{"CommandSelectBorerMiningResource".Translate()}: {def.LabelCap}";
+                var def = DefDatabase<ThingDef>.GetNamed(targetResource);
+        command.defaultLabel = $"{"CommandSelectBorerMiningResource".Translate()}: {def.LabelCap}";
                 command.icon = def.uiIcon;
                 command.iconAngle = def.uiIconAngle;
                 command.iconOffset = def.uiIconOffset;
