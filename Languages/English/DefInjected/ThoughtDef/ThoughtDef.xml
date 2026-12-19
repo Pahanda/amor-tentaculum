@@ -2,6 +2,9 @@
 
 	<!-- Host ability thoughts -->
 
+	<ValkyriePsychicStormTraitMood.stages.0.label>psychic unending orgasm</ValkyriePsychicStormTraitMood.stages.0.label>
+	<ValkyriePsychicStormTraitMood.stages.0.description>AAAaaaa-ooo-oooOHMMMMMMMMMMM!?? Eeeaaaaahhhh... AAAAAAAAAAAAAOOOOH!??</ValkyriePsychicStormTraitMood.stages.0.description>
+
 	<CourtesanSeductionThought.stages.0.label>strange hangover</CourtesanSeductionThought.stages.0.label>
 	<CourtesanSeductionThought.stages.0.description>Where am I? And why do i feel like someone ran a train over my insides...</CourtesanSeductionThought.stages.0.description>
 	<!--
@@ -154,7 +157,7 @@
 
 	<!-- Stinger -->
 	<StingerThrallMood.stages.0.label>Brain Fuck</StingerThrallMood.stages.0.label>
-	<StingerThrallMood.stages.0.description>AAAaaaa-ooo-oooOHMMMMMMMMMMM!?? Eeeaaaaahhhh... AAAAAAAAAAAAAOOOOH!??'</StingerThrallMood.stages.0.description>
+	<StingerThrallMood.stages.0.description>AAAaaaa-ooo-oooOHMMMMMMMMMMM!?? Eeeaaaaahhhh... AAAAAAAAAAAAAOOOOH!??</StingerThrallMood.stages.0.description>
 
 	<!-- Queen thoughts -->
 
@@ -182,5 +185,23 @@
 	<TentacleTrophyPleasureThought_Accepted.stages.0.description>Getting loved without rest by the Amor... I'm kind of jealous.</TentacleTrophyPleasureThought_Accepted.stages.0.description>
 	<TentacleTrophyPleasureThought_Despised.stages.0.label>repulsed by the tentacle trophy</TentacleTrophyPleasureThought_Despised.stages.0.label>
 	<TentacleTrophyPleasureThought_Despised.stages.0.description>What the fuck is this?! that's a human being?! Oh God, this is so wrong...</TentacleTrophyPleasureThought_Despised.stages.0.description>
+
+	<!-- Consort thoughts -->
+	<AmorConsortThought.stages.1.label>Defender's consort</AmorConsortThought.stages.1.label>
+	<AmorConsortThought.stages.1.description>The Defender has chosen me as their consort... I'm not sure how I feel about it. the free bodyguard is nice, but I'm not super into how he touches me.</AmorConsortThought.stages.1.description>
+	<AmorConsortThought.stages.2.label>Valkyrie's consort</AmorConsortThought.stages.2.label>
+	<AmorConsortThought.stages.2.description>The Valkyrie has chosen me as their consort... I'm not sure how I feel about it. I'm always with these buterflies in my stomach and in high spirits, but she's kind of clingy.</AmorConsortThought.stages.2.description>
+	<AmorConsortThoughtLiked.stages.1.label>cherished Defender's consort</AmorConsortThoughtLiked.stages.1.label>
+	<AmorConsortThoughtLiked.stages.1.description>I'm so lucky to have been chosen as the Defender's mate! Every day he hugs me and rams those huge tentacles into me until I pass out. he makes me feel so safe in his arms...</AmorConsortThoughtLiked.stages.1.description>
+	<AmorConsortThoughtLiked.stages.2.label>cherished Valkyrie's consort</AmorConsortThoughtLiked.stages.2.label>
+	<AmorConsortThoughtLiked.stages.2.description>I'm so lucky to have been chosen as the Valkyrie's mate! I can barely keep my hand's off her. I feel her presence in my mind every second protecting me and caressing me..</AmorConsortThoughtLiked.stages.2.description>
+	<AmorConsortThought_Accepted.stages.1.label>accepted Defender's consort</AmorConsortThought_Accepted.stages.1.label>
+	<AmorConsortThought_Accepted.stages.1.description>I'm the Defender's consort; what an honor! and I feel so protected (and loved) by him. </AmorConsortThought_Accepted.stages.1.description>
+	<AmorConsortThought_Accepted.stages.2.label>accepted Valkyrie's consort</AmorConsortThought_Accepted.stages.2.label>
+	<AmorConsortThought_Accepted.stages.2.description>I'm the Valkyrie's consort; what an honor! and I feel so protected (and loved) by her. </AmorConsortThought_Accepted.stages.2.description>
+	<AmorConsortThought_Despised.stages.1.label>despised Defender's consort</AmorConsortThought_Despised.stages.1.label>
+	<AmorConsortThought_Despised.stages.1.description>This fucking monster has chosen me as their 'consort'...? no, this is not happening. get away from m- aaaahhh!?</AmorConsortThought_Despised.stages.1.description>
+	<AmorConsortThought_Despised.stages.2.label>despised Valkyrie's consort</AmorConsortThought_Despised.stages.2.label>
+	<AmorConsortThought_Despised.stages.2.description>This fucking monster has chosen me as their 'consort'...? no, this is not happening. get out of my he- aaaahhh!?</AmorConsortThought_Despised.stages.2.description>
 
 </languageData>

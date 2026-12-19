@@ -55,6 +55,42 @@
 	</HistoryEventDef>
 
 	<!-- Precept Tentacles-->
+	<PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
+		<defName>AmorTentaculum_Accepted</defName>
+		<issue>AmorTentaculum</issue>
+		<label>Accepted</label>
+		<description>Only fools would despise the creatures of Amor Tentaculum; they are useful to the colony in... many ways</description>
+		<impact>Medium</impact>
+		<displayOrderInIssue>10</displayOrderInIssue>
+		<displayOrderInImpact>100</displayOrderInImpact>
+		<associatedMemes>
+			<li>AmorTentaculumSupremacy</li>
+		</associatedMemes>
+		<requiredMemes>
+			<li>AmorTentaculumSupremacy</li>
+		</requiredMemes>
+		<comps>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>grabberAThought_Accepted</thought>
+			</li>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>grabberMThought_Accepted</thought>
+			</li>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>grabberPThought_Accepted</thought>
+			</li>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>grabberVThought_Accepted</thought>
+			</li>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>TentacleTrophyPleasureThought_Accepted</thought>
+			</li>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>AmorConsortThought_Accepted</thought>
+			</li>
+		</comps>
+	</PreceptDef>
+
 
 	<PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
 		<defName>AmorTentaculum_Despised</defName>
@@ -73,6 +109,9 @@
 			<li Class="PreceptComp_SituationalThought">
 				<thought>TentacleTrophyPleasureThought_Despised</thought>
 			</li>
+			<li Class="PreceptComp_SituationalThought">
+				<thought>AmorConsortThought_Despised</thought>
+			</li>
 		</comps>
 	</PreceptDef>
 
@@ -88,36 +127,6 @@
 			</li>
 		</stages>
 	</ThoughtDef>
-
-	<PreceptDef MayRequire="Ludeon.RimWorld.Ideology">
-		<defName>AmorTentaculum_Accepted</defName>
-		<issue>AmorTentaculum</issue>
-		<label>Accepted</label>
-		<description>Only fools would despise the Amor Tentaculum; they are useful to the colony in... many ways</description>
-		<impact>Medium</impact>
-		<displayOrderInIssue>10</displayOrderInIssue>
-		<displayOrderInImpact>100</displayOrderInImpact>
-		<associatedMemes>
-			<li>AmorTentaculumSupremacy</li>
-		</associatedMemes>
-		<comps>
-			<li Class="PreceptComp_SituationalThought">
-				<thought>grabberAThought_Accepted</thought>
-			</li>
-			<li Class="PreceptComp_SituationalThought">
-				<thought>grabberMThought_Accepted</thought>
-			</li>
-			<li Class="PreceptComp_SituationalThought">
-				<thought>grabberPThought_Accepted</thought>
-			</li>
-			<li Class="PreceptComp_SituationalThought">
-				<thought>grabberVThought_Accepted</thought>
-			</li>
-			<li Class="PreceptComp_SituationalThought">
-				<thought>TentacleTrophyPleasureThought_Accepted</thought>
-			</li>
-		</comps>
-	</PreceptDef>
 
 	<!-- Precept Host Presence-->
 

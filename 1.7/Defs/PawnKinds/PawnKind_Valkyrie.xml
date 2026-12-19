@@ -22,6 +22,8 @@
     </lifeStages>
     <abilities>
       <li>ValkyrieRally</li>
+      <li>ValkyrieChooseConsort</li>
+      <li>ValkyriePsychicStorm</li>
     </abilities>
   </PawnKindDef>
 </Defs>

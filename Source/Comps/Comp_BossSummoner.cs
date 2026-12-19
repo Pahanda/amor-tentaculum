@@ -152,6 +152,15 @@ namespace AmorTentaculum
                 }
             }
 
+            List<Pawn> valkyries = bossSquad
+                .Where(pawn => pawn.def.defName == "TentacleValkyrie")
+                .ToList();
+            List<Pawn> defenders = bossSquad
+                .Where(pawn => pawn.def.defName == "TentacleDefender")
+                .ToList();
+            for (int i = 0; i < Math.Min(valkyries.Count, defenders.Count); i++)
+                ConsortLinkUtility.TryLink(valkyries[i], defenders[i]);
+
             LordJob lordJob = new LordJob_AssaultColony(tentacleFaction);
             LordMaker.MakeNewLord(tentacleFaction, lordJob, map, bossSquad);
 

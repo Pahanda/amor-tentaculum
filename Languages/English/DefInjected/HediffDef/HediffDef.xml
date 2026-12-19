@@ -8,14 +8,26 @@
 	<DefenderPersonalGuard.description>The Defender is reducing incoming damage and increasing regeneration.</DefenderPersonalGuard.description>
 	<DefenderAllyGuard.label>defender's protection</DefenderAllyGuard.label>
 	<DefenderAllyGuard.description>Nearby allied pawns take less incoming damage and increase their regeneration while protected by a Defender.</DefenderAllyGuard.description>
+	<AmorConsort.label>consort bond</AmorConsort.label>
+	<AmorConsort.description>This pawn is linked to an Amor twin as their consort and mate.</AmorConsort.description>
+	<AmorConsort.stages.0.label>consort bond</AmorConsort.stages.0.label>
+	<AmorConsort.stages.0.description>This pawn is linked to their consort.</AmorConsort.stages.0.description>
+	<AmorConsort.stages.1.label>Defender's consort bond</AmorConsort.stages.1.label>
+	<AmorConsort.stages.1.description>This bond grants a Defender and their consort protection and regeneration, while increasing their sex drive.</AmorConsort.stages.1.description>
+	<AmorConsort.stages.2.label>Valkyrie's consort bond</AmorConsort.stages.2.label>
+	<AmorConsort.stages.2.description>This bond grants a Valkyrie and their consort increased movement speed, manipulation, psychic sensitivity, and sex drive.</AmorConsort.stages.2.description>
+	<ValkyriePsychicStormDowned.label>psychic orgasm</ValkyriePsychicStormDowned.label>
+	<ValkyriePsychicStormDowned.description>A wave of psychic force has temporarily overwhelmed this pawn, forcing it to experience a psychic orgasm.</ValkyriePsychicStormDowned.description>
+	<ValkyriePsychicStormTraitDowned.label>orgasmic psychic awakening</ValkyriePsychicStormTraitDowned.label>
+	<ValkyriePsychicStormTraitDowned.description>A psychic attack has awakened something deviant and lewd inside this pawn. Their vulnerability and sex drive are greatly increased as they experience the aftermath.</ValkyriePsychicStormTraitDowned.description>
 	<ValkyriePersonalRally.label>valkyrie's charge</ValkyriePersonalRally.label>
 	<ValkyriePersonalRally.description>The Valkyrie gains increased movement speed, manipulation, and psychic sensitivity.</ValkyriePersonalRally.description>
 	<ValkyrieAllyRally.label>valkyrie's inspiration</ValkyrieAllyRally.label>
 	<ValkyrieAllyRally.description>Nearby allied pawns gain increased movement speed, manipulation, and psychic sensitivity.</ValkyrieAllyRally.description>
 	<DefenderEnrage.label>defender's enrage</DefenderEnrage.label>
-	<DefenderEnrage.description>After a nearby Valkyrie's death, this Defender rages, imitating the Valkyrie's charge for a short time.</DefenderEnrage.description>
+	<DefenderEnrage.description>After their consort dies, this Defender rages, gaining the Valkyrie's might for a short time.</DefenderEnrage.description>
 	<ValkyrieEnrage.label>valkyrie's enrage</ValkyrieEnrage.label>
-	<ValkyrieEnrage.description>After a nearby Defender's death, this Valkyrie rages, imitating the Defender's bulwark for a short time.</ValkyrieEnrage.description>
+	<ValkyrieEnrage.description>After their consort dies, this Valkyrie rages, gaining the Defender's might for a short time.</ValkyrieEnrage.description>
 	<SquirmerAssistanceActive.label>squirmer assistance</SquirmerAssistanceActive.label>
 	<SquirmerAssistanceActive.description>The Servant is overextending its internal Squirmers as extra hands, increasing work speed while consuming its stored tentacles.</SquirmerAssistanceActive.description>
 	<RogueInvisibilityActive.label>psychic invisibility</RogueInvisibilityActive.label>

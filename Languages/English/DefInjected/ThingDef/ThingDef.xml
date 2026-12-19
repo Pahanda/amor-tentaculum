@@ -110,9 +110,9 @@
 	<TentacleAbductor.label>Amor Abductor</TentacleAbductor.label>
 	<TentacleAbductor.description>A non-combat mass of tentacles, designed to target downed enemies and transport them to the hive as prisoners. Can perform general hauling tasks as well.</TentacleAbductor.description>
 	<TentacleDefender.label>Amor Defender</TentacleDefender.label>
-	<TentacleDefender.description>A combat-focused, male humanoid tentacle, designed to protect the hive from external threats with powerful melee attacks and the ability to absorb high amounts of damage.</TentacleDefender.description>
+	<TentacleDefender.description>A combat-focused, male humanoid tentacle, designed to protect the hive from external threats with powerful melee attacks and the ability to absorb high amounts of damage while protecting allies. It carves to link itself to a partner to which they resonate and buff, which is usually an Amor Valkyrie; beware of it's rage when its partner dies. if created under your colony however, a pawn may become a suitable mate.</TentacleDefender.description>
 	<TentacleValkyrie.label>Amor Valkyrie</TentacleValkyrie.label>
-	<TentacleValkyrie.description>A combat-focused, female humanoid tentacle, intended as a vanguard striker for the hive. Has powerful attacks, some psychic abilities, and can spawn minion tentacles to swarm enemies. When constructed for your own colony, will emit one of several psychic auras that will buff nearby friendly pawns or debuff nearby hostiles.</TentacleValkyrie.description>
+	<TentacleValkyrie.description>A combat-focused, female humanoid tentacle, intended as a vanguard striker for the hive. Has powerful psychic attacks and an Aura buff. It carves to link itself to a partner to which they resonate and buff, which is usually an Amor Defender; beware of it's rage when its partner dies. if created under your colony however, a pawn may become a suitable mate.</TentacleValkyrie.description>
 	<TentacleBrewer.label>Amor Brewer</TentacleBrewer.label>
 	<TentacleBrewer.description>A mass of tentacles that produces drugs and chemicals regularly. Will attack with tox gas and cum sprays.When constructed for your own colony, can be switched between several products to brew</TentacleBrewer.description>
 	<TentacleStriker.label>Amor Striker</TentacleStriker.label>

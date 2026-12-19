@@ -18,51 +18,39 @@ internal static class AmorTentaculumEnragePatcher
 [HarmonyPatch(typeof(TaleUtility), "Notify_PawnDied")]
 internal static class AmorTentaculumEnrageOnDeathPatch
 {
-    private const float EnrageRadius = 40f;
-
     [HarmonyPostfix]
     private static void Postfix(Pawn victim)
     {
-        if (victim?.Map == null || victim.Faction == null)
+        if (victim?.health == null)
             return;
 
-        string survivorRace;
-        string enrageHediff;
-        switch (victim.def.defName)
+        Pawn? consort = ConsortLinkUtility.GetConsort(victim);
+        if (consort != null &&
+            !consort.Dead &&
+            !consort.Destroyed &&
+            consort.health != null)
         {
-            case "TentacleDefender":
-                survivorRace = "TentacleValkyrie";
-                enrageHediff = "ValkyrieEnrage";
-                break;
-            case "TentacleValkyrie":
-                survivorRace = "TentacleDefender";
-                enrageHediff = "DefenderEnrage";
-                break;
-            default:
-                return;
-        }
+            Pawn enrageSource = IsAmorTwin(consort) ? consort : victim;
+            HediffDef? enrageDef = enrageSource.def == InternalDefOf.TentacleDefender
+                ? InternalDefOf.DefenderEnrage
+                : enrageSource.def == InternalDefOf.TentacleValkyrie
+                    ? InternalDefOf.ValkyrieEnrage
+                    : null;
 
-        HediffDef? enrageDef = DefDatabase<HediffDef>.GetNamedSilentFail(enrageHediff);
-        if (enrageDef == null)
-        {
-            Log.Error($"Amor Tentaculum enrage hediff '{enrageHediff}' is missing.");
-            return;
-        }
-
-        foreach (Pawn pawn in victim.Map.mapPawns.AllPawnsSpawned)
-        {
-            if (pawn == victim || pawn.Dead || pawn.health == null ||
-                pawn.def.defName != survivorRace || pawn.Faction != victim.Faction ||
-                pawn.Position.DistanceTo(victim.Position) > EnrageRadius)
+            if (enrageDef != null)
             {
-                continue;
+                Hediff? existing = consort.health.hediffSet.GetFirstHediffOfDef(enrageDef);
+                if (existing != null)
+                    consort.health.RemoveHediff(existing);
+
+                consort.health.AddHediff(enrageDef);
             }
-
-            Hediff? existing = pawn.health.hediffSet.GetFirstHediffOfDef(enrageDef);
-            if (existing != null)
-                pawn.health.RemoveHediff(existing);
-
-            pawn.health.AddHediff(enrageDef);
         }
+
+        ConsortLinkUtility.RemoveLink(victim);
     }
+
+    private static bool IsAmorTwin(Pawn pawn) =>
+        pawn.def == InternalDefOf.TentacleDefender ||
+        pawn.def == InternalDefOf.TentacleValkyrie;
 }
