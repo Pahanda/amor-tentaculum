@@ -71,8 +71,8 @@
 	<AbilityLarvaEvolveHunter.label>evolve into hunter</AbilityLarvaEvolveHunter.label>
 	<AbilityLarvaEvolveHunter.description>Evolve the Larva into an Amor Hunter, which can shower enemies with chemical secretions.</AbilityLarvaEvolveHunter.description>
 
-	<BorerSiegeStrike.label>siege strike</BorerSiegeStrike.label>
-	<BorerSiegeStrike.description>Launch a high-damage projectile, intended for breaching walls. Will also do horrible damage to other things struck. Has a half hour cooldown, while the Borer regenerates the explosive chemicals.</BorerSiegeStrike.description>
+	<BorerStrike.label>siege strike</BorerStrike.label>
+	<BorerStrike.description>Utilize volatile secretions and extreme friction to obliterate a small area. Highly effective against structures.</BorerStrike.description>
 	
 	<!-- Striker and Stinger abilities -->
 	<GrabberLeap.description>Leap onto a target and attempt to attach to its eligible, unoccupied body part with the highest grab-success chance; target will be relentlessly fucked if successful, with a chance to strip relevant apparel. Success chance and strip chance depends on the target's armor and it's vacuum resistance.</GrabberLeap.description>

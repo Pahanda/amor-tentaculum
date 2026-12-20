@@ -5,8 +5,14 @@
     <defName>TentacleDefender</defName>
     <tradeability>None</tradeability>
     <statBases>
-      <MoveSpeed>2.5</MoveSpeed>
+      <MoveSpeed>3.2</MoveSpeed>
       <MarketValue>1200</MarketValue>
+      <PsychicSensitivity>1.2</PsychicSensitivity>
+      <ToxicResistance>0.5</ToxicResistance>
+      <ArmorRating_Blunt>0.55</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.4</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.45</ArmorRating_Heat>
+      <Flammability>0.25</Flammability>
       <ComfyTemperatureMin>0</ComfyTemperatureMin>
       <ComfyTemperatureMax>90</ComfyTemperatureMax>
       <Wildness>0.8</Wildness>
@@ -40,13 +46,14 @@
     <race>
       <body>DefenderBody</body>
       <predator>true</predator>
-      <maxPreyBodySize>3</maxPreyBodySize>
-      <baseBodySize>3.2</baseBodySize>
-      <baseHungerRate>0.8</baseHungerRate>
-      <baseHealthScale>4</baseHealthScale>
+      <maxPreyBodySize>2.5</maxPreyBodySize>
+      <baseBodySize>1.5</baseBodySize>
+      <baseHungerRate>1</baseHungerRate>
+      <baseHealthScale>3.5</baseHealthScale>
       <foodType>CarnivoreAnimal</foodType>
       <leatherDef>TentacleLeather</leatherDef>
       <useMeatFrom>TentacleBroodMother</useMeatFrom>
+      <canReleaseToWild>false</canReleaseToWild>
       <trainability>Advanced</trainability>
       <manhunterOnTameFailChance>0.25</manhunterOnTameFailChance>
       <manhunterOnDamageChance>0.8</manhunterOnDamageChance>

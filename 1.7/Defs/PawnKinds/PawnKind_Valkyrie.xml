@@ -12,11 +12,13 @@
       <li>
         <bodyGraphicData>
           <texPath>Things/Pawns/Valkyrie/Valkyrie</texPath>
-          <drawSize>3.2</drawSize>
+          <drawSize>2.2</drawSize>
+          <drawOffset>(0, 0, 0.4)</drawOffset>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
           <texPath>Things/Pawn/Animal/Cobra/Dessicated_Cobra</texPath>
-          <drawSize>3.2</drawSize>
+          <drawSize>2.2</drawSize>
+          <drawOffset>(0, 0, 0.4)</drawOffset>
         </dessicatedBodyGraphicData>
       </li>
     </lifeStages>

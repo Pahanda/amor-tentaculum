@@ -14,15 +14,14 @@
 				<baseSeverityPerDay>0.01</baseSeverityPerDay>
 			</li>
 			<li Class="AmorTentaculum.HediffCompProperties_SelfRegeneration">
-				<passiveRegenInterval>20000~40000</passiveRegenInterval> <!-- 8 to 16 hours -->
+				<passiveRegenInterval>15000</passiveRegenInterval> <!-- 6 hours -->
 				<passiveRegenPower>0.1</passiveRegenPower>
-				<genitalsRegenInterval>20000~40000</genitalsRegenInterval> <!-- 8 to 16 hours -->
-				<genitalsRegenPower>0.2</genitalsRegenPower>
-				<limbRegenInterval>30000~60000</limbRegenInterval> <!-- 12 to 24 hours -->
-				<limbRegenPower>0.2</limbRegenPower>
-				<organRegenInterval>30000~60000</organRegenInterval> <!-- 12 to 24 hours -->
-				<organRegenPower>0.2</organRegenPower>
-				<permanentRegenInterval>900000~1800000</permanentRegenInterval> <!-- 15 to 30 days -->
+				<genitalsRegenInterval>30000</genitalsRegenInterval> <!-- 12 hours -->
+				<genitalsRegenPower>0.5</genitalsRegenPower>
+				<limbRegenInterval>180000</limbRegenInterval> <!-- 3 days -->
+				<limbRegenPower>0.5</limbRegenPower>
+				<organRegenInterval>420000</organRegenInterval> <!-- 7 days -->
+				<organRegenPower>1</organRegenPower>
 				
 				<anusRestoredHediffSet>
 					<li>
@@ -167,15 +166,12 @@
 				</skillChanges>
      	</li>
 			<li Class="AmorTentaculum.HediffCompProperties_SelfRegeneration">
-				<passiveRegenInterval>40000~60000</passiveRegenInterval> <!-- 16 to 24 hours -->
+				<passiveRegenInterval>30000</passiveRegenInterval> <!-- 12 hours -->
 				<passiveRegenPower>0.1</passiveRegenPower>
-				<genitalsRegenInterval>20000~40000</genitalsRegenInterval> <!-- 8 to 16 hours -->
-				<genitalsRegenPower>0.2</genitalsRegenPower>
-				<limbRegenInterval>30000~60000</limbRegenInterval> <!-- 12 to 24 hours -->
-				<limbRegenPower>0.1</limbRegenPower>
-				<organRegenInterval>30000~60000</organRegenInterval> <!-- 12 to 24 hours -->
-				<organRegenPower>0.1</organRegenPower>
-				<permanentRegenInterval>1800000~3600000</permanentRegenInterval> <!-- 30 to 60 days -->
+				<genitalsRegenInterval>30000</genitalsRegenInterval> <!-- 12hours -->
+				<genitalsRegenPower>0.5</genitalsRegenPower>
+				<organRegenInterval>1200000</organRegenInterval> <!-- 20 days -->
+				<organRegenPower>1</organRegenPower>
 				
 				<anusRestoredHediffSet>
 					<li>
@@ -300,20 +296,12 @@
 				</skillChanges>
      	</li>
 			<li Class="AmorTentaculum.HediffCompProperties_SelfRegeneration">
-				<passiveRegenInterval>40000~60000</passiveRegenInterval>
-				<!-- 16 to 24 hours -->
+				<passiveRegenInterval>40000</passiveRegenInterval><!-- 16 hours -->
 				<passiveRegenPower>0.1</passiveRegenPower>
-				<genitalsRegenInterval>20000~40000</genitalsRegenInterval>
-				<!-- 8 to 16 hours -->
-				<genitalsRegenPower>0.2</genitalsRegenPower>
-				<limbRegenInterval>30000~60000</limbRegenInterval>
-				<!-- 12 to 24 hours -->
-				<limbRegenPower>0.1</limbRegenPower>
-				<organRegenInterval>30000~60000</organRegenInterval>
-				<!-- 12 to 24 hours -->
-				<organRegenPower>0.1</organRegenPower>
-				<permanentRegenInterval>1800000~3600000</permanentRegenInterval>
-				<!-- 30 to 60 days -->
+				<genitalsRegenInterval>30000</genitalsRegenInterval> <!-- 12 hours -->
+				<genitalsRegenPower>0.5</genitalsRegenPower>
+				<organRegenInterval>2400000</organRegenInterval> <!-- 40 days -->
+				<organRegenPower>1</organRegenPower>
 
 				<anusRestoredHediffSet>
 					<li>
@@ -438,20 +426,12 @@
 				</skillChanges>
      	</li>
 			<li Class="AmorTentaculum.HediffCompProperties_SelfRegeneration">
-				<passiveRegenInterval>40000~60000</passiveRegenInterval>
-				<!-- 16 to 24 hours -->
+				<passiveRegenInterval>30000</passiveRegenInterval> <!-- 12 hours -->
 				<passiveRegenPower>0.1</passiveRegenPower>
-				<genitalsRegenInterval>20000~40000</genitalsRegenInterval>
-				<!-- 8 to 16 hours -->
-				<genitalsRegenPower>0.2</genitalsRegenPower>
-				<limbRegenInterval>30000~60000</limbRegenInterval>
-				<!-- 12 to 24 hours -->
-				<limbRegenPower>0.1</limbRegenPower>
-				<organRegenInterval>30000~60000</organRegenInterval>
-				<!-- 12 to 24 hours -->
-				<organRegenPower>0.1</organRegenPower>
-				<permanentRegenInterval>1800000~3600000</permanentRegenInterval>
-				<!-- 30 to 60 days -->
+				<genitalsRegenInterval>30000</genitalsRegenInterval> <!-- 12 hours -->
+				<genitalsRegenPower>0.5</genitalsRegenPower>
+				<organRegenInterval>1800000</organRegenInterval> <!-- 30 days -->
+				<organRegenPower>1</organRegenPower>
 
 				<anusRestoredHediffSet>
 					<li>
@@ -578,20 +558,13 @@
 				</skillChanges>
  			</li>
 			<li Class="AmorTentaculum.HediffCompProperties_SelfRegeneration">
-				<passiveRegenInterval>40000~60000</passiveRegenInterval>
-				<!-- 16 to 24 hours -->
+				<passiveRegenInterval>30000</passiveRegenInterval> <!-- 16 hours -->
 				<passiveRegenPower>0.1</passiveRegenPower>
-				<genitalsRegenInterval>20000~40000</genitalsRegenInterval>
-				<!-- 8 to 16 hours -->
-				<genitalsRegenPower>0.2</genitalsRegenPower>
-				<limbRegenInterval>30000~60000</limbRegenInterval>
-				<!-- 12 to 24 hours -->
-				<limbRegenPower>0.1</limbRegenPower>
-				<organRegenInterval>30000~60000</organRegenInterval>
-				<!-- 12 to 24 hours -->
-				<organRegenPower>0.1</organRegenPower>
-				<permanentRegenInterval>1800000~3600000</permanentRegenInterval>
-				<!-- 30 to 60 days -->
+				<genitalsRegenInterval>30000</genitalsRegenInterval> <!-- 12 hours -->
+				<genitalsRegenPower>0.5</genitalsRegenPower>
+				<organRegenInterval>1200000</organRegenInterval> <!-- 20 days -->
+				<organRegenPower>1</organRegenPower>
+
 
 				<anusRestoredHediffSet>
 					<li>
@@ -709,20 +682,12 @@
 				</skillChanges>
  			</li>
 			<li Class="AmorTentaculum.HediffCompProperties_SelfRegeneration">
-				<passiveRegenInterval>40000~60000</passiveRegenInterval>
-				<!-- 16 to 24 hours -->
+				<passiveRegenInterval>40000</passiveRegenInterval> <!-- 16 hours -->
 				<passiveRegenPower>0.1</passiveRegenPower>
-				<genitalsRegenInterval>20000~40000</genitalsRegenInterval>
-				<!-- 8 to 16 hours -->
-				<genitalsRegenPower>0.2</genitalsRegenPower>
-				<limbRegenInterval>30000~60000</limbRegenInterval>
-				<!-- 12 to 24 hours -->
-				<limbRegenPower>0.1</limbRegenPower>
-				<organRegenInterval>30000~60000</organRegenInterval>
-				<!-- 12 to 24 hours -->
-				<organRegenPower>0.1</organRegenPower>
-				<permanentRegenInterval>1800000~3600000</permanentRegenInterval>
-				<!-- 30 to 60 days -->
+				<genitalsRegenInterval>30000</genitalsRegenInterval> <!-- 12 hours -->
+				<genitalsRegenPower>0.5</genitalsRegenPower>
+				<organRegenInterval>1800000</organRegenInterval> <!-- 30 days -->
+				<organRegenPower>1</organRegenPower>
 
 				<anusRestoredHediffSet>
 					<li>
@@ -818,20 +783,12 @@
 				</skillChanges>
      	</li>
 			<li Class="AmorTentaculum.HediffCompProperties_SelfRegeneration">
-				<passiveRegenInterval>40000~60000</passiveRegenInterval>
-				<!-- 16 to 24 hours -->
+				<passiveRegenInterval>40000</passiveRegenInterval> <!-- 16 hours -->
 				<passiveRegenPower>0.1</passiveRegenPower>
-				<genitalsRegenInterval>20000~40000</genitalsRegenInterval>
-				<!-- 8 to 16 hours -->
-				<genitalsRegenPower>0.2</genitalsRegenPower>
-				<limbRegenInterval>30000~60000</limbRegenInterval>
-				<!-- 12 to 24 hours -->
-				<limbRegenPower>0.1</limbRegenPower>
-				<organRegenInterval>30000~60000</organRegenInterval>
-				<!-- 12 to 24 hours -->
-				<organRegenPower>0.1</organRegenPower>
-				<permanentRegenInterval>1800000~3600000</permanentRegenInterval>
-				<!-- 30 to 60 days -->
+				<genitalsRegenInterval>30000</genitalsRegenInterval> <!-- 12 hours -->
+				<genitalsRegenPower>0.5</genitalsRegenPower>
+				<organRegenInterval>1800000</organRegenInterval> <!-- 30 days -->
+				<organRegenPower>1</organRegenPower>
 
 				<anusRestoredHediffSet>
 					<li>
@@ -940,20 +897,12 @@
 				</skillChanges>
      	</li>
 			<li Class="AmorTentaculum.HediffCompProperties_SelfRegeneration">
-				<passiveRegenInterval>40000~60000</passiveRegenInterval>
-				<!-- 16 to 24 hours -->
+				<passiveRegenInterval>45000</passiveRegenInterval> <!-- 18 hours -->
 				<passiveRegenPower>0.1</passiveRegenPower>
-				<genitalsRegenInterval>20000~40000</genitalsRegenInterval>
-				<!-- 8 to 16 hours -->
-				<genitalsRegenPower>0.2</genitalsRegenPower>
-				<limbRegenInterval>30000~60000</limbRegenInterval>
-				<!-- 12 to 24 hours -->
-				<limbRegenPower>0.1</limbRegenPower>
-				<organRegenInterval>30000~60000</organRegenInterval>
-				<!-- 12 to 24 hours -->
-				<organRegenPower>0.1</organRegenPower>
-				<permanentRegenInterval>1800000~3600000</permanentRegenInterval>
-				<!-- 30 to 60 days -->
+				<genitalsRegenInterval>30000</genitalsRegenInterval> <!-- 12 hours -->
+				<genitalsRegenPower>0.5</genitalsRegenPower>
+				<organRegenInterval>2400000</organRegenInterval> <!-- 40 days -->
+				<organRegenPower>1</organRegenPower>
 
 				<anusRestoredHediffSet>
 					<li>

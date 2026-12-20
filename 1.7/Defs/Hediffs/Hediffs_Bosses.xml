@@ -102,7 +102,6 @@
 		<stages>
 			<li>
 				<minSeverity>0.001</minSeverity>
-				<regeneration>1000</regeneration>
 				<totalBleedFactor>0.1</totalBleedFactor>
 				<statOffsets>
 					<IncomingDamageFactor>-0.5</IncomingDamageFactor>
@@ -124,11 +123,11 @@
 				<capMods>
 					<li>
 						<capacity>Moving</capacity>
-						<postFactor>2</postFactor>
+						<postFactor>1.5</postFactor>
 					</li>
 					<li>
 						<capacity>Manipulation</capacity>
-						<postFactor>2</postFactor>
+						<postFactor>1.25</postFactor>
 					</li>
 				</capMods>
 			</li>
@@ -157,10 +156,9 @@
 		<stages>
 			<li>
 				<minSeverity>0.001</minSeverity>
-				<regeneration>200</regeneration>
 				<totalBleedFactor>0.5</totalBleedFactor>
 				<statOffsets>
-					<IncomingDamageFactor>-0.1</IncomingDamageFactor>
+					<IncomingDamageFactor>-0.15</IncomingDamageFactor>
 				</statOffsets>
 			</li>
 		</stages>
@@ -242,13 +240,13 @@
 			<li>
 				<label>Covered in Cum and Tentacles</label>
 				<statOffsets>
-					<Vulnerability>1</Vulnerability>
+					<Vulnerability>0.5</Vulnerability>
 					<SexFrequency>1</SexFrequency>
 				</statOffsets>
 				<capMods>
 					<li>
 						<capacity>Moving</capacity>
-						<offset>-0.3</offset>
+						<offset>-0.25</offset>
 					</li>
 					<li>
 						<capacity>Sight</capacity>

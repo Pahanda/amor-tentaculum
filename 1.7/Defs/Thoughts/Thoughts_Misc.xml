@@ -31,28 +31,6 @@
 		</stages>
 	</ThoughtDef>
 
-	<!-- Placation penalty mood thought -->
-	<!--
-	<ThoughtDef>
-		<defName>CourtesanFilthyMindThought</defName>
-		<workerClass>ThoughtWorker_Hediff</workerClass>
-		<hediff>CourtesanFilthyMind</hediff>
-		<stackLimit>1</stackLimit>
-		<validWhileDespawned>true</validWhileDespawned>
-		<stages>
-			<li>
-				<baseMoodEffect>3</baseMoodEffect>
-			</li>
-			<li>
-				<baseMoodEffect>5</baseMoodEffect>
-			</li>
-			<li>
-				<baseMoodEffect>8</baseMoodEffect>
-			</li>
-		</stages>
-	</ThoughtDef>
-	-->
-
 	<!-- Multiple Queen penalty thought -->
 
 	<ThoughtDef>

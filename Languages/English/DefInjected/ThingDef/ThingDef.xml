@@ -120,8 +120,8 @@
 
 	<!-- Creature combat tool labels -->
 	
-	<TentacleBorer.tools.0.label>left mass of clawed tentacles</TentacleBorer.tools.0.label>
-	<TentacleBorer.tools.1.label>right mass of clawed tentacles</TentacleBorer.tools.1.label>
+	<TentacleBorer.tools.0.label>borer head</TentacleBorer.tools.0.label>
+	<TentacleBorer.tools.1.label>worm body</TentacleBorer.tools.1.label>
 	<TentacleBrewer.tools.0.label>tentacle leg strike</TentacleBrewer.tools.0.label>
 	<TentacleBroodMother.tools.0.label>front tentacle 1</TentacleBroodMother.tools.0.label>
 	<TentacleBroodMother.tools.1.label>front tentacle 2</TentacleBroodMother.tools.1.label>
@@ -139,8 +139,8 @@
 	<TentacleStriker.tools.0.label>mouth tentacle</TentacleStriker.tools.0.label>
 	<TentacleValkyrie.tools.0.label>back tentacle strike</TentacleValkyrie.tools.0.label>
 	<TentacleWarWomb.tools.0.label>front tentacles</TentacleWarWomb.tools.0.label>
-	<TentacleBorer.tools.0.labelNoLocation>clawed tentacle</TentacleBorer.tools.0.labelNoLocation>
-	<TentacleBorer.tools.1.labelNoLocation>clawed tentacle</TentacleBorer.tools.1.labelNoLocation>
+	<TentacleBorer.tools.0.labelNoLocation>borer head</TentacleBorer.tools.0.labelNoLocation>
+	<TentacleBorer.tools.1.labelNoLocation>worm body</TentacleBorer.tools.1.labelNoLocation>
 	<TentacleBrewer.tools.0.labelNoLocation>tentacle leg</TentacleBrewer.tools.0.labelNoLocation>
 	<TentacleBroodMother.tools.0.labelNoLocation>front tentacle</TentacleBroodMother.tools.0.labelNoLocation>
 	<TentacleBroodMother.tools.1.labelNoLocation>front tentacle</TentacleBroodMother.tools.1.labelNoLocation>
