@@ -1,0 +1,57 @@
+<Defs>
+	<AbilityDef>
+		<defName>BrewerToxGasMortarStrike</defName>
+		<iconPath>Abilities/SlimeSpray</iconPath>
+		<category>Tentacle</category>
+		<targetRequired>true</targetRequired>
+		<cooldownTicksRange>3000</cooldownTicksRange>
+		<aiCanUse>true</aiCanUse>
+		<ai_IsOffensive>true</ai_IsOffensive>
+		<hostile>true</hostile>
+		<verbProperties>
+			<verbClass>Verb_CastAbility</verbClass>
+			<range>40</range>
+			<minRange>8</minRange>
+			<warmupTime>3</warmupTime>
+			<soundCast>Explosion_FirefoamPopper</soundCast>
+			<requireLineOfSight>false</requireLineOfSight>
+			<targetParams>
+				<canTargetPawns>true</canTargetPawns>
+				<canTargetAnimals>true</canTargetAnimals>
+				<canTargetLocations>true</canTargetLocations>
+			</targetParams>
+		</verbProperties>
+		<comps>
+			<li Class="CompProperties_AbilityLaunchProjectile">
+				<projectileDef>BrewerToxGasMortarShell</projectileDef>
+			</li>
+		</comps>
+	</AbilityDef>
+
+	<AbilityDef>
+		<defName>BrewerToxGasExplosion</defName>
+		<iconPath>Abilities/SlimeSpray</iconPath>
+		<category>Tentacle</category>
+		<targetRequired>false</targetRequired>
+		<cooldownTicksRange>1800</cooldownTicksRange>
+		<aiCanUse>true</aiCanUse>
+		<ai_IsOffensive>true</ai_IsOffensive>
+		<hostile>true</hostile>
+		<verbProperties>
+			<verbClass>Verb_CastAbility</verbClass>
+			<range>0</range>
+			<warmupTime>0.5</warmupTime>
+			<soundCast>Explosion_FirefoamPopper</soundCast>
+			<targetParams>
+				<canTargetSelf>true</canTargetSelf>
+			</targetParams>
+		</verbProperties>
+		<comps>
+			<li Class="CompProperties_AbilityExplosion">
+				<damageDef>ToxGas</damageDef>
+				<explosionRadius>4.9</explosionRadius>
+				<postExplosionGasType>ToxGas</postExplosionGasType>
+			</li>
+		</comps>
+	</AbilityDef>
+</Defs>

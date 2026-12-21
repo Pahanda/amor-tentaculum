@@ -32,7 +32,7 @@
 			<li Class="AmorTentaculum.CompProperties_AbilityNearbyFactionBuff">
 				<selfBuff>DefenderPersonalGuard</selfBuff>
 				<friendlyBuff>DefenderAllyGuard</friendlyBuff>
-				<activationEffecter MayRequire="Ludeon.RimWorld.Biotech">NearbyFactionBuff_AnimalWarcallVisual</activationEffecter>
+				<activationEffecter>NearbyFactionBuff_AnimalWarcallVisual</activationEffecter>
 				<radius>20</radius>
 			</li>
 		</comps>

@@ -1,5 +1,7 @@
 <languageData>
 
+    <TentacleDrone.label>Amor Drone</TentacleDrone.label>
+	<TentacleDrone.labelPlural>Amor Drones</TentacleDrone.labelPlural>
 	<TentacleAbductor.label>Amor Abductor</TentacleAbductor.label>
 	<TentacleBorer.label>Amor Borer</TentacleBorer.label>
 	<TentacleBrewer.label>Amor Brewer</TentacleBrewer.label>

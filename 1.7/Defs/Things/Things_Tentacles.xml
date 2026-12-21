@@ -13,7 +13,7 @@
 			<damageDef>WarWombCumExplosion</damageDef>
 			<damageAmountBase>36</damageAmountBase>
 			<speed>25</speed>
-			<explosionRadius>7.2</explosionRadius>
+			<explosionRadius>6</explosionRadius>
 			<soundExplode>Explosion_FirefoamPopper</soundExplode>
 			<postExplosionSpawnThingDef>Filth_WarWombCum</postExplosionSpawnThingDef>
 			<postExplosionSpawnChance>1</postExplosionSpawnChance>

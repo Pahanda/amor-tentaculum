@@ -170,6 +170,15 @@
 	<QueeixHighThought.stages.2.label>queeix euphoria</QueeixHighThought.stages.2.label>
 	<QueeixHighThought.stages.2.description>God, I could just sit back and let someone work me all day...</QueeixHighThought.stages.2.description>
 
+	<!-- Misc thoughts -->
+	<FleshTentacleThoughtLiked.stages.0.label>flesh tentacle</FleshTentacleThoughtLiked.stages.0.label>
+	<FleshTentacleThoughtLiked.stages.0.description>More tentacles is always more fun!</FleshTentacleThoughtLiked.stages.0.description>
+	<FleshTentacleThought_Accepted.stages.0.label>flesh tentacle</FleshTentacleThought_Accepted.stages.0.label>
+	<FleshTentacleThought_Accepted.stages.0.description>When has a tentacle guided me down a bad path?</FleshTentacleThought_Accepted.stages.0.description>
+	<FleshTentacleThought_Despised.stages.0.label>flesh tentacle</FleshTentacleThought_Despised.stages.0.label>
+	<FleshTentacleThought_Despised.stages.0.description>I don't care if I have to rip it with my bare hands, get this shit OFF ME!</FleshTentacleThought_Despised.stages.0.description>
+	
+	<!-- buildings thoughts -->
 	<TentacleTrophyPleasureThought.stages.0.label>unsettled by the tentacle trophy</TentacleTrophyPleasureThought.stages.0.label>
 	<TentacleTrophyPleasureThought.stages.0.description>That's... a living human being! I feel uneasy seeing what we are becoming.</TentacleTrophyPleasureThought.stages.0.description>
 	<TentacleTrophyPleasureThoughtLiked.stages.0.label>very pleased by the tentacle trophy</TentacleTrophyPleasureThoughtLiked.stages.0.label>

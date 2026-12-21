@@ -451,4 +451,84 @@
       </li>
     </stages>
   </ThoughtDef>
+
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Anomaly">
+    <defName>FleshTentacleThoughtLiked</defName>
+    <workerClass>ThoughtWorker_Hediff</workerClass>
+    <hediff>Tentacle</hediff>
+    <stackLimit>2</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+    <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+    <nullifyingTraits>
+      <li>Transhumanist</li>
+    </nullifyingTraits>
+    <nullifyingHediffs>
+      <li>Inhumanized</li>
+    </nullifyingHediffs>
+    <requiredTraits>
+      <li>Masochist</li>
+      <li>Nymphomaniac</li>
+      <li>Zoophile</li>
+      <li>TentacleLover</li>
+    </requiredTraits>
+    <stages>
+      <li>
+        <baseMoodEffect>6</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology, Ludeon.RimWorld.Anomaly">
+    <defName>FleshTentacleThought_Accepted</defName>
+    <workerClass>AmorTentaculum.ThoughtWorker_Precept_AmorHostExperience</workerClass>
+    <hediff>Tentacle</hediff>
+    <stackLimit>2</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+    <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+    <nullifyingHediffs>
+      <li>Inhumanized</li>
+    </nullifyingHediffs>
+    <nullifyingTraits>
+      <li>Transhumanist</li>
+      <li>Masochist</li>
+      <li>Nymphomaniac</li>
+      <li>Zoophile</li>
+      <li>TentacleLover</li>
+    </nullifyingTraits>
+    <nullifyingPrecepts>
+      <li MayRequire="Ludeon.RimWorld.Ideology">BodyMod_Approved</li>
+    </nullifyingPrecepts>
+    <stages>
+      <li>
+        <baseMoodEffect>3</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <ThoughtDef MayRequire="Ludeon.RimWorld.Ideology, Ludeon.RimWorld.Anomaly">
+    <defName>FleshTentacleThought_Despised</defName>
+    <workerClass>AmorTentaculum.ThoughtWorker_Precept_AmorHostExperience</workerClass>
+    <hediff>Tentacle</hediff>
+    <stackLimit>2</stackLimit>
+    <validWhileDespawned>true</validWhileDespawned>
+    <developmentalStageFilter>Baby, Child, Adult</developmentalStageFilter>
+    <nullifyingHediffs>
+      <li>Inhumanized</li>
+    </nullifyingHediffs>
+    <nullifyingTraits>
+      <li>Transhumanist</li>
+      <li>Masochist</li>
+      <li>Nymphomaniac</li>
+      <li>Zoophile</li>
+      <li>TentacleLover</li>
+    </nullifyingTraits>
+    <nullifyingPrecepts>
+      <li MayRequire="Ludeon.RimWorld.Ideology">BodyMod_Approved</li>
+    </nullifyingPrecepts>
+    <stages>
+      <li>
+        <baseMoodEffect>-8</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
 </Defs>
