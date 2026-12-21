@@ -10,6 +10,8 @@
       <ComfyTemperatureMin>0</ComfyTemperatureMin>
       <ComfyTemperatureMax>90</ComfyTemperatureMax>
       <Wildness>0.7</Wildness>
+      <ToxicResistance>1</ToxicResistance>
+      <ToxicEnvironmentResistance>1</ToxicEnvironmentResistance>
     </statBases>
     <tools>
       <li>
@@ -26,6 +28,12 @@
       <li Class="VEF.AnimalBehaviours.CompProperties_Draftable" />
       <li Class="VEF.AnimalBehaviours.CompProperties_FixedGender">
         <gender>Female</gender>
+      </li>
+      <li Class="VEF.AnimalBehaviours.CompProperties_AnimalProduct">
+        <resourceDef>Amornuum</resourceDef>
+        <gatheringIntervalDays>2</gatheringIntervalDays>
+        <resourceAmount>10</resourceAmount>
+        <customResourceString>Amornuum</customResourceString>
       </li>
     </comps>
     <race>

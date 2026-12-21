@@ -88,6 +88,9 @@
 			<li Class="PreceptComp_SituationalThought">
 				<thought>AmorConsortThought_Accepted</thought>
 			</li>
+			<li Class="PreceptComp_SituationalThought" MayRequire="Ludeon.RimWorld.Anomaly">
+				<thought>FleshTentacleThought_Accepted</thought>
+			</li>
 		</comps>
 	</PreceptDef>
 
@@ -111,6 +114,9 @@
 			</li>
 			<li Class="PreceptComp_SituationalThought">
 				<thought>AmorConsortThought_Despised</thought>
+			</li>
+			<li Class="PreceptComp_SituationalThought" MayRequire="Ludeon.RimWorld.Anomaly">
+				<thought>FleshTentacleThought_Despised</thought>
 			</li>
 		</comps>
 	</PreceptDef>

@@ -20,5 +20,9 @@
         </dessicatedBodyGraphicData>
       </li>
     </lifeStages>
+		<abilities>
+			<li>BrewerToxGasMortarStrike</li>
+			<li>BrewerToxGasExplosion</li>
+		</abilities>
   </PawnKindDef>
 </Defs>

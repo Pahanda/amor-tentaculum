@@ -12,7 +12,6 @@
 			<range>40</range>
 			<minRange>6</minRange>
 			<warmupTime>2</warmupTime>
-			<soundCast>Explosion_FirefoamPopper</soundCast>
 			<requireLineOfSight>false</requireLineOfSight>
 			<targetParams>
 				<canTargetPawns>true</canTargetPawns>
@@ -21,8 +20,12 @@
 			</targetParams>
 		</verbProperties>
 		<comps>
-			<li Class="CompProperties_AbilityLaunchProjectile">
+			<li Class="AmorTentaculum.CompProperties_AbilityLaunchProjectileBurstWithSpread">
 				<projectileDef>WarWombCumProjectile</projectileDef>
+				<burstCount>6</burstCount>
+				<ticksBetweenShots>10</ticksBetweenShots>
+				<spreadRadius>9</spreadRadius>
+				<firingSound>Explosion_FirefoamPopper</firingSound>
 			</li>
 		</comps>
 	</AbilityDef>

@@ -9,13 +9,10 @@
 	<DefenderAllyGuard.label>defender's protection</DefenderAllyGuard.label>
 	<DefenderAllyGuard.description>Nearby allied pawns take less incoming damage and increase their regeneration while protected by a Defender.</DefenderAllyGuard.description>
 	<AmorConsort.label>consort bond</AmorConsort.label>
-	<AmorConsort.description>This pawn is linked to an Amor twin as their consort and mate.</AmorConsort.description>
+	<AmorConsort.description>This is the link between an Amor twin and their consort; this will support each other while they are connected. upon the death of their consort, they will be enraged.</AmorConsort.description>
 	<AmorConsort.stages.0.label>consort bond</AmorConsort.stages.0.label>
-	<AmorConsort.stages.0.description>This pawn is linked to their consort.</AmorConsort.stages.0.description>
 	<AmorConsort.stages.1.label>Defender's consort bond</AmorConsort.stages.1.label>
-	<AmorConsort.stages.1.description>This bond grants a Defender and their consort protection and regeneration, while increasing their sex drive.</AmorConsort.stages.1.description>
 	<AmorConsort.stages.2.label>Valkyrie's consort bond</AmorConsort.stages.2.label>
-	<AmorConsort.stages.2.description>This bond grants a Valkyrie and their consort increased movement speed, manipulation, psychic sensitivity, and sex drive.</AmorConsort.stages.2.description>
 	<ValkyriePsychicStormDowned.label>psychic orgasm</ValkyriePsychicStormDowned.label>
 	<ValkyriePsychicStormDowned.description>A wave of psychic force has temporarily overwhelmed this pawn, forcing it to experience a psychic orgasm.</ValkyriePsychicStormDowned.description>
 	<ValkyriePsychicStormTraitDowned.label>orgasmic psychic awakening</ValkyriePsychicStormTraitDowned.label>

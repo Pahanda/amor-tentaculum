@@ -1,5 +1,5 @@
 <Defs>
-	<EffecterDef MayRequire="Ludeon.RimWorld.Biotech">
+	<EffecterDef>
 		<defName>NearbyFactionBuff_AnimalWarcallVisual</defName>
 		<children>
 			<li>
