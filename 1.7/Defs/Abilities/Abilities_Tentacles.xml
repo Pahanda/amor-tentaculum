@@ -334,41 +334,40 @@
 		</comps>
 	</AbilityDef>
 
-	<AbilityDef>
-		<defName>BorerSiegeStrike</defName>
-		<!-- TODO: This is obviously a placeholder texture. -->
+	<AbilityDef ParentName="AbilityTouchBase">
+		<defName>BorerStrike</defName>
+		<label>borer strike</label>
+		<description>test.</description>
 		<iconPath>Abilities/HyperRegeneration</iconPath>
 		<category>Tentacle</category>
-		<targetRequired>true</targetRequired>
-		<aiCanUse>false</aiCanUse>
-		<stunTargetWhileCasting>true</stunTargetWhileCasting>
-		<cooldownTicksRange>1250</cooldownTicksRange>
-		<displayOrder>100</displayOrder>
+		<displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+		<disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+		<cooldownTicksRange>15000</cooldownTicksRange>
+		<aiCanUse>true</aiCanUse>
 		<hostile>true</hostile>
-		<displayGizmoWhileUndrafted>True</displayGizmoWhileUndrafted>
-		<disableGizmoWhileUndrafted>False</disableGizmoWhileUndrafted>
 		<casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>
-		<warmupStartSound>FireSpew_Warmup</warmupStartSound>
 		<verbProperties>
-			<verbClass>Verb_CastAbility</verbClass>
-			<range>9.9</range>
-			<warmupTime>2</warmupTime>
-			<requireLineOfSight>true</requireLineOfSight>
-			<soundCast>Coagulate_Cast</soundCast>
+		<verbClass>Verb_CastAbilityTouch</verbClass>
+			<drawAimPie>false</drawAimPie>
+			<range>10</range>
+			<warmupTime>0.5</warmupTime>
 			<targetParams>
-				<canTargetPawns>true</canTargetPawns>
-				<canTargetAnimals>true</canTargetAnimals>
-				<canTargetBuildings>true</canTargetBuildings>
-				<canTargetMechs>true</canTargetMechs>
-				<canTargetLocations>false</canTargetLocations>
-				<neverTargetHostileFaction>false</neverTargetHostileFaction>
+				<canTargetSelf>false</canTargetSelf>
+				<canTargetLocations>true</canTargetLocations>
 			</targetParams>
 		</verbProperties>
 		<comps>
-			<li Class="CompProperties_AbilityLaunchProjectile">
-				<projectileDef>SiegeStriker</projectileDef>
-				<!-- <effecterDef>Damage_HitFleshGruesome</effecterDef>
-				<scale>0.5</scale>-->
+			<li Class="EBSGFramework.CompProperties_EBSGBlast">
+				<explosion>
+   					<radius>1.9</radius>
+					<damageDef>Thump</damageDef>
+					<damageAmount>20</damageAmount>
+					<armorPenetration>0.2</armorPenetration>
+					<explosionSound>Foam_Impact</explosionSound>
+					<postExplosionThing>Filth_RubbleRock</postExplosionThing>
+					<postExplosionThingChance>0.65</postExplosionThingChance>
+
+				</explosion>
 			</li>
 		</comps>
 	</AbilityDef>

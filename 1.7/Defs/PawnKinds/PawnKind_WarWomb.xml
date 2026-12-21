@@ -13,11 +13,13 @@
         <bodyGraphicData>
           <texPath>Things/Pawns/WarWomb/WarWomb</texPath>
           <drawSize>4.0</drawSize>
+          <drawOffset>(0, 0, 0.5)</drawOffset>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
           <texPath>Things/Pawn/Animal/Cobra/Dessicated_Cobra</texPath>
           <graphicClass>Graphic_Single</graphicClass>
           <drawSize>4.0</drawSize>
+          <drawOffset>(0, 0, 0.5)</drawOffset>
         </dessicatedBodyGraphicData>
       </li>
     </lifeStages>

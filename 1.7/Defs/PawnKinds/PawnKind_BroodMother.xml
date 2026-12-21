@@ -12,12 +12,14 @@
       <li>
         <bodyGraphicData>
           <texPath>Things/Pawns/BroodMother/BroodMother</texPath>
-          <drawSize>4.0</drawSize>
+          <drawSize>3.6</drawSize>
+          <drawOffset>(0, 0, 0.2)</drawOffset>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
           <texPath>Things/Pawn/Animal/Cobra/Dessicated_Cobra</texPath>
           <graphicClass>Graphic_Single</graphicClass>
-          <drawSize>4.0</drawSize>
+          <drawSize>3.6</drawSize>
+          <drawOffset>(0, 0, 0.2)</drawOffset>
         </dessicatedBodyGraphicData>
       </li>
     </lifeStages>

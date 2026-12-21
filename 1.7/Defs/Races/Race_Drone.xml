@@ -4,8 +4,14 @@
     <defName>TentacleDrone</defName>
     <tradeability>None</tradeability>
     <statBases>
-      <MoveSpeed>3.5</MoveSpeed>
+      <MoveSpeed>3.8</MoveSpeed>
       <MarketValue>180</MarketValue>
+      <PsychicSensitivity>1.05</PsychicSensitivity>
+      <ToxicResistance>0.2</ToxicResistance>
+      <ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.15</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.30</ArmorRating_Heat>
+      <Flammability>0.5</Flammability>
       <ComfyTemperatureMin>0</ComfyTemperatureMin>
       <ComfyTemperatureMax>90</ComfyTemperatureMax>
       <Wildness>0</Wildness>
@@ -25,7 +31,7 @@
     </tools>
     <comps>
       <li Class="VEF.AnimalBehaviours.CompProperties_FixedGender">
-        <gender>Male</gender>
+        <gender>None</gender>
       </li>
       <li Class="VEF.AnimalBehaviours.CompProperties_InitialHediff">
         <hediffname>AmorLimitedLifespan</hediffname>
@@ -44,6 +50,7 @@
       <hasCorpse>false</hasCorpse>
       <hasMeat>false</hasMeat>
       <foodType>CarnivoreAnimal</foodType>
+      <canReleaseToWild>false</canReleaseToWild>
       <trainability>Intermediate</trainability>
       <manhunterOnTameFailChance>0.15</manhunterOnTameFailChance>
       <manhunterOnDamageChance>0.5</manhunterOnDamageChance>
@@ -98,7 +105,6 @@
     <maleGenitals>
       <li>TentaclePenis</li>
     </maleGenitals>
-    <hasSingleGender>true</hasSingleGender>
     <hasSexNeed>true</hasSexNeed>
     <hasFertility>false</hasFertility>
     <hasPregnancy>false</hasPregnancy>
