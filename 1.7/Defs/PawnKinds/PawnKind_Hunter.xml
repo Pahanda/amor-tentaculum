@@ -19,10 +19,12 @@
         <bodyGraphicData>
           <texPath>Things/Pawns/Hunter/Hunter</texPath>
           <drawSize>2.0</drawSize>
+          <drawOffset>(0, 0, 0.3)</drawOffset>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
           <texPath>Things/Pawn/Animal/Cobra/Dessicated_Cobra</texPath>
           <drawSize>2.0</drawSize>
+          <drawOffset>(0, 0, 0.3)</drawOffset>
         </dessicatedBodyGraphicData>
       </li>
     </lifeStages>

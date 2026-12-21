@@ -8,6 +8,11 @@
     <statBases>
       <MoveSpeed>2.5</MoveSpeed>
       <MarketValue>50</MarketValue>
+      <PsychicSensitivity>1.03</PsychicSensitivity>
+      <ToxicResistance>0.1</ToxicResistance>
+      <ArmorRating_Blunt>0.1</ArmorRating_Blunt>
+      <ArmorRating_Heat>0.25</ArmorRating_Heat>
+      <Flammability>0.35</Flammability>
       <ComfyTemperatureMin>34</ComfyTemperatureMin>
       <ComfyTemperatureMax>100</ComfyTemperatureMax>
       <Wildness>0</Wildness>
@@ -45,6 +50,7 @@
       <foodType>CarnivoreAnimal</foodType>
       <leatherDef>TentacleLeather</leatherDef>
       <useMeatFrom>TentacleBroodMother</useMeatFrom>
+      <canReleaseToWild>false</canReleaseToWild>
       <trainability>None</trainability>
       <manhunterOnTameFailChance>0</manhunterOnTameFailChance>
       <manhunterOnDamageChance>0.50</manhunterOnDamageChance>

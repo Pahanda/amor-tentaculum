@@ -5,8 +5,14 @@
     <defName>TentacleBorer</defName>
     <tradeability>None</tradeability>
     <statBases>
-      <MoveSpeed>4.0</MoveSpeed>
+      <MoveSpeed>2.9</MoveSpeed>
       <MarketValue>350</MarketValue>
+      <PsychicSensitivity>1.15</PsychicSensitivity>
+      <ToxicResistance>0.4</ToxicResistance>
+      <ArmorRating_Blunt>0.4</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.3</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.45</ArmorRating_Heat>
+      <Flammability>0.4</Flammability>
       <ComfyTemperatureMin>0</ComfyTemperatureMin>
       <ComfyTemperatureMax>90</ComfyTemperatureMax>
       <Wildness>0.65</Wildness>
@@ -22,33 +28,33 @@
     <tools>
       <li>
         <capacities>
-          <li>Scratch</li>
-          <li>Stab</li>
+          <li>Demolish</li>
         </capacities>
-        <power>14</power>
-        <cooldownTime>1.8</cooldownTime>
-        <linkedBodyPartsGroup>UpperLeftClaw</linkedBodyPartsGroup>
+        <power>16</power>
+        <armorPenetration>0.3</armorPenetration>
+        <cooldownTime>2.2</cooldownTime>
+        <linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
       </li>
       <li>
         <capacities>
-          <li>Scratch</li>
-          <li>Stab</li>
+          <li>Blunt</li>
         </capacities>
-        <power>14</power>
-        <cooldownTime>1.8</cooldownTime>
-        <linkedBodyPartsGroup>UpperRightClaw</linkedBodyPartsGroup>
+        <power>8</power>
+        <cooldownTime>2.5</cooldownTime>
+        <linkedBodyPartsGroup>Legs</linkedBodyPartsGroup>
       </li>
     </tools>
     <race>
-      <body>TentacleSnake</body>
+      <body>TentacleWorm</body>
       <predator>true</predator>
       <maxPreyBodySize>1.5</maxPreyBodySize>
-      <baseBodySize>1.2</baseBodySize>
+      <baseBodySize>1.6</baseBodySize>
       <baseHungerRate>0.25</baseHungerRate>
       <baseHealthScale>1.5</baseHealthScale>
       <foodType>CarnivoreAnimal</foodType>
       <leatherDef>TentacleLeather</leatherDef>
       <useMeatFrom>TentacleBroodMother</useMeatFrom>
+      <canReleaseToWild>false</canReleaseToWild>
       <trainability>Intermediate</trainability>
       <manhunterOnTameFailChance>0.15</manhunterOnTameFailChance>
       <manhunterOnDamageChance>0.5</manhunterOnDamageChance>

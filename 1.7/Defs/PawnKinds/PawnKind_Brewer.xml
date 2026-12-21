@@ -13,10 +13,12 @@
         <bodyGraphicData>
           <texPath>Things/Pawns/Brewer/Brewer</texPath>
           <drawSize>2</drawSize>
+          <drawOffset>(0, 0, 0.2)</drawOffset>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
           <texPath>Things/Pawn/Animal/Cobra/Dessicated_Cobra</texPath>
           <drawSize>2</drawSize>
+          <drawOffset>(0, 0, 0.2)</drawOffset>
         </dessicatedBodyGraphicData>
       </li>
     </lifeStages>

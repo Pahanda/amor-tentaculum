@@ -6,10 +6,14 @@
     <devNote>misc</devNote>
     <tradeability>None</tradeability>
     <statBases>
-      <MoveSpeed>6</MoveSpeed>
+      <MoveSpeed>4.2</MoveSpeed>
       <MarketValue>950</MarketValue>
-      <ArmorRating_Blunt>0.2</ArmorRating_Blunt>
-      <ArmorRating_Sharp>0.35</ArmorRating_Sharp>
+      <PsychicSensitivity>1.1</PsychicSensitivity>
+      <ToxicResistance>0.2</ToxicResistance>
+      <ArmorRating_Blunt>0.4</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.5</ArmorRating_Heat>
+      <Flammability>0.35</Flammability>
       <ComfyTemperatureMin>0</ComfyTemperatureMin>
       <ComfyTemperatureMax>90</ComfyTemperatureMax>
       <Wildness>0</Wildness>
@@ -70,6 +74,8 @@
       <foodType>CarnivoreAnimal</foodType>
       <leatherDef>TentacleLeather</leatherDef>
       <meatLabel>tentacle meat</meatLabel>
+      <meatMarketValue>1.5</meatMarketValue>
+      <canReleaseToWild>false</canReleaseToWild>
       <trainability>Advanced</trainability>
       <manhunterOnTameFailChance>0.10</manhunterOnTameFailChance>
       <manhunterOnDamageChance>0.50</manhunterOnDamageChance>

@@ -5,8 +5,15 @@
     <defName>TentacleBrewer</defName>
     <tradeability>None</tradeability>
     <statBases>
-      <MoveSpeed>4.5</MoveSpeed>
+      <MoveSpeed>4.2</MoveSpeed>
       <MarketValue>850</MarketValue>
+      <PsychicSensitivity>1.2</PsychicSensitivity>
+      <ToxicResistance>0.65</ToxicResistance>
+      <ToxicEnvironmentResistance>1</ToxicEnvironmentResistance>
+      <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+      <ArmorRating_Heat>0.5</ArmorRating_Heat>
+      <Flammability>0.3</Flammability>
       <ComfyTemperatureMin>0</ComfyTemperatureMin>
       <ComfyTemperatureMax>90</ComfyTemperatureMax>
       <Wildness>0.7</Wildness>
@@ -40,12 +47,13 @@
       <body>BrewerBody</body>
       <predator>true</predator>
       <maxPreyBodySize>2</maxPreyBodySize>
-      <baseBodySize>2.5</baseBodySize>
-      <baseHungerRate>0.9</baseHungerRate>
+      <baseBodySize>1.8</baseBodySize>
+      <baseHungerRate>1</baseHungerRate>
       <baseHealthScale>4</baseHealthScale>
       <foodType>CarnivoreAnimal</foodType>
       <leatherDef>TentacleLeather</leatherDef>
       <useMeatFrom>TentacleBroodMother</useMeatFrom>
+      <canReleaseToWild>false</canReleaseToWild>
       <trainability>Advanced</trainability>
       <manhunterOnTameFailChance>0.15</manhunterOnTameFailChance>
       <manhunterOnDamageChance>0.5</manhunterOnDamageChance>

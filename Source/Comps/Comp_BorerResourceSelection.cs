@@ -25,7 +25,6 @@ namespace AmorTentaculum
         public new CompProperties_BorerResourceSelection Props => props as CompProperties_BorerResourceSelection;
         public List<ThingDef> validDeepResources = null;
         public string targetResource = null;
-        private ThingDef TargetResource => DefDatabase<ThingDef>.GetNamed(targetResource);
         public Command_Action command = null;
 
         public override void PostSpawnSetup(bool respawningAfterLoad)
@@ -95,7 +94,7 @@ namespace AmorTentaculum
             foreach (Gizmo gizmo in base.CompGetGizmosExtra())
                 yield return gizmo;
 
-            if (targetResource == "random")
+            if (targetResource == "random" || targetResource == null)
             {
                 command.defaultLabel = $"{"CommandSelectBorerMiningResource".Translate()}: {"BorerResourceTargetRandom".Translate()}";
                 command.icon = random;
@@ -107,11 +106,18 @@ namespace AmorTentaculum
             }
             else
             {
-                var def = TargetResource;
-                command.defaultLabel = $"{"CommandSelectBorerMiningResource".Translate()}: {def.LabelCap}";
-                command.icon = def.uiIcon;
-                command.iconAngle = def.uiIconAngle;
-                command.iconOffset = def.uiIconOffset;
+                try
+                {
+                    var def = DefDatabase<ThingDef>.GetNamed(targetResource);
+                    command.defaultLabel = $"{"CommandSelectBorerMiningResource".Translate()}: {def.LabelCap}";
+                    command.icon = def.uiIcon;
+                    command.iconAngle = def.uiIconAngle;
+                    command.iconOffset = def.uiIconOffset;
+                } catch (Exception ex) {
+                    LogHelper.DebugLogMessage($"Error in Borer gizmo construction: cannot find ThingDef for Target Resource '{targetResource}'. Defaulting to random.", LogHelper.LogLevel.Error);
+                    command.defaultLabel = $"{"CommandSelectBorerMiningResource".Translate()}: {"BorerResourceTargetRandom".Translate()}";
+                    command.icon = random;
+                }
             }
             yield return command;
         }

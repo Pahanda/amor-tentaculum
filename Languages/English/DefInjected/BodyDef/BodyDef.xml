@@ -73,10 +73,8 @@
 	<SpawnerBody.corePart.parts.TentacleBeastHead.parts.right_mass_of_tentacles.customLabel>right mass of tentacles</SpawnerBody.corePart.parts.TentacleBeastHead.parts.right_mass_of_tentacles.customLabel>
 
 	<!-- Amor Borer -->
-	<TentacleSnake.label>tentacle snake body</TentacleSnake.label>
-	<TentacleSnake.corePart.parts.left_mass_of_clawed_tentacles.customLabel>left mass of clawed tentacles</TentacleSnake.corePart.parts.left_mass_of_clawed_tentacles.customLabel>
-	<TentacleSnake.corePart.parts.right_mass_of_clawed_tentacles.customLabel>right mass of clawed tentacles</TentacleSnake.corePart.parts.right_mass_of_clawed_tentacles.customLabel>
-	
+	<TentacleWorm.label>tentacle worm body</TentacleWorm.label>
+
 	<!-- Amor Producer -->
 	<ProducerBody.label>Producer body</ProducerBody.label>
 	<ProducerBody.corePart.parts.front_left_tentacle.customLabel>front left tentacle</ProducerBody.corePart.parts.front_left_tentacle.customLabel>

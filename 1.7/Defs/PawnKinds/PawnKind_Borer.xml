@@ -21,7 +21,7 @@
       </li>
     </lifeStages>
 		<abilities>
-			<li>BorerSiegeStrike</li>
+			<li>BorerStrike</li>
 		</abilities>
   </PawnKindDef>
 </Defs>
