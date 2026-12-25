@@ -26,6 +26,7 @@ namespace AmorTentaculum
         public static HediffDef AmorConsort;
         public static HediffDef DefenderEnrage;
         public static HediffDef ValkyrieEnrage;
+        public static HediffDef AbductorVenom;
 
         public static AbilityDef AbilityTentacleUnbirth;
 
@@ -35,6 +36,7 @@ namespace AmorTentaculum
 
         public static PawnKindDef TentacleSquirmer;
         public static PawnKindDef TentacleBorer;
+        public static PawnKindDef TentacleAbductor;
 
         public static ThingDef AmorHunterSpitWeapon;
         public static ThingDef TentacleHunter;
@@ -44,11 +46,14 @@ namespace AmorTentaculum
         public static PawnRelationDef AmorConsortRelation;
 
         public static JobDef AT_BorerDeepDrilling;
+        public static JobDef AT_AbductorCapture;
 
         // These are from base RJW, but we need to reference them.
         public static BodyPartGroupDef ChestBPG;
         public static BodyPartGroupDef AnusBPG;
         public static BodyPartGroupDef GenitalsBPG;
+
+        public static JobDef RapeEnemy;
 
         // These are from base Rimworld, but again, we need them.
         public static BodyPartDef Clavicle;
@@ -76,6 +81,9 @@ namespace AmorTentaculum
         public static WorkGiverDef Mine;
 
         public static DamageDef Blunt;
+
+        public static SoundDef PiercingSpine_Launch;
+
 
         public static TraitDef Masochist;
 

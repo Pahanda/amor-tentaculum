@@ -1,6 +1,140 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-  
+
+	<HediffDef ParentName="DiseaseBase">
+		<defName>AbductorVenom</defName>
+		<isBad>false</isBad>
+		<initialSeverity>1</initialSeverity>
+		<maxSeverity>1</maxSeverity>
+		
+		<!-- Same values as anesthesia for now. -->
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>45000~120000</disappearsAfterTicks>
+				<showRemainingTime>true</showRemainingTime>
+			</li>
+			<li Class="HediffCompProperties_SeverityPerDay">
+				<severityPerDay>-0.8</severityPerDay>
+			</li>
+		</comps>
+
+		<stages>
+			<li>
+				<painFactor>0.95</painFactor>
+				<statOffsets>
+					<Vulnerability>0.25</Vulnerability>
+				</statOffsets>
+				<vomitMtbDays>4</vomitMtbDays>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<setMax>0.9</setMax>
+					</li>
+					<li>
+						<capacity>Manipulation</capacity>
+						<offset>-0.1</offset>
+					</li>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.05</offset>
+					</li>
+				</capMods>
+				<mentalStateGivers>
+					<li>
+						<mentalState>WanderConfused</mentalState>
+						<mtbDays>50</mtbDays>
+					</li>
+				</mentalStateGivers>
+			</li>
+			<li>
+				<minSeverity>0.3</minSeverity>
+				<painFactor>0.9</painFactor>
+				<totalBleedFactor>0.67</totalBleedFactor>
+				<statOffsets>
+					<Vulnerability>0.5</Vulnerability>
+				</statOffsets>
+				<vomitMtbDays>2.5</vomitMtbDays>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<setMax>0.8</setMax>
+					</li>
+					<li>
+						<capacity>Manipulation</capacity>
+						<offset>-0.15</offset>
+					</li>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.1</offset>
+					</li>
+				</capMods>
+				<mentalStateGivers>
+					<li>
+						<mentalState>WanderConfused</mentalState>
+						<mtbDays>50</mtbDays>
+					</li>
+				</mentalStateGivers>
+			</li>
+			<li>
+				<minSeverity>0.6</minSeverity>
+				<painFactor>0.75</painFactor>
+				<totalBleedFactor>0.33</totalBleedFactor>
+				<statOffsets>
+					<Vulnerability>0.5</Vulnerability>
+				</statOffsets>
+				<vomitMtbDays>0.25</vomitMtbDays>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<setMax>0.7</setMax>
+					</li>
+					<li>
+						<capacity>Moving</capacity>
+						<offset>-0.2</offset>
+					</li>
+					<li>
+						<capacity>Manipulation</capacity>
+						<offset>-0.2</offset>
+					</li>
+					<li>
+						<capacity>Talking</capacity>
+						<offset>-0.2</offset>
+					</li>
+					<li>
+						<capacity>Metabolism</capacity>
+						<offset>-0.2</offset>
+					</li>
+					<li>
+						<capacity>Sight</capacity>
+						<offset>-0.15</offset>
+					</li>
+				</capMods>
+				<forgetMemoryThoughtMtbDays>5</forgetMemoryThoughtMtbDays>
+				<mentalStateGivers>
+					<li>
+						<mentalState>WanderConfused</mentalState>
+						<mtbDays>5</mtbDays>
+					</li>
+				</mentalStateGivers>
+			</li>
+			<li>
+				<minSeverity>0.8</minSeverity>
+				<painFactor>0</painFactor>
+				<totalBleedFactor>0.01</totalBleedFactor>
+				<statOffsets>
+					<Vulnerability>1</Vulnerability>
+				</statOffsets>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<setMax>0.01</setMax>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+
+	</HediffDef>
+	
 	<HediffDef ParentName="DiseaseBase">
 		<defName>BodyVagrancy</defName>
 		<hediffClass>HediffWithComps</hediffClass>
@@ -59,23 +193,6 @@
 			</li>
 		</comps>
 	</HediffDef>
-
-	<!--
-	<HediffDef>
-		<defName>aggressive_nature</defName>
-		<label>aggressive nature</label>
-		<labelNoun>aggressive</labelNoun>
-		<description>This creature is geneticly programed by the hive to be more aggressive in it's pursuit of intruders.</description>
-		<stages>
-			<li>
-				<painOffset>-0.70</painOffset>
-				<statOffsets>
-					<MeleeCooldownFactor>-0.2</MeleeCooldownFactor>
-				</statOffsets>
-			</li>
-		</stages>
-	</HediffDef>
-	-->
 
 	<HediffDef>
 		<defName>ReadyToEvolve</defName>

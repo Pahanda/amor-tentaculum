@@ -3,7 +3,6 @@
 	<JobDef>
 		<defName>AT_BorerDeepDrilling</defName>
 		<driverClass>AmorTentaculum.JobDriver_BorerDeepDrilling</driverClass>
-		<reportString>burrowing and drilling.</reportString>
 		<allowOpportunisticPrefix>true</allowOpportunisticPrefix>
 		<modExtensions>
 			<li Class="AmorTentaculum.DefExtension_BorerDeepDrilling">
@@ -13,6 +12,12 @@
 				</skippedResources>
 			</li>
 		</modExtensions>
+	</JobDef>
+
+	<JobDef>
+		<defName>AT_AbductorCapture</defName>
+		<driverClass>AmorTentaculum.JobDriver_AbductorCapture</driverClass>
+		<allowOpportunisticPrefix>true</allowOpportunisticPrefix>
 	</JobDef>
 
 </Defs>
