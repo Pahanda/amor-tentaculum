@@ -492,6 +492,14 @@
 	<AmorServantHost.stages.2.label>industrious</AmorServantHost.stages.2.label>
 
 	<!-- Tentacle hediffs -->
+
+	<AbductorVenom.label>abductor venom</AbductorVenom.label>
+	<AbductorVenom.description>Amor Abductor venom is coursing through this person's body. It accelerates coagulation and numbs the victim's consciousness, making them easier to capture. The venom will wear off after a few hours.</AbductorVenom.description>
+	<AbductorVenom.stages.0.label>wearing off</AbductorVenom.stages.0.label>
+	<AbductorVenom.stages.1.label>shivering</AbductorVenom.stages.1.label>
+	<AbductorVenom.stages.2.label>dizzy</AbductorVenom.stages.2.label>
+	<AbductorVenom.stages.3.label>numb</AbductorVenom.stages.3.label>
+	
 	<AmorLimitedLifespan.label>Unstable Vitals</AmorLimitedLifespan.label>
 	<AmorLimitedLifespan.description>This is a short-lived creature; it will die a few hours after being born.</AmorLimitedLifespan.description>
 	
