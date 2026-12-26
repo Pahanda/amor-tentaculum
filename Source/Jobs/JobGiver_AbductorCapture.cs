@@ -54,6 +54,12 @@ namespace AmorTentaculum
                     LogHelper.DebugLogMessage($"Rejecting pawn {tempPawn.Name} for capture because it's part of the player faction.", LogHelper.LogLevel.Trace);
                     continue;
                 }
+                if (!tempPawn.HostileTo(pawn))
+                {
+                    LogHelper.DebugLogMessage($"Rejecting pawn {tempPawn.Name} for capture because it's not hostile to {pawn.Name}.", LogHelper.LogLevel.Trace);
+                    continue;
+                }
+
                 if (tempPawn.InBed())
                 {
                     LogHelper.DebugLogMessage($"Rejecting pawn {tempPawn.Name} for capture because it's already in bed.", LogHelper.LogLevel.Trace);
