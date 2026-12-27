@@ -70,7 +70,7 @@ namespace AmorTentaculum
                     }, extraPartWidth: 29f);
                     options.Add(r);
 
-                    FloatMenuOption x = new FloatMenuOption($"{"BorerResourceTargetDisable".Translate()}", () =>
+                    FloatMenuOption x = new FloatMenuOption($"{"BorerResourceTargetDisabled".Translate()}", () =>
                     {
                         foreach (object selectedObject in Find.Selector.SelectedObjects)
                         {
