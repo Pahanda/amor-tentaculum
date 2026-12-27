@@ -24,7 +24,7 @@ namespace AmorTentaculum
 
         public new CompProperties_BorerResourceSelection Props => props as CompProperties_BorerResourceSelection;
         public List<ThingDef> validDeepResources = null;
-        public string targetResource = null;
+        public string targetResource = "random";
         public Command_Action command = null;
 
         public override void PostSpawnSetup(bool respawningAfterLoad)
@@ -94,12 +94,12 @@ namespace AmorTentaculum
             foreach (Gizmo gizmo in base.CompGetGizmosExtra())
                 yield return gizmo;
 
-            if (targetResource == "random" || targetResource == null)
+            if (targetResource == "random")
             {
                 command.defaultLabel = $"{"CommandSelectBorerMiningResource".Translate()}: {"BorerResourceTargetRandom".Translate()}";
                 command.icon = random;
             }
-            else if (targetResource == "disabled")
+            else if (targetResource == "disabled" || targetResource == null)
             {
                 command.defaultLabel = $"{"CommandSelectBorerMiningResource".Translate()}: {"BorerResourceTargetDisabled".Translate()}";
                 command.icon = disabled;

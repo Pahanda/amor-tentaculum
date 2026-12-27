@@ -37,9 +37,11 @@ namespace AmorTentaculum
             Comp_BorerResourceSelection comp = pawn.GetComp<Comp_BorerResourceSelection>();
             if (comp.targetResource == null || comp.targetResource == "disabled")
             {
+                LogHelper.DebugLogMessage($"Skipping Deep Drilling jobs for {pawn.Name} as it has been disabled.", LogHelper.LogLevel.Trace);
                 return null;
             } else if (comp.targetResource == "random")
             {
+                LogHelper.DebugLogMessage($"Looking for a random Deep Drilling job for {pawn.Name}...", LogHelper.LogLevel.Trace);
                 if (pawn.Map.deepResourceGrid.ThingDefAt(pawn.Position) != null &&
                     !drillJob.GetModExtension<DefExtension_BorerDeepDrilling>().skippedResources.Contains(pawn.Map.deepResourceGrid.ThingDefAt(pawn.Position)))
                 {
@@ -56,6 +58,7 @@ namespace AmorTentaculum
                 }
             } else
             {
+                LogHelper.DebugLogMessage($"Looking for a {comp.targetResource} Deep Drilling job for {pawn.Name}...", LogHelper.LogLevel.Trace);
                 ThingDef targetResource = ThingDef.Named(comp.targetResource);
                 if (pawn.Map.deepResourceGrid.ThingDefAt(pawn.Position) != null &&
                     (comp.targetResource == "random" || pawn.Map.deepResourceGrid.ThingDefAt(pawn.Position) == targetResource) &&
