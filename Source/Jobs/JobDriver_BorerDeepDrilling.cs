@@ -26,7 +26,7 @@ namespace AmorTentaculum
 
             yield return Toils_Goto.GotoCell(TargetIndex.A, PathEndMode.OnCell);
             Toil toil = Toils_General.Wait((int)(3500f * speedMultiplier));
-            toil.WithEffect(EffecterDefOf.Drill, TargetIndex.A);
+            toil.WithEffect(EffecterDefOf.FillingInCrater, TargetIndex.A);
             yield return toil;
             yield return Toils_General.Do(SubstractAndSpawnResourceWorkSpeedMultiplied);
         }
