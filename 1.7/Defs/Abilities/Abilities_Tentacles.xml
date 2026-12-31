@@ -336,9 +336,7 @@
 
 	<AbilityDef ParentName="AbilityTouchBase">
 		<defName>BorerStrike</defName>
-		<label>borer strike</label>
-		<description>test.</description>
-		<iconPath>Abilities/HyperRegeneration</iconPath>
+		<iconPath>Abilities/Siege_Strike</iconPath>
 		<category>Tentacle</category>
 		<displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
 		<disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
