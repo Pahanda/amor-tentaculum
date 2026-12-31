@@ -31,11 +31,16 @@
       <li Class="VEF.AnimalBehaviours.CompProperties_FixedGender">
         <gender>Male</gender>
       </li>
-			<li Class="VEF.AnimalBehaviours.CompProperties_AnimalProduct">
-				<resourceDef>TentacleLeather</resourceDef>
-				<gatheringIntervalDays>6</gatheringIntervalDays>
-				<resourceAmount>20</resourceAmount>
-				<customResourceString>TentacleLeather</customResourceString>
+			<li Class="AmorTentaculum.CompProperties_ResourceProductionSelection">
+				<productionSet>
+					<products>
+						<li>
+							<targetDef>TentacleLeather</targetDef>
+							<days>6</days>
+							<amount>20</amount>
+						</li>
+					</products>
+				</productionSet>
 			</li>
     </comps>
     <uiIconScale>1.1</uiIconScale>

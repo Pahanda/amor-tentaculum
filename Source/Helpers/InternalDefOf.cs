@@ -47,6 +47,7 @@ namespace AmorTentaculum
 
         public static JobDef AT_BorerDeepDrilling;
         public static JobDef AT_AbductorCapture;
+        public static JobDef AT_JobDef_AnimalResource;
 
         // These are from base RJW, but we need to reference them.
         public static BodyPartGroupDef ChestBPG;

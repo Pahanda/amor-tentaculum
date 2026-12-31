@@ -4,4 +4,8 @@
 	<BorerResourceTargetRandom>Nearest</BorerResourceTargetRandom>
 	<BorerResourceTargetDisabled>Disabled</BorerResourceTargetDisabled>
 
+	<CommandSelectResourceProduction>Production Target</CommandSelectResourceProduction>
+	<ResourceProductSelectionDisabled>Disabled</ResourceProductSelectionDisabled>
+	<ResourceProductionLabel>Producing</ResourceProductionLabel>
+	
 </languageData>

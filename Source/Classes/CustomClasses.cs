@@ -26,6 +26,18 @@ namespace AmorTentaculum
         public BodyPartDef part = new BodyPartDef();
     }
 
+    public class ResourceProduction
+    {
+        public int days = 1;
+        public ThingDef targetDef = null;
+        public int amount = 1;
+    }
+
+    public class ResourceProductionSet
+    {
+        public List<ResourceProduction> products = new List<ResourceProduction>();
+    }
+
     public class MessageSetConditional
     {
         public float threshold = -1f;

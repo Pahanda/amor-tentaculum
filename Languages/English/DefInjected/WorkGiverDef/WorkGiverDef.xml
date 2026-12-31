@@ -4,5 +4,8 @@
 	<DoBillsProduceTentacles.verb>craft tentacle things at</DoBillsProduceTentacles.verb>
 	<DoBillsProduceTentacles.gerund>crafting tentacle things at</DoBillsProduceTentacles.gerund>
 	<HaulToTransformationPod.label>haul resources to transformation pod</HaulToTransformationPod.label>
+	<AT_WorkGiver_AnimalResource.label>gather animal resource</AT_WorkGiver_AnimalResource.label>
+	<AT_WorkGiver_AnimalResource.verb>gather animal resource from</AT_WorkGiver_AnimalResource.verb>
+	<AT_WorkGiver_AnimalResource.gerund>gathering animal resource from</AT_WorkGiver_AnimalResource.gerund>
 
 </languageData>

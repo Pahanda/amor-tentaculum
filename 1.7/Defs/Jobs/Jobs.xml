@@ -20,4 +20,9 @@
 		<allowOpportunisticPrefix>true</allowOpportunisticPrefix>
 	</JobDef>
 
+	<JobDef>
+		<defName>AT_JobDef_AnimalResource</defName>
+		<driverClass>AmorTentaculum.JobDriver_AnimalResource</driverClass>
+	</JobDef>
+
 </Defs>
