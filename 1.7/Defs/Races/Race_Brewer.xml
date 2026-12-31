@@ -1,116 +1,131 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-  <!-- Tentaculum race: TentacleBrewer -->
-  <ThingDef ParentName="AnimalThingBase">
-    <defName>TentacleBrewer</defName>
-    <tradeability>None</tradeability>
-    <statBases>
-      <MoveSpeed>4.2</MoveSpeed>
-      <MarketValue>850</MarketValue>
-      <PsychicSensitivity>1.2</PsychicSensitivity>
-      <ToxicResistance>0.65</ToxicResistance>
-      <ToxicEnvironmentResistance>1</ToxicEnvironmentResistance>
-      <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
-      <ArmorRating_Sharp>0.25</ArmorRating_Sharp>
-      <ArmorRating_Heat>0.5</ArmorRating_Heat>
-      <Flammability>0.3</Flammability>
-      <ComfyTemperatureMin>0</ComfyTemperatureMin>
-      <ComfyTemperatureMax>90</ComfyTemperatureMax>
-      <Wildness>0.7</Wildness>
-      <ToxicResistance>1</ToxicResistance>
-      <ToxicEnvironmentResistance>1</ToxicEnvironmentResistance>
-    </statBases>
-    <tools>
-      <li>
-        <capacities>
-          <li>Blunt</li>
-          <li>Scratch</li>
-        </capacities>
-        <power>12</power>
-        <cooldownTime>2</cooldownTime>
-        <linkedBodyPartsGroup>Legs</linkedBodyPartsGroup>
-      </li>
-    </tools>
-    <comps>
-      <li Class="VEF.AnimalBehaviours.CompProperties_Draftable" />
-      <li Class="VEF.AnimalBehaviours.CompProperties_FixedGender">
-        <gender>Female</gender>
-      </li>
-      <li Class="VEF.AnimalBehaviours.CompProperties_AnimalProduct">
-        <resourceDef>Amornuum</resourceDef>
-        <gatheringIntervalDays>2</gatheringIntervalDays>
-        <resourceAmount>10</resourceAmount>
-        <customResourceString>Amornuum</customResourceString>
-      </li>
-    </comps>
-    <race>
-      <body>BrewerBody</body>
-      <predator>true</predator>
-      <maxPreyBodySize>2</maxPreyBodySize>
-      <baseBodySize>1.8</baseBodySize>
-      <baseHungerRate>1</baseHungerRate>
-      <baseHealthScale>4</baseHealthScale>
-      <foodType>CarnivoreAnimal</foodType>
-      <leatherDef>TentacleLeather</leatherDef>
-      <useMeatFrom>TentacleBroodMother</useMeatFrom>
-      <canReleaseToWild>false</canReleaseToWild>
-      <trainability>Advanced</trainability>
-      <manhunterOnTameFailChance>0.15</manhunterOnTameFailChance>
-      <manhunterOnDamageChance>0.5</manhunterOnDamageChance>
-      <nameOnTameChance>1</nameOnTameChance>
-      <herdMigrationAllowed>false</herdMigrationAllowed>
-      <lifeExpectancy>8</lifeExpectancy>
-      <lifeStageAges>
-        <li>
-          <def>AnimalAdult</def>
-          <minAge>0</minAge>
-          <soundWounded>Pawn_Cobra_Wounded</soundWounded>
-          <soundDeath>Pawn_Cobra_Death</soundDeath>
-          <soundCall>Pawn_Cobra_Call</soundCall>
-          <soundAngry>Pawn_Cobra_Angry</soundAngry>
-        </li>
-      </lifeStageAges>
-      <soundMeleeHitPawn>Pawn_Melee_SmallScratch_HitPawn</soundMeleeHitPawn>
-      <soundMeleeHitBuilding>Pawn_Melee_SmallScratch_HitBuilding</soundMeleeHitBuilding>
-      <soundMeleeMiss>Pawn_Melee_SmallScratch_Miss</soundMeleeMiss>
-      <soundEating>Reptile_Eat</soundEating>
-      <headPosPerRotation>
-        <li>(-0.03, 0, 0.35)</li>
-        <li>(0.03, 0, 0.36)</li>
-        <li>(-0.05, 0, 0.28)</li>
-        <li>(-0.03, 0, 0.36)</li>
-      </headPosPerRotation>
-    </race>
+	<!-- Tentaculum race: TentacleBrewer -->
+	<ThingDef ParentName="AnimalThingBase">
+		<defName>TentacleBrewer</defName>
+		<tradeability>None</tradeability>
+		<statBases>
+			<MoveSpeed>4.2</MoveSpeed>
+			<MarketValue>850</MarketValue>
+			<PsychicSensitivity>1.2</PsychicSensitivity>
+			<ToxicResistance>0.65</ToxicResistance>
+			<ToxicEnvironmentResistance>1</ToxicEnvironmentResistance>
+			<ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+			<ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+			<ArmorRating_Heat>0.5</ArmorRating_Heat>
+			<Flammability>0.3</Flammability>
+			<ComfyTemperatureMin>0</ComfyTemperatureMin>
+			<ComfyTemperatureMax>90</ComfyTemperatureMax>
+			<Wildness>0.7</Wildness>
+			<ToxicResistance>1</ToxicResistance>
+			<ToxicEnvironmentResistance>1</ToxicEnvironmentResistance>
+		</statBases>
+		<tools>
+			<li>
+				<capacities>
+					<li>Blunt</li>
+					<li>Scratch</li>
+				</capacities>
+				<power>12</power>
+				<cooldownTime>2</cooldownTime>
+				<linkedBodyPartsGroup>Legs</linkedBodyPartsGroup>
+			</li>
+		</tools>
+		<comps>
+			<li Class="VEF.AnimalBehaviours.CompProperties_Draftable" />
+			<li Class="VEF.AnimalBehaviours.CompProperties_FixedGender">
+				<gender>Female</gender>
+			</li>
+			<li Class="AmorTentaculum.CompProperties_ResourceProductionSelection">
+				<productionSet>
+					<products>
+						<li>
+							<targetDef>Amornuum</targetDef>
+							<days>2</days>
+							<amount>10</amount>
+						</li>
+						<li>
+							<targetDef>Chemfuel</targetDef>
+							<days>1</days>
+							<amount>15</amount>
+						</li>
+						<li MayRequire="vanillaexpanded.gravship">
+							<targetDef>VGE_Astrofuel</targetDef>
+							<days>1</days>
+							<amount>5</amount>
+						</li>
+					</products>
+				</productionSet>
+			</li>
+		</comps>
+		<race>
+			<body>BrewerBody</body>
+			<predator>true</predator>
+			<maxPreyBodySize>2</maxPreyBodySize>
+			<baseBodySize>1.8</baseBodySize>
+			<baseHungerRate>1</baseHungerRate>
+			<baseHealthScale>4</baseHealthScale>
+			<foodType>CarnivoreAnimal</foodType>
+			<leatherDef>TentacleLeather</leatherDef>
+			<useMeatFrom>TentacleBroodMother</useMeatFrom>
+			<canReleaseToWild>false</canReleaseToWild>
+			<trainability>Advanced</trainability>
+			<manhunterOnTameFailChance>0.15</manhunterOnTameFailChance>
+			<manhunterOnDamageChance>0.5</manhunterOnDamageChance>
+			<nameOnTameChance>1</nameOnTameChance>
+			<herdMigrationAllowed>false</herdMigrationAllowed>
+			<lifeExpectancy>8</lifeExpectancy>
+			<lifeStageAges>
+				<li>
+					<def>AnimalAdult</def>
+					<minAge>0</minAge>
+					<soundWounded>Pawn_Cobra_Wounded</soundWounded>
+					<soundDeath>Pawn_Cobra_Death</soundDeath>
+					<soundCall>Pawn_Cobra_Call</soundCall>
+					<soundAngry>Pawn_Cobra_Angry</soundAngry>
+				</li>
+			</lifeStageAges>
+			<soundMeleeHitPawn>Pawn_Melee_SmallScratch_HitPawn</soundMeleeHitPawn>
+			<soundMeleeHitBuilding>Pawn_Melee_SmallScratch_HitBuilding</soundMeleeHitBuilding>
+			<soundMeleeMiss>Pawn_Melee_SmallScratch_Miss</soundMeleeMiss>
+			<soundEating>Reptile_Eat</soundEating>
+			<headPosPerRotation>
+				<li>(-0.03, 0, 0.35)</li>
+				<li>(0.03, 0, 0.36)</li>
+				<li>(-0.05, 0, 0.28)</li>
+				<li>(-0.03, 0, 0.36)</li>
+			</headPosPerRotation>
+		</race>
 		<killedLeavings>
 			<BossLarvaBrewer>1</BossLarvaBrewer>
 		</killedLeavings>
-    <tradeTags>
-      <li>AnimalUncommon</li>
-      <li>AnimalFighter</li>
-    </tradeTags>
-   <modExtensions>
-     <li Class="AmorTentaculum.AmorTentaculumRaceExtension" />
-   </modExtensions>
-  </ThingDef>
-  <rjw.RaceGroupDef>
-    <defName>TentacleBrewerRJW</defName>
-    <raceNames>
-      <li>TentacleBrewer</li>
-    </raceNames>
-    <anuses>
-      <li>TentacleAnus</li>
-    </anuses>
-    <femaleBreasts>
-      <li>TentacleBreasts</li>
-    </femaleBreasts>
-    <femaleGenitals>
-      <li>TentacleVagina</li>
-    </femaleGenitals>
-    <maleBreasts />
-    <maleGenitals />
-    <hasSingleGender>true</hasSingleGender>
-    <hasSexNeed>true</hasSexNeed>
-    <hasFertility>false</hasFertility>
-    <hasPregnancy>false</hasPregnancy>
-  </rjw.RaceGroupDef>
+		<tradeTags>
+			<li>AnimalUncommon</li>
+			<li>AnimalFighter</li>
+		</tradeTags>
+		<modExtensions>
+			<li Class="AmorTentaculum.AmorTentaculumRaceExtension" />
+		</modExtensions>
+	</ThingDef>
+	<rjw.RaceGroupDef>
+		<defName>TentacleBrewerRJW</defName>
+		<raceNames>
+			<li>TentacleBrewer</li>
+		</raceNames>
+		<anuses>
+			<li>TentacleAnus</li>
+		</anuses>
+		<femaleBreasts>
+			<li>TentacleBreasts</li>
+		</femaleBreasts>
+		<femaleGenitals>
+			<li>TentacleVagina</li>
+		</femaleGenitals>
+		<maleBreasts />
+		<maleGenitals />
+		<hasSingleGender>true</hasSingleGender>
+		<hasSexNeed>true</hasSexNeed>
+		<hasFertility>false</hasFertility>
+		<hasPregnancy>false</hasPregnancy>
+	</rjw.RaceGroupDef>
 </Defs>

@@ -65,5 +65,15 @@
 			<li>Manipulation</li>
 		</requiredCapacities>
 	</WorkGiverDef>
+
+	<WorkGiverDef>
+		<defName>AT_WorkGiver_AnimalResource</defName>
+		<giverClass>AmorTentaculum.WorkGiver_AnimalResource</giverClass>
+		<workType>Handling</workType>
+		<priorityInType>85</priorityInType>
+		<requiredCapacities>
+			<li>Manipulation</li>
+		</requiredCapacities>
+	</WorkGiverDef>
 	
 </Defs>

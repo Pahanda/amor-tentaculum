@@ -34,7 +34,11 @@
       <HintPath>..\..\..\..\..\workshop\content\294100\3112549163\1.7\Assemblies\EBSGFramework.dll</HintPath>
 			<Private>False</Private>
     </Reference>
-    <Reference Include="RJW">
+		<Reference Include="VEF">
+			<HintPath>..\..\..\..\..\workshop\content\294100\2023507013\1.7\Assemblies\VEF.dll</HintPath>
+			<Private>False</Private>
+		</Reference>
+		<Reference Include="RJW">
       <HintPath>..\..\rjw\1.6\Assemblies\RJW.dll</HintPath>
 			<Private>False</Private>
     </Reference>
