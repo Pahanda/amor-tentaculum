@@ -10,7 +10,6 @@ namespace AmorTentaculum
     public class CompProperties_ResourceProductionSelection : CompProperties
     {
         public CompProperties_ResourceProductionSelection() => compClass = typeof(Comp_ResourceProductionSelection);
-        public bool hideOnWildAnimals = true;
         public ResourceProductionSet productionSet = new ResourceProductionSet();
     }
 
@@ -20,8 +19,8 @@ namespace AmorTentaculum
 
         private static readonly Texture2D disabled = ContentFinder<Texture2D>.Get("UI/Forbidden");
 
-        public new CompProperties_ResourceProductionSelection Props => props as CompProperties_ResourceProductionSelection;
-        private string currentResource = "disabled";
+        public CompProperties_ResourceProductionSelection Props => props as CompProperties_ResourceProductionSelection;
+        private string currentResource = "uninitialized";
         private ThingDef currentResourceDef = null;
         private int currentProductionDays = -1;
         private int currentProductionAmount = -1;
@@ -31,24 +30,37 @@ namespace AmorTentaculum
         {
             base.PostSpawnSetup(respawningAfterLoad);
 
-            // Default production target is the first in the provided list.  So let's start with that.
-            try
+            if (currentResource != "uninitialized" && currentResource != "disabled")
             {
-                ResourceProduction defaultSet = Props.productionSet.products[0];
-                if (defaultSet == null)
+                LogHelper.DebugLogMessage($"Loading saved resource production for pawn {this.parent?.LabelCap}. Target: {currentResourceDef?.defName}, Days: {currentProductionDays}, Amount: {currentProductionAmount}, Fullness: {fullness.ToStringPercent()}", LogHelper.LogLevel.Trace);
+            }
+            else if (currentResource == "disabled")
+            {
+                LogHelper.DebugLogMessage($"Loading saved resource production for pawn {this.parent?.LabelCap}. Production is disabled.", LogHelper.LogLevel.Trace);
+            } else
+            {
+                // First spawn or no saved data. Our default production target is the first in the provided list.  So let's start with that.
+                try
                 {
-                    LogHelper.DebugLogMessage($"Cannot default production target for pawn {this.parent?.LabelShortCap} (did you forget to provide one?).", LogHelper.LogLevel.Error);
-                }
-                else {
-                    currentResourceDef = defaultSet.targetDef;
-                    currentResource = currentResourceDef.defName;
-                    currentProductionDays = defaultSet.days;
-                    currentProductionAmount = defaultSet.amount;
-                }
+                    ResourceProduction defaultSet = Props.productionSet.products[0];
+                    if (defaultSet == null)
+                    {
+                        LogHelper.DebugLogMessage($"Cannot default production target for pawn {this.parent?.LabelCap} (did you forget to provide one?).", LogHelper.LogLevel.Error);
+                    }
+                    else
+                    {
+                        LogHelper.DebugLogMessage($"Loading default production target for pawn {this.parent?.LabelCap}. Target: {defaultSet.targetDef.defName}, Days: {defaultSet.days}, Amount: {defaultSet.amount}", LogHelper.LogLevel.Trace);
+                        currentResourceDef = defaultSet.targetDef;
+                        currentResource = currentResourceDef.defName;
+                        currentProductionDays = defaultSet.days;
+                        currentProductionAmount = defaultSet.amount;
+                    }
 
-            } catch (Exception ex)
-            {
-                LogHelper.DebugLogMessage($"Error loading initial default production target (did you forget to provide one?): {ex.Message}", LogHelper.LogLevel.Error);
+                }
+                catch (Exception ex)
+                {
+                    LogHelper.DebugLogMessage($"Error loading initial default production target (did you forget to provide one?): {ex.Message}", LogHelper.LogLevel.Error);
+                }
             }
 
             // Set up gizmo.
@@ -67,6 +79,7 @@ namespace AmorTentaculum
                             {
                                 if (selectedObject is Thing thing)
                                 {
+                                    LogHelper.DebugLogMessage($"Changed production target for pawn {thing.LabelCap} to {thingDef.defName}. Days: {resourceSet.days}, Amount: {resourceSet.amount}", LogHelper.LogLevel.Trace);
                                     currentResource = thingDef.defName;
                                     currentResourceDef = thingDef;
                                     currentProductionAmount = resourceSet.amount;
@@ -88,6 +101,7 @@ namespace AmorTentaculum
                                 currentResourceDef = null;
                                 currentProductionAmount = -1;
                                 currentProductionDays = -1;
+                                LogHelper.DebugLogMessage($"Disabled production target for pawn {thing.LabelCap}.", LogHelper.LogLevel.Trace);
                             }
                         }
                     }, extraPartWidth: 29f);
@@ -106,7 +120,7 @@ namespace AmorTentaculum
             // This is only valid for player-controlled pawns!
             if (!(this.parent?.Faction != Faction.OfPlayerSilentFail))
             {
-                if (currentResource == "disabled" || currentResource == null)
+                if (currentResource == "disabled" || currentResource == "uninitialized" || currentResource == null)
                 {
                     command.defaultLabel = $"{"CommandSelectResourceProduction".Translate()}: {"ResourceProductSelectionDisabled".Translate()}";
                     command.icon = disabled;
@@ -121,7 +135,7 @@ namespace AmorTentaculum
                         command.iconAngle = def.uiIconAngle;
                         command.iconOffset = def.uiIconOffset;
                     }
-                    catch (Exception ex)
+                    catch
                     {
                         LogHelper.DebugLogMessage($"Error in resource gizmo construction: cannot find ThingDef for Target Resource '{currentResource}'. Defaulting to disabled.", LogHelper.LogLevel.Error);
                         command.defaultLabel = $"{"CommandSelectResourceProduction".Translate()}: {"ResourceProductSelectionDisabled".Translate()}";
@@ -135,7 +149,7 @@ namespace AmorTentaculum
         public override void PostExposeData()
         {
             base.PostExposeData();
-            Scribe_Values.Look(ref currentResource, "currentResource", "disabled");
+            Scribe_Values.Look(ref currentResource, "currentResource", "uninitialized");
             Scribe_Defs.Look<ThingDef>(ref currentResourceDef, "currentResourceDef");
             Scribe_Values.Look(ref currentProductionAmount, "currentProductionAmount", -1);
             Scribe_Values.Look(ref currentProductionDays, "currentProductionDays", -1);
@@ -192,7 +206,14 @@ namespace AmorTentaculum
             if (Active)
             {
                 // Only tick this for tame animals. Skip otherwise.
-                if (this.parent?.Faction != Faction.OfPlayerSilentFail) {
+                if (this.parent?.Faction == Faction.OfPlayerSilentFail) {
+                    
+                    /*
+                    if (Rand.Chance(0.0001f)) {
+                        LogHelper.DebugLogMessage($"TICK: Resource production for pawn {this.parent?.LabelCap} is progressing. Target: {currentResourceDef?.defName}, Days: {currentProductionDays}, Amount: {currentProductionAmount}, Fullness: {fullness.ToStringPercent()}", LogHelper.LogLevel.Trace);
+                    }
+                    */
+
                     float num = 1f / (float)(currentProductionDays * 60000);
                     if (parent is Pawn pawn)
                     {
