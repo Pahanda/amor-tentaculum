@@ -323,7 +323,7 @@ Targets another Host to transfer stored Tentacles.
 
 ## Slime Spray
 
-Ejects a conical spray of Tentacle Slime from the host's mouth, which covers a large area.  It does some damage to what it strikes, but also puts out fires.
+Ejects a conical spray of Tentacle Slime from the host's mouth, which covers a large area.  Puts out fires and slows whatever it hits.
 
 ## Squirmer Assistance
 

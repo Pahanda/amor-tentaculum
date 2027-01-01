@@ -12,9 +12,9 @@
       <ArmorRating_Blunt>0.4</ArmorRating_Blunt>
       <ArmorRating_Sharp>0.3</ArmorRating_Sharp>
       <ArmorRating_Heat>0.45</ArmorRating_Heat>
-      <Flammability>0.4</Flammability>
-      <ComfyTemperatureMin>0</ComfyTemperatureMin>
-      <ComfyTemperatureMax>90</ComfyTemperatureMax>
+      <Flammability>0.35</Flammability>
+      <ComfyTemperatureMin>-15</ComfyTemperatureMin>
+      <ComfyTemperatureMax>75</ComfyTemperatureMax>
       <Wildness>0.65</Wildness>
     </statBases>
     <comps>
@@ -50,7 +50,7 @@
       <maxPreyBodySize>1.5</maxPreyBodySize>
       <baseBodySize>1.6</baseBodySize>
       <baseHungerRate>0.25</baseHungerRate>
-      <baseHealthScale>1.5</baseHealthScale>
+      <baseHealthScale>3</baseHealthScale>
       <foodType>CarnivoreAnimal</foodType>
       <leatherDef>TentacleLeather</leatherDef>
       <useMeatFrom>TentacleBroodMother</useMeatFrom>

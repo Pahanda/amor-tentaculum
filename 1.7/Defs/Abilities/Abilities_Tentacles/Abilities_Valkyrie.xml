@@ -67,6 +67,12 @@
 		<jobDef>CastAbilityOnThing</jobDef>
 		<comps>
 			<li Class="AmorTentaculum.CompProperties_AbilityConsortLink" />
+			<li Class="EBSGFramework.CompProperties_AbilityAbilityValidator">
+				<casterHasNoneOfHediffs>
+					<li>AmorConsort</li>
+				</casterHasNoneOfHediffs>
+				<hideGizmo>true</hideGizmo>
+			</li>
 		</comps>
 	</AbilityDef>
 

@@ -22,6 +22,22 @@
             <li MayRequire="Ludeon.RimWorld.Ideology">AmorTentaculum_Despised</li>
           </value>
         </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThoughtDef[defName="FleshWhip"]/nullifyingTraits</xpath>
+          <value>
+            <li>Masochist</li>
+            <li>Nymphomaniac</li>
+            <li>Zoophile</li>
+            <li>TentacleLover</li>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThoughtDef[defName="FleshWhip"]/nullifyingPrecepts</xpath>
+          <value>
+            <li MayRequire="Ludeon.RimWorld.Ideology">AmorTentaculum_Accepted</li>
+            <li MayRequire="Ludeon.RimWorld.Ideology">AmorTentaculum_Despised</li>
+          </value>
+        </li>
       </operations>
     </match>
   </Operation>

@@ -4,34 +4,10 @@
   <BodyDef>
     <defName>AbductorBody</defName>
     <corePart>
-      <def>Torso</def>
+      <def>Shell</def>
       <height>Middle</height>
       <depth>Outside</depth>
-      <groups>
-        <li>Torso</li>
-      </groups>
       <parts>
-        <li>
-          <def>Ribcage</def>
-          <coverage>0.036</coverage>
-          <depth>Inside</depth>
-        </li>
-        <li>
-          <def>Sternum</def>
-          <coverage>0.015</coverage>
-          <depth>Inside</depth>
-        </li>
-        <li>
-          <def>Pelvis</def>
-          <coverage>0.025</coverage>
-          <height>Bottom</height>
-          <depth>Inside</depth>
-        </li>
-        <li>
-          <def>Spine</def>
-          <coverage>0.025</coverage>
-          <depth>Inside</depth>
-        </li>
         <li>
           <def>Stomach</def>
           <coverage>0.025</coverage>

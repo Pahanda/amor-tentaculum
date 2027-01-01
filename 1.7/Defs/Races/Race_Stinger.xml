@@ -13,8 +13,8 @@
       <ArmorRating_Sharp>0.15</ArmorRating_Sharp>
       <ArmorRating_Heat>0.30</ArmorRating_Heat>
       <Flammability>0.5</Flammability>
-      <ComfyTemperatureMin>0</ComfyTemperatureMin>
-      <ComfyTemperatureMax>90</ComfyTemperatureMax>
+      <ComfyTemperatureMin>-7</ComfyTemperatureMin>
+      <ComfyTemperatureMax>61</ComfyTemperatureMax>
       <Wildness>0.45</Wildness>
     </statBases>
     <uiIconScale>0.8</uiIconScale>

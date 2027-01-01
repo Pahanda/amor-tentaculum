@@ -9,7 +9,7 @@
 		<possessionCount>1</possessionCount>
 		<techLevel>Industrial</techLevel>
 		<graphicData>
-			<texPath>Things/Items/Apparel/TentacleCollar_south</texPath>
+			<texPath>Things/Items/Apparel/TentacleCollar</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>0.8</drawSize>
 		</graphicData>

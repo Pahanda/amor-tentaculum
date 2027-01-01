@@ -6,6 +6,7 @@
     <race>TentacleWarWomb</race>
 		<defaultFactionDef>Tentacles</defaultFactionDef>
     <combatPower>180</combatPower>
+    <isBoss>true</isBoss>
     <canArriveManhunter>false</canArriveManhunter>
     <ecoSystemWeight>0.15</ecoSystemWeight>
     <lifeStages>

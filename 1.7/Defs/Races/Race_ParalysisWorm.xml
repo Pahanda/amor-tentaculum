@@ -10,9 +10,9 @@
       <ToxicResistance>0.2</ToxicResistance>
       <ArmorRating_Sharp>0.1</ArmorRating_Sharp>
       <ArmorRating_Heat>0.3</ArmorRating_Heat>
-      <Flammability>0.5</Flammability>
-      <ComfyTemperatureMin>34</ComfyTemperatureMin>
-      <ComfyTemperatureMax>100</ComfyTemperatureMax>
+      <Flammability>0.4</Flammability>
+      <ComfyTemperatureMin>8</ComfyTemperatureMin>
+      <ComfyTemperatureMax>62</ComfyTemperatureMax>
       <Wildness>0</Wildness>
     </statBases>
     <uiIconScale>1.1</uiIconScale>

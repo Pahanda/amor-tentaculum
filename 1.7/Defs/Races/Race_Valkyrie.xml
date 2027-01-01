@@ -13,8 +13,8 @@
       <ArmorRating_Sharp>0.35</ArmorRating_Sharp>
       <ArmorRating_Heat>0.6</ArmorRating_Heat>
       <Flammability>0.2</Flammability>
-      <ComfyTemperatureMin>0</ComfyTemperatureMin>
-      <ComfyTemperatureMax>90</ComfyTemperatureMax>
+      <ComfyTemperatureMin>-18</ComfyTemperatureMin>
+      <ComfyTemperatureMax>58</ComfyTemperatureMax>
       <Wildness>0.75</Wildness>
     </statBases>
     <uiIconScale>1.2</uiIconScale>
@@ -24,9 +24,9 @@
           <li>Blunt</li>
           <li>Scratch</li>
         </capacities>
-        <power>24</power>
+        <power>20</power>
         <cooldownTime>1.6</cooldownTime>
-        <linkedBodyPartsGroup>DefenderBackTentacles</linkedBodyPartsGroup>
+        <linkedBodyPartsGroup>BackTentacles</linkedBodyPartsGroup>
       </li>
     </tools>
     <comps>
@@ -39,9 +39,9 @@
       <body>ValkyrieBody</body>
       <predator>true</predator>
       <maxPreyBodySize>2.5</maxPreyBodySize>
-      <baseBodySize>1.4</baseBodySize>
+      <baseBodySize>1.3</baseBodySize>
       <baseHungerRate>1</baseHungerRate>
-      <baseHealthScale>2.5</baseHealthScale>
+      <baseHealthScale>3.5</baseHealthScale>
       <foodType>CarnivoreAnimal</foodType>
       <leatherDef>TentacleLeather</leatherDef>
       <useMeatFrom>TentacleBroodMother</useMeatFrom>
@@ -51,7 +51,7 @@
       <manhunterOnDamageChance>0.75</manhunterOnDamageChance>
       <nameOnTameChance>1</nameOnTameChance>
       <herdMigrationAllowed>false</herdMigrationAllowed>
-      <lifeExpectancy>10</lifeExpectancy>
+      <lifeExpectancy>45</lifeExpectancy>
       <lifeStageAges>
         <li>
           <def>AnimalAdult</def>

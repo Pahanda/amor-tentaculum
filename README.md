@@ -14,7 +14,7 @@ For the moment, we do not promise any sort of forwards-compatibility; we will lo
 
 We also do not recommend upgrading from the old 1.6 version of the mod to this version. Enough has changed that this will **absolutely** break your save.
 
-Finally, this mod is being developed exclusively for the 1.7 RimWorld client (which is currently on an "unstable beta" build). While it may work on the 1.6 client, we do not promise this, nor can we support any attempts to get it working.
+Finally, this mod is being developed exclusively for the 1.7 RimWorld client. While it may work on the 1.6 client, we do not promise this, nor can we support any attempts to get it working.
 
 # Credits
 

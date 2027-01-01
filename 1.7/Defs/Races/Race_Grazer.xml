@@ -11,10 +11,10 @@
       <ToxicResistance>0.25</ToxicResistance>
       <ArmorRating_Blunt>0.2</ArmorRating_Blunt>
       <ArmorRating_Sharp>0.15</ArmorRating_Sharp>
-      <ArmorRating_Heat>0.30</ArmorRating_Heat>
-      <Flammability>0.25</Flammability>
-      <ComfyTemperatureMin>0</ComfyTemperatureMin>
-      <ComfyTemperatureMax>90</ComfyTemperatureMax>
+      <ArmorRating_Heat>0.35</ArmorRating_Heat>
+      <Flammability>0.2</Flammability>
+      <ComfyTemperatureMin>-5</ComfyTemperatureMin>
+      <ComfyTemperatureMax>70</ComfyTemperatureMax>
       <Wildness>0</Wildness>
     </statBases>
 		<tools>
@@ -62,7 +62,7 @@
       <nameOnTameChance>1</nameOnTameChance>
       <herdMigrationAllowed>false</herdMigrationAllowed>
       <gestationPeriodDays>6.66</gestationPeriodDays>
-      <lifeExpectancy>22</lifeExpectancy>
+      <lifeExpectancy>15</lifeExpectancy>
       <lifeStageAges>
         <li>
           <def>AnimalAdult</def>

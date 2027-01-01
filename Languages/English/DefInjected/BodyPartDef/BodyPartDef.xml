@@ -11,6 +11,7 @@
 	<LargeTentacle.label>large tentacle</LargeTentacle.label>
 	<TentacleStinger.label>stinger</TentacleStinger.label>
 	<BrewerChemicalOrgan.label>chemical organ</BrewerChemicalOrgan.label>
-	
-	
+	<TongueTentacle.label>tongue tentacle</TongueTentacle.label>
+	<LargeTentacleShell.label>shell</LargeTentacleShell.label>
+
 </languageData>

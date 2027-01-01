@@ -1,0 +1,54 @@
+<Defs>
+
+	<AbilityDef ParentName="AbilityTouchBase">
+		<defName>AbilityTentacleUnbirth</defName>
+		<iconPath>Abilities/ButtVore</iconPath>
+		<category>Tentacle</category>
+		<displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+		<disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+		<cooldownTicksRange>5</cooldownTicksRange>
+		<aiCanUse>true</aiCanUse>
+		<hostile>false</hostile>
+		<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+		<verbProperties>
+			<verbClass>Verb_CastAbilityTouch</verbClass>
+			<drawAimPie>false</drawAimPie>
+			<range>1</range>
+			<warmupTime>2</warmupTime>
+			<soundCast>AcidSpray_Resolve</soundCast>
+			<targetParams>
+				<canTargetPawns>true</canTargetPawns>
+			</targetParams>
+		</verbProperties>
+		<comps>
+			<li Class="EBSGFramework.CompProperties_AbilityGiveResource">
+				<amount>0.01</amount>
+				<mainResourceGene>HostTentacleNeed</mainResourceGene>
+			</li>
+			<li Class="EBSGFramework.CompProperties_AbilityAbilityValidator">
+				<targetHasAnyOfHediffs>
+					<li>TentacleStorage</li>
+				</targetHasAnyOfHediffs>
+				<targetHasNoneOfHediffs>
+					<li>FullOfTentacles</li>
+				</targetHasNoneOfHediffs>
+			</li>
+			<li Class="EBSGFramework.CompProperties_AbilityGiveMultipleHediffs">
+				<hediffsToGive>
+					<li>
+						<hediffDef>TentacleSacrifice</hediffDef>
+						<onlyApplyToSelf>true</onlyApplyToSelf>
+						<replaceExisting>false</replaceExisting>
+						<bodyParts>
+							<li>Brain</li>
+						</bodyParts>
+					</li>
+				</hediffsToGive>
+			</li>
+			<li Class="CompProperties_AbilityFleckOnTarget">
+				<fleckDef>Heart</fleckDef>
+			</li>
+		</comps>
+	</AbilityDef>
+	
+</Defs>

@@ -1,0 +1,39 @@
+<Defs>
+
+	<AbilityDef ParentName="AbilityTouchBase">
+		<defName>BorerStrike</defName>
+		<iconPath>Abilities/BlastingStrike</iconPath>
+		<category>Tentacle</category>
+		<displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+		<disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+		<cooldownTicksRange>15000</cooldownTicksRange>
+		<aiCanUse>true</aiCanUse>
+		<hostile>true</hostile>
+		<casterMustBeCapableOfViolence>true</casterMustBeCapableOfViolence>
+		<verbProperties>
+		<verbClass>Verb_CastAbilityTouch</verbClass>
+			<drawAimPie>false</drawAimPie>
+			<range>10</range>
+			<warmupTime>0.5</warmupTime>
+			<targetParams>
+				<canTargetSelf>false</canTargetSelf>
+				<canTargetLocations>true</canTargetLocations>
+			</targetParams>
+		</verbProperties>
+		<comps>
+			<li Class="EBSGFramework.CompProperties_EBSGBlast">
+				<explosion>
+   					<radius>1.9</radius>
+					<damageDef>Thump</damageDef>
+					<damageAmount>20</damageAmount>
+					<armorPenetration>0.2</armorPenetration>
+					<explosionSound>Foam_Impact</explosionSound>
+					<postExplosionThing>Filth_RubbleRock</postExplosionThing>
+					<postExplosionThingChance>0.65</postExplosionThingChance>
+
+				</explosion>
+			</li>
+		</comps>
+	</AbilityDef>
+	
+</Defs>

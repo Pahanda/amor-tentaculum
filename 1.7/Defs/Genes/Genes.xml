@@ -35,7 +35,6 @@
 			<li>TentacleIngest</li>
 			<li>TentacleExpel</li>
 			<li>TentacleTransfer</li>
-			<li>TCumSpray</li>
 			<li>IncubateAmorBroodMotherEgg</li>
 			<li>QueenSummonAmorDrone</li>
 		</abilities>
@@ -335,7 +334,6 @@
 			<li>TentacleIngest</li>
 			<li>TentacleExpel</li>
 			<li>TentacleTransfer</li>
-			<li>TCumSpray</li>
 		</abilities>
 		<modExtensions>
 			<li Class="EBSGFramework.EBSGExtension">

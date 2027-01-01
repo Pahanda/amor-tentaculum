@@ -12,9 +12,9 @@
       <ArmorRating_Blunt>0.3</ArmorRating_Blunt>
       <ArmorRating_Sharp>0.15</ArmorRating_Sharp>
       <ArmorRating_Heat>0.35</ArmorRating_Heat>
-      <Flammability>0.5</Flammability>
-      <ComfyTemperatureMin>0</ComfyTemperatureMin>
-      <ComfyTemperatureMax>90</ComfyTemperatureMax>
+      <Flammability>0.4</Flammability>
+      <ComfyTemperatureMin>-10</ComfyTemperatureMin>
+      <ComfyTemperatureMax>65</ComfyTemperatureMax>
       <Wildness>0.45</Wildness>
     </statBases>
     <uiIconScale>1.1</uiIconScale>
@@ -59,7 +59,6 @@
     </race>
     <tradeTags>
       <li>AnimalUncommon</li>
-      <li>AnimalFarm</li>
     </tradeTags>
    <modExtensions>
      <li Class="AmorTentaculum.AmorTentaculumRaceExtension" />

@@ -21,7 +21,6 @@
 					<IncomingDamageFactor>-0.1</IncomingDamageFactor>
 					<SexFrequency>0.1</SexFrequency>
 				</statOffsets>
-				<regeneration>200</regeneration>
 				<totalBleedFactor>0.5</totalBleedFactor>
 			</li>
 			<li>
@@ -238,7 +237,6 @@
 		</comps>
 		<stages>
 			<li>
-				<label>Covered in Cum and Tentacles</label>
 				<statOffsets>
 					<Vulnerability>0.5</Vulnerability>
 					<SexFrequency>1</SexFrequency>

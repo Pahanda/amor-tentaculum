@@ -6,18 +6,19 @@
     <race>TentacleDefender</race>
 		<defaultFactionDef>Tentacles</defaultFactionDef>
     <combatPower>500</combatPower>
+    <isBoss>true</isBoss>
     <canArriveManhunter>false</canArriveManhunter>
     <ecoSystemWeight>0.15</ecoSystemWeight>
     <lifeStages>
       <li>
         <bodyGraphicData>
           <texPath>Things/Pawns/Defender/Defender</texPath>
-          <drawSize>2.3</drawSize>
+          <drawSize>2.2</drawSize>
           <drawOffset>(0, 0, 0.45)</drawOffset>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
           <texPath>Things/Pawn/Animal/Cobra/Dessicated_Cobra</texPath>
-          <drawSize>2.3</drawSize>
+          <drawSize>2.2</drawSize>
           <drawOffset>(0, 0, 0.45)</drawOffset>
         </dessicatedBodyGraphicData>
       </li>

@@ -1,0 +1,113 @@
+<Defs>
+	<AbilityDef>
+		<defName>BrewerToxGasMortar</defName>
+		<iconPath>Abilities/SlimeSpray</iconPath>
+		<category>Tentacle</category>
+		<targetRequired>true</targetRequired>
+		<cooldownTicksRange>3000</cooldownTicksRange>
+		<aiCanUse>true</aiCanUse>
+		<ai_IsOffensive>true</ai_IsOffensive>
+		<hostile>true</hostile>
+		<verbProperties>
+			<verbClass>Verb_CastAbility</verbClass>
+			<range>35</range>
+			<minRange>6.9</minRange>
+			<warmupTime>3</warmupTime>
+			<soundCast>Explosion_FirefoamPopper</soundCast>
+			<requireLineOfSight>false</requireLineOfSight>
+			<targetParams>
+				<canTargetPawns>true</canTargetPawns>
+				<canTargetAnimals>true</canTargetAnimals>
+				<canTargetLocations>true</canTargetLocations>
+			</targetParams>
+		</verbProperties>
+		<comps>
+			<li Class="CompProperties_AbilityLaunchProjectile">
+				<projectileDef>BrewerToxGasMortarShell</projectileDef>
+			</li>
+		</comps>
+	</AbilityDef>
+
+	<AbilityDef>
+		<defName>BrewerChemfuelSpew</defName>
+		<description>.</description>
+		<iconPath>Abilities/SlimeSpray</iconPath>
+		<cooldownTicksRange>3000</cooldownTicksRange>
+		<aiCanUse>True</aiCanUse>
+		<ai_IsIncendiary>true</ai_IsIncendiary>
+		<casterMustBeCapableOfViolence>True</casterMustBeCapableOfViolence>
+		<warmupStartSound>FoamSpray_Warmup</warmupStartSound>
+		<verbProperties>
+			<verbClass>Verb_CastAbility</verbClass>
+			<range>6.9</range>
+			<warmupTime>2</warmupTime>
+			<soundCast>FireSpew_Resolve</soundCast>
+			<targetParams>
+				<canTargetPawns>true</canTargetPawns>
+				<canTargetAnimals>true</canTargetAnimals>
+				<canTargetLocations>True</canTargetLocations>
+			</targetParams>
+		</verbProperties>
+		<comps>
+			<li Class="EBSGFramework.CompProperties_AbilitySpew">
+				<range>6.9</range>
+				<damage>Extinguish</damage>
+				<filthDef>Filth_Fuel</filthDef>
+				<fireChance>0.7</fireChance>
+				<angle>120</angle>
+			</li>
+		</comps>
+	</AbilityDef>
+
+	<AbilityDef>
+		<defName>BrewerAcidBurst</defName>
+    		<jobDef>CastAbilityOnThingWithoutWeapon</jobDef>
+		<iconPath>Abilities/SlimeSpray</iconPath>
+		<category>Tentacle</category>
+		<cooldownTicksRange>3000</cooldownTicksRange>
+		<aiCanUse>true</aiCanUse>
+		<ai_SearchAOEForTargets>true</ai_SearchAOEForTargets>
+		<targetRequired>false</targetRequired>
+		<hostile>true</hostile>
+		<verbProperties>
+			<verbClass>Verb_CastAbility</verbClass>
+			<range>2.5</range>
+			<warmupTime>0.5</warmupTime>
+			<requireLineOfSight>false</requireLineOfSight>
+			<soundCast>Explosion_FirefoamPopper</soundCast>
+			<targetParams>
+				<canTargetSelf>true</canTargetSelf>
+			</targetParams>
+		</verbProperties>
+		<comps>
+			<li Class="EBSGFramework.CompProperties_EBSGBurst">
+				<explosion>
+					<radius>2.5</radius>
+					<damageAmount>5</damageAmount>
+					<damageDef>TentacleAcidDamage</damageDef>
+					<postExplosionThing>Filth_SpentAcid</postExplosionThing>
+					<postExplosionThingChance>0.4</postExplosionThingChance>
+				</explosion>
+			</li>
+		</comps>
+	</AbilityDef>
+
+	<DamageDef>
+		<defName>TentacleAcidDamage</defName>
+		<label>acid</label>
+		<workerClass>DamageWorker_AddInjury</workerClass>
+		<externalViolence>true</externalViolence>
+		<deathMessage>{0} has been corroded to death.</deathMessage>
+		<hediff>VEF_AcidBurn</hediff>
+		<additionalHediffs>
+			<li>
+				<hediff>VEF_AcidBuildup</hediff>
+				<severityPerDamageDealt>0.1</severityPerDamageDealt>
+			</li>
+		</additionalHediffs>
+		<isRanged>true</isRanged>
+		<harmAllLayersUntilOutside>true</harmAllLayersUntilOutside>
+		<armorCategory>Heat</armorCategory>
+	</DamageDef>
+
+</Defs>

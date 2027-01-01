@@ -6,7 +6,7 @@
     <devNote>misc</devNote>
     <tradeability>None</tradeability>
     <statBases>
-      <MoveSpeed>4.2</MoveSpeed>
+      <MoveSpeed>4</MoveSpeed>
       <MarketValue>950</MarketValue>
       <PsychicSensitivity>1.1</PsychicSensitivity>
       <ToxicResistance>0.2</ToxicResistance>
@@ -14,8 +14,8 @@
       <ArmorRating_Sharp>0.25</ArmorRating_Sharp>
       <ArmorRating_Heat>0.5</ArmorRating_Heat>
       <Flammability>0.35</Flammability>
-      <ComfyTemperatureMin>0</ComfyTemperatureMin>
-      <ComfyTemperatureMax>90</ComfyTemperatureMax>
+      <ComfyTemperatureMin>-15</ComfyTemperatureMin>
+      <ComfyTemperatureMax>65</ComfyTemperatureMax>
       <Wildness>0</Wildness>
       <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">2</VacuumResistance>
     </statBases>
@@ -26,36 +26,9 @@
           <li>Blunt</li>
           <li>Scratch</li>
         </capacities>
-        <power>24</power>
+        <power>18</power>
         <cooldownTime>2</cooldownTime>
-        <linkedBodyPartsGroup>BroodMotherFrontTentacle1</linkedBodyPartsGroup>
-      </li>
-      <li>
-        <capacities>
-          <li>Blunt</li>
-          <li>Scratch</li>
-        </capacities>
-        <power>24</power>
-        <cooldownTime>2</cooldownTime>
-        <linkedBodyPartsGroup>BroodMotherFrontTentacle2</linkedBodyPartsGroup>
-      </li>
-      <li>
-        <capacities>
-          <li>Blunt</li>
-          <li>Scratch</li>
-        </capacities>
-        <power>24</power>
-        <cooldownTime>2</cooldownTime>
-        <linkedBodyPartsGroup>BroodMotherFrontTentacle3</linkedBodyPartsGroup>
-      </li>
-      <li>
-        <capacities>
-          <li>Blunt</li>
-          <li>Scratch</li>
-        </capacities>
-        <power>24</power>
-        <cooldownTime>2</cooldownTime>
-        <linkedBodyPartsGroup>BroodMotherFrontTentacle4</linkedBodyPartsGroup>
+        <linkedBodyPartsGroup>BroodMotherFrontTentacles</linkedBodyPartsGroup>
       </li>
     </tools>
     <comps>
@@ -81,7 +54,7 @@
       <manhunterOnDamageChance>0.50</manhunterOnDamageChance>
       <nameOnTameChance>1</nameOnTameChance>
       <herdMigrationAllowed>false</herdMigrationAllowed>
-      <lifeExpectancy>100</lifeExpectancy>
+      <lifeExpectancy>15</lifeExpectancy>
       <lifeStageAges>
         <li>
           <def>AnimalAdult</def>
