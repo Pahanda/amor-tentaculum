@@ -1,6 +1,6 @@
 | **Host** | **Archetype** | **Skill Boosts** | **Stat Boosts** | **Shared Abilities** | **Unique Abilities** | **Notes** |
 | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
-| Queen | Leader | | PsychicSensitivity(+80%) | Cum Spray (Active) | Brood Mother Egg Incubation, Summon Drone | There can be only one... |
+| Queen | Leader | | PsychicSensitivity(+80%) | | Brood Mother Egg Incubation, Summon Drone | There can be only one... |
 | Baroness | Offensive Support | Shooting(+2) | Mental Break Resist(+10%) | | | |
 | Governess | Research/Childcare | Social(+1), Intellectual(+1) | ResearchSpeed?, CookSpeed?, MedicalTendQuality? | | | |
 | Courtesan | Mesmerizing | Social(+1), Sex(+2) | PawnBeauty(+2) | | Seduction Kiss, Pacifying Kiss | |

@@ -11,10 +11,10 @@
       <ToxicResistance>0.2</ToxicResistance>
       <ArmorRating_Blunt>0.25</ArmorRating_Blunt>
       <ArmorRating_Sharp>0.1</ArmorRating_Sharp>
-      <ArmorRating_Heat>0.35</ArmorRating_Heat>
+      <ArmorRating_Heat>0.45</ArmorRating_Heat>
       <Flammability>0.2</Flammability>
-      <ComfyTemperatureMin>0</ComfyTemperatureMin>
-      <ComfyTemperatureMax>90</ComfyTemperatureMax>
+      <ComfyTemperatureMin>-5</ComfyTemperatureMin>
+      <ComfyTemperatureMax>70</ComfyTemperatureMax>
       <Wildness>0</Wildness>
     </statBases>
 		<tools>
@@ -36,13 +36,13 @@
 					<products>
 						<li>
 							<targetDef>HardResin</targetDef>
-							<days>2</days>
-							<amount>20</amount>
+							<days>3</days>
+							<amount>25</amount>
 						</li>
 						<li>
 							<targetDef>SoftResin</targetDef>
 							<days>2</days>
-							<amount>40</amount>
+							<amount>35</amount>
 						</li>
 					</products>
 				</productionSet>
@@ -67,7 +67,7 @@
       <nameOnTameChance>1</nameOnTameChance>
       <herdMigrationAllowed>false</herdMigrationAllowed>
       <gestationPeriodDays>6.66</gestationPeriodDays>
-      <lifeExpectancy>22</lifeExpectancy>
+      <lifeExpectancy>15</lifeExpectancy>
       <lifeStageAges>
         <li>
           <def>AnimalAdult</def>

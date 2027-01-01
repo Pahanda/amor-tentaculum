@@ -1,0 +1,34 @@
+<Defs>
+
+	<AbilityDef>
+		<defName>SquirmerAssistance</defName>
+		<iconPath>Abilities/SquirmerAssistance</iconPath>
+		<category>Tentacle</category>
+		<targetRequired>false</targetRequired>
+		<displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+		<disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+		<cooldownTicksRange>0</cooldownTicksRange>
+		<hostile>false</hostile>
+		<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+		<jobDef>CastAbilityOnThing</jobDef>
+		<verbProperties>
+			<verbClass>Verb_CastAbility</verbClass>
+			<range>0</range>
+			<warmupTime>0</warmupTime>
+			<drawAimPie>false</drawAimPie>
+			<targetParams>
+				<canTargetSelf>true</canTargetSelf>
+				<canTargetLocations>false</canTargetLocations>
+				<canTargetPawns>false</canTargetPawns>
+			</targetParams>
+		</verbProperties>
+		<comps>
+			<li Class="AmorTentaculum.CompProperties_AbilityToggleResourceHediff">
+				<activeHediff>SquirmerAssistanceActive</activeHediff>
+				<resourceGene>HostTentacleNeed</resourceGene>
+				<noResourceMessage>SquirmerAssistanceNoResource</noResourceMessage>
+			</li>
+		</comps>
+	</AbilityDef>
+
+</Defs>

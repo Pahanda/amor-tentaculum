@@ -12,9 +12,9 @@
       <ArmorRating_Blunt>0.35</ArmorRating_Blunt>
       <ArmorRating_Sharp>0.15</ArmorRating_Sharp>
       <ArmorRating_Heat>0.45</ArmorRating_Heat>
-      <Flammability>0.4</Flammability>
-      <ComfyTemperatureMin>0</ComfyTemperatureMin>
-      <ComfyTemperatureMax>90</ComfyTemperatureMax>
+      <Flammability>0.35</Flammability>
+      <ComfyTemperatureMin>-11</ComfyTemperatureMin>
+      <ComfyTemperatureMax>72</ComfyTemperatureMax>
       <Wildness>0.6</Wildness>
     </statBases>
     <uiIconScale>1.1</uiIconScale>
@@ -40,8 +40,8 @@
       <intelligence>ToolUser</intelligence>
       <body>HunterBody</body>
       <predator>true</predator>
-      <maxPreyBodySize>2.5</maxPreyBodySize>
-      <baseBodySize>1.35</baseBodySize>
+      <maxPreyBodySize>2</maxPreyBodySize>
+      <baseBodySize>1.15</baseBodySize>
       <baseHungerRate>0.45</baseHungerRate>
       <baseHealthScale>2</baseHealthScale>
       <foodType>CarnivoreAnimal</foodType>
@@ -53,7 +53,7 @@
       <manhunterOnDamageChance>0.75</manhunterOnDamageChance>
       <nameOnTameChance>1</nameOnTameChance>
       <herdMigrationAllowed>false</herdMigrationAllowed>
-      <lifeExpectancy>8</lifeExpectancy>
+      <lifeExpectancy>11</lifeExpectancy>
       <lifeStageAges>
         <li>
           <def>AnimalAdult</def>

@@ -21,7 +21,6 @@
 	<rjw.SexFluidDef>
 		<defName>FilthSlimeFluid</defName>
 		<filth>FilthSlime</filth>
-		<consumable>slimefood</consumable>
 		<consumableFluidRatio>1</consumableFluidRatio>
 		<ingestThroughAnyOrifice>true</ingestThroughAnyOrifice>
 		<alwaysProduceFilth>true</alwaysProduceFilth>

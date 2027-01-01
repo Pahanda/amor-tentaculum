@@ -1,0 +1,242 @@
+<Defs>
+
+	<AbilityCategoryDef>
+		<defName>Tentacle</defName>
+		<displayOrder>42</displayOrder>
+	</AbilityCategoryDef>
+
+	<!-- Pawn Abilities -->
+
+	<!-- Tentacle Resource Abilities -->
+
+	<!-- Tentacle Ingest -->
+
+	<AbilityDef ParentName="AbilityTouchBase">
+		<defName>TentacleIngest</defName>
+		<iconPath>Abilities/TentacleIngest</iconPath>
+		<category>Tentacle</category>
+		<targetRequired>True</targetRequired>
+		<stunTargetWhileCasting>true</stunTargetWhileCasting>
+		<cooldownTicksRange>5</cooldownTicksRange>
+		<hostile>false</hostile>
+		<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+		<verbProperties>
+			<verbClass>Verb_CastAbilityTouch</verbClass>
+			<drawAimPie>false</drawAimPie>
+			<range>0</range>
+			<warmupTime>2</warmupTime>
+			<soundCast>AcidSpray_Resolve</soundCast>
+			<targetParams>
+				<canTargetAnimals>true</canTargetAnimals>
+			</targetParams>
+		</verbProperties>
+		<comps>
+			<li Class="EBSGFramework.CompProperties_AbilityAbilityValidator">
+				<targetHasAnyOfHediffs>
+					<li>BodyVagrancy</li>
+				</targetHasAnyOfHediffs>
+				<casterHasAnyOfHediffs>
+					<li>TentacleStorage</li>
+				</casterHasAnyOfHediffs>
+				<casterHasNoneOfHediffs>
+					<li>FullOfTentacles</li>
+				</casterHasNoneOfHediffs>
+			</li>
+			<li Class="EBSGFramework.CompProperties_AbilityResourceCost">
+				<resourceCost>-0.01</resourceCost>
+				<mainResourceGene>HostTentacleNeed</mainResourceGene>
+			</li>
+			<li Class="EBSGFramework.CompProperties_AbilityGiveMultipleHediffs">
+				<hediffsToGive>
+					<li>
+						<hediffDef>TentacleSacrifice</hediffDef>
+						<applyToTarget>true</applyToTarget>
+						<replaceExisting>false</replaceExisting>
+						<bodyParts>
+							<li>Brain</li>
+						</bodyParts>
+					</li>
+				</hediffsToGive>
+			</li>
+			<li Class="CompProperties_AbilityFleckOnTarget">
+				<fleckDef>Heart</fleckDef>
+			</li>
+			<li Class="EBSGFramework.CompProperties_InstantKill">
+				<filthReplacement>FilthSlime</filthReplacement>
+			</li>
+		</comps>
+	</AbilityDef>
+
+	<!-- Tentacle Expel -->
+
+	<AbilityDef ParentName="AbilityTouchBase">
+		<defName>TentacleExpel</defName>
+		<iconPath>Abilities/TentacleExpel</iconPath>
+		<category>Tentacle</category>
+		<cooldownTicksRange>5</cooldownTicksRange>
+		<hostile>false</hostile>
+		<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+		<verbProperties>
+			<verbClass>Verb_CastAbilityTouch</verbClass>
+			<range>5</range>
+			<warmupTime>2</warmupTime>
+			<requireLineOfSight>True</requireLineOfSight>
+			<targetParams>
+				<canTargetLocations>True</canTargetLocations>
+			</targetParams>
+			<soundCast>FireSpew_Warmup</soundCast>
+		</verbProperties>
+		<comps>
+			<li Class="EBSGFramework.CompProperties_AbilityAbilityValidator">
+				<casterHasAnyOfHediffs>
+					<li>TentacleStorage</li>
+				</casterHasAnyOfHediffs>
+			</li>
+			<li Class="EBSGFramework.CompProperties_AbilityResourceCost">
+				<resourceCost>0.01</resourceCost>
+				<mainResourceGene>HostTentacleNeed</mainResourceGene>
+			</li>
+			<li Class="CompProperties_AbilityFleckOnTarget">
+				<fleckDef>Mote_NoHeart</fleckDef>
+			</li>
+			<li Class="EBSGFramework.CompProperties_AbilitySpawnPawnKind">
+				<pawnKind>TentacleSquirmer</pawnKind>
+				<count>1</count>
+				<inCreatorFaction>True</inCreatorFaction>
+			</li>
+		</comps>
+	</AbilityDef>
+
+	<!-- Tentacle Transfer -->
+
+	<AbilityDef ParentName="AbilityTouchBase">
+		<defName>TentacleTransfer</defName>
+		<iconPath>Abilities/TentacleTransfer</iconPath>
+		<category>Tentacle</category>
+		<cooldownTicksRange>5</cooldownTicksRange>
+		<hostile>false</hostile>
+		<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+		<verbProperties>
+			<verbClass>Verb_CastAbilityTouch</verbClass>
+			<range>0</range>
+			<warmupTime>2</warmupTime>
+			<requireLineOfSight>True</requireLineOfSight>
+			<targetParams>
+				<canTargetLocations>True</canTargetLocations>
+			</targetParams>
+			<soundCast>FireSpew_Warmup</soundCast>
+		</verbProperties>
+		<comps>
+			<li Class="EBSGFramework.CompProperties_AbilityAbilityValidator">
+				<casterHasAnyOfHediffs>
+					<li>TentacleStorage</li>
+				</casterHasAnyOfHediffs>
+				<targetHasAnyOfHediffs>
+					<li>TentacleStorage</li>
+				</targetHasAnyOfHediffs>
+			</li>
+			<li Class="EBSGFramework.CompProperties_AbilityResourceCost">
+				<resourceCost>0.01</resourceCost>
+				<mainResourceGene>HostTentacleNeed</mainResourceGene>
+			</li>
+			<li Class="EBSGFramework.CompProperties_AbilityGiveResource">
+				<amount>0.01</amount>
+				<mainResourceGene>HostTentacleNeed</mainResourceGene>
+			</li>
+			<li Class="CompProperties_AbilityFleckOnTarget">
+				<fleckDef>Heart</fleckDef>
+			</li>
+		</comps>
+	</AbilityDef>
+
+	<!-- Cum Spray -->
+
+	<AbilityDef>
+		<defName>TentacleCumSpray</defName>
+		<iconPath>Abilities/SlimeSpray</iconPath>
+		<category>Tentacle</category>
+		<targetRequired>True</targetRequired>
+		<cooldownTicksRange>600</cooldownTicksRange>
+		<hostile>True</hostile>
+		<verbProperties>
+			<verbClass>Verb_CastAbility</verbClass>
+			<range>11.9</range>
+			<warmupTime>1.5</warmupTime>
+			<soundCast>AcidSpray_Resolve</soundCast>
+			<requireLineOfSight>True</requireLineOfSight>
+			<targetParams>
+				<canTargetSelf>False</canTargetSelf>
+				<canTargetAnimals>True</canTargetAnimals>
+				<canTargetPawns>True</canTargetPawns>
+				<canTargetLocations>True</canTargetLocations>
+			</targetParams>
+		</verbProperties>
+		<comps>
+			<li Class="EBSGFramework.CompProperties_AbilityAbilityValidator">
+				<casterHasAnyOfHediffs>
+					<li>TentacleStorage</li>
+				</casterHasAnyOfHediffs>
+			</li>
+			<li Class="EBSGFramework.CompProperties_AbilityResourceCost">
+				<resourceCost>0.01</resourceCost>
+				<mainResourceGene>HostTentacleNeed</mainResourceGene>
+			</li>
+			<li Class="EBSGFramework.CompProperties_AbilitySpew">
+				<range>11.9</range>
+				<damage>Cummies</damage>
+				<filthDef>FilthSlime</filthDef>
+				<amount>55</amount>
+				<angle>45</angle>
+			</li>
+		</comps>
+	</AbilityDef>
+
+	<DamageDef>
+		<defName>Cummies</defName>
+		<label>cum</label>
+		<workerClass>DamageWorker_Extinguish</workerClass>
+		<canInterruptJobs>false</canInterruptJobs>
+		<makesBlood>false</makesBlood>
+		<defaultDamage>1</defaultDamage>
+		<hediff>CoveredInTentCum</hediff>
+		<explosionCellFleck>BlastExtinguisher</explosionCellFleck>
+		<explosionColorEdge>(203,40,227,0.5)</explosionColorEdge>
+		<soundExplosion>Explosion_Stun</soundExplosion>
+		<harmsHealth>false</harmsHealth>
+		<combatLogRules>Damage_Cummies</combatLogRules>
+		<consideredHelpful>true</consideredHelpful>
+	</DamageDef>
+
+	<HediffDef>
+		<defName>CoveredInTentCum</defName>
+		<description>Covered in tentacle slime-cum.</description>
+		<label>covered in slime-cum</label>
+		<hediffClass>Hediff_CoveredInFirefoam</hediffClass>
+		<stages>
+			<li>
+				<statFactors>
+					<Flammability>0</Flammability>
+					<MoveSpeed>0.6</MoveSpeed>
+				</statFactors>
+			</li>
+		</stages>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>2000</disappearsAfterTicks>
+			</li>
+		</comps>
+	</HediffDef>
+
+	<RulePackDef>
+		<defName>Damage_Cummies</defName>
+		<rulePack>
+			<rulesStrings>
+				<li>damaged_past->cummed</li>
+				<li>damaged_past->slimed</li>
+				<li>damaged_past->cum coated</li>
+				<li>destroyed_past->cummed off</li>
+			</rulesStrings>
+		</rulePack>
+	</RulePackDef>
+
+</Defs>

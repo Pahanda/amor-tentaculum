@@ -22,6 +22,7 @@
 | Material | Crafted | Tentacle Catalyst | ![](../Textures/Things/Items/Catalyst/Catalyst.png) | `Textures/Things/Items/Catalyst` | |
 | Drug | Natural | Amornuum | ![](../Textures/Things/Items/Food/Amornuum/AmornuumA.png) ![](../Textures/Things/Items/Food/Amornuum/AmornuumB.png) | `Textures/Things/Items/Food/Amornuum` | |
 | Drug | Natural | NotSlurm | ![](../Textures/Things/Items/Food/NotSlurm/LewdDrinkA.png) ![](../Textures/Things/Items/Food/NotSlurm/LewdDrinkB.png) | `Textures/Things/Items/Food/NotSlurm` | |
+| Drug | Natural | Queeix | ![](../Textures/Things/Items/Queeix/QueeixA.png) ![](../Textures/Things/Items/Queeix/QueeixB.png) | `Textures/Things/Items/Queeix` | |
 | Building | Utility | Tentacle Workbench | ![](../Textures/Things/Buildings/Workbench/TentacleWorkbench_north.png) | `Textures/Things/Buildings/Workbench` | |
 | Building | Utility | Womb Worker | ![](../Textures/Things/Buildings/Workbench/WombWorker_north.png) | `Textures/Things/Buildings/Workbench` | |
 | Building | Utility | Calor | ![](../Textures/Things/Buildings/Heater/HeaterT.png) | `Textures/Things/Buildings/Heater` | Needs rename, maybe rotations? |
@@ -39,16 +40,17 @@
 | Apparel | Weapons | Tentacle Whip | ![](../Textures/Things/Items/MeleeWeapons/TentacleWhip.png) | `Textures/Things/Items/MeleeWeapons` | |
 | Apparel | Weapons | Resin Sword | ![](../Textures/Things/Items/MeleeWeapons/ResinSword.png) | `Textures/Things/Items/MeleeWeapons` | |
 | Apparel | Weapons | Resin Scimitar | ![](../Textures/Things/Items/MeleeWeapons/ResinScimitar.png) | `Textures/Things/Items/MeleeWeapons` | |
-| Apparel | Armor | Tentacle Slave Collar | ![](../Textures/Things/Items/Apparel/TentacleCollar_east.png) | `Textures/Things/Items/Apparel` | |
-| Apparel | Armor | Bodysuit | ![](../Textures/Things/Items/Apparel/TentacleBodysuitFemale_south.png) ![](../Textures/Things/Items/Apparel/TentacleBodysuitHelmet_south.png) | | |
+| Apparel | Clothing | Tentacle Slave Collar | ![](../Textures/Things/Items/Apparel/TentacleCollar.png) | `Textures/Things/Items/Apparel` | |
 | Apparel | Armor | Plating | ![](../Textures/Things/Items/Apparel/ResinPlating.png) | `Textures/Things/Items/Apparel` | |
 | Apparel | Armor | Helmet | ![](../Textures/Things/Items/Apparel/ResinHelmet.png) | `Textures/Things/Items/Apparel` | |
+| Apparel | Armor | Bodysuit | ![](../Textures/Things/Items/Apparel/TentacleBodysuit_Female_south.png) | `Textures/Things/Items/Apparel` | |
+| Apparel | Armor | Bodysuit Helmet | ![](../Textures/Things/Items/Apparel/TentacleBodysuitHelmet_south.png) | `Textures/Things/Items/Apparel` | |
 | Apparel | Armor | Powered Armor | NYI | NYI | |
 | Apparel | Armor | Powered Helmet | NYI | NYI | |
-| Abilities | Animal | Genital Latch | ![](../Textures/Abilities/GenitalLatch.png) | `Textures/Abilities` | |
-| Abilities | Animal | Larval Transformation | ![](../Textures/Abilities/LarvalTransformation.png) | `Textures/Abilities` | Will eventually want one for each type of Tentacle evolution (everything except Brood Mother). |
+| Ability | Animal | Genital Latch | ![](../Textures/Abilities/GenitalLatch.png) | `Textures/Abilities` | |
+| Abilitiy | Animal | Larval Transformation | ![](../Textures/Abilities/LarvalTransformation.png) | `Textures/Abilities` | Will eventually want one for each type of Tentacle evolution (everything except Brood Mother). |
 | Ability | Animal | Crawl Inside (Squirmer Only) | ![](../Textures/Abilities/ButtVore.png) | `Textures/Abilities` | |
-| Ability | Animal | Siege Strike (Borer Only) | ![](../Textures/Abilities/Siege_Strike.png) | `Textures/Abilities` | |
+| Ability | Animal | Blasting Strike (Borer Only) | ![](../Textures/Abilities/BlastingStrike.png) | `Textures/Abilities` | Needs icon. |
 | Ability | Host | Ingest Tentacle | ![](../Textures/Abilities/TentacleIngest.png) | `Textures/Abilities` | |
 | Ability | Host | Expel Tentacle | ![](../Textures/Abilities/TentacleExpel.png) | `Textures/Abilities` | |
 | Ability | Host | Seducing/Placating Kiss | ![](../Textures/Abilities/TentacleKiss.png) | `Textures/Abilities` | |
@@ -59,8 +61,8 @@
 | Ability | Host | Seducing/PLacating Kiss | ![](../Textures/Abilities/TentacleKiss.png) | `Textures/Abilities` | |
 | Ability | Host | Genital Crush | ![](../Textures/Abilities/TentacleKiss.png) | `Textures/Abilities` | Icon of tentacle getting crushed by a highheel. |
 | Ability | Host | Invisibility | ![](../Textures/Abilities/InvisibilityFemale.png) ![](../Textures/Abilities/InvisibilityMale.png) | `Textures/Abilities` | Invisbility is for a Male Host type, but we can definitely re-use these icons. |
-| Ability | Host | Tentacle jump | No texture | `Textures/Abilities` |  |
-| Ability | Host | Squirmer assistance | No texture | `Textures/Abilities` | |
+| Ability | Host | Tentacle Jump | ![](../Textures/Abilities/TentacleJump.png) | `Textures/Abilities` |  |
+| Ability | Host | Squirmer Assistance | ![](../Textures/Abilities/SquirmerAssistance.png) | `Textures/Abilities` | |
 | Ability | Host | Hyper Regeneration | ![](../Textures/Abilities/HyperRegeneration.png) | `Textures/Abilities` | |
 | Ability | ? | ? | ![](../Textures/Abilities/TentacleHandler.png) | `Textures/Abilities` | No associated ability, but looks good. |
 | Item | Boss Drop | Brewer Larva | ![](../Textures/Things/Items/BossLarvae/BossLarvaBrewer.png) | `Textures/Things/Items/BossLarvae` | |
@@ -75,9 +77,18 @@
 | Building | Encounter Summon | Valkyrie Beacon | ![](../Textures/Things/Buildings/Summoners/TwinsSummoner.png) | `Textures/Things/Buildings/Summoners` | |
 | Building | Encounter Summon | War Womb Beacon | ![](../Textures/Things/Buildings/Summoners/WarWombSummoner.png) | `Textures/Things/Buildings/Summoners` | |
 | UI | Faction | Feral Tentacles | ![](../Textures/UI/Factions/TentacleFaction.png) | `Textures/UI/Factions` | NOTE: Colorized in-game with a gradient. |
-| Ideology | Precepts | Host Presence | ![](../Textures/Ideo/Precepts/AmorHostPresence_Precept.png) | `Textures/Ideo/Precepts` | |
-| Ideology | Precepts | Tentacles | ![](../Textures/Ideo/Precepts/AmorTentacle_Precept.png) | `Textures/Ideo/Precepts` | |
-| Ideology | Memes | Tentacles | ![](../Textures/Ideo/Memes/AmorTentacle_Meme.png) | `Textures/Ideo/Memes` | |
+| Ideology | Meme | Tentacle | ![](../Textures/Ideo/Memes/AmorTentacle_Meme.png) | `Textures/Ideo/Memes` | |
+| Ideology | Structure | Tentacle | ![](../Textures/Ideo/UI/Structures/Tent.png) | `Textures/Ideo/UI/Structures` | Needs replacement. (The first thing you select when creating an ideo.) |
+| Ideology | Icon | Tentacle | ![](../Textures/Ideo/UI/Icons/Ideoligion_TentPrintA.png) ![](../Textures/Ideo/UI/Icons/Ideoligion_TentPrintB.png) | `Textures/Ideo/UI/Icons` | Need replacement. (The actual colorable ideo icon.) |
+| Ideology | Style | Tentacle | ![](../Textures/Ideo/UI/StyleCategories/Tent.png) | `Textures/Ideo/Precepts` | Needs replacement. (The icon in the top left style menu.) |
+| Ideology | Precept | Host Presence | ![](../Textures/Ideo/Precepts/AmorHostPresence_Precept.png) | `Textures/Ideo/Precepts` | |
+| Ideology | Precept | Tentacle | ![](../Textures/Ideo/Precepts/AmorTentacle_Precept.png) | `Textures/Ideo/Precepts` | |
+| Ideology | Building | Ideogram | ![](../Textures/Ideo/Sculp/IconTentA.png) ![](../Textures/Ideo/Sculp/IconTentB.png) | `Textures/Ideo/Sculp` | Need replacement. |
+| Ideology | Building | Pillar | ![](../Textures/Ideo/Sculp/TentaclePillar.png) ![](../Textures/Ideo/Sculp/TentaclePillar.png) | `Textures/Ideo/Sculp` | Might need some adjustments due to ingame issues. |
+| Ideology | Building | Small Sculpture | ![](../Textures/Ideo/Sculp/Sculptures/Small/SculptureSmallTentA.png) ![](../Textures/Ideo/Sculp/Sculptures/Small/SculptureSmallTentB.png) | `Textures/Ideo/Sculp/Small` | |
+| Ideology | Building | Large Sculpture | ![](../Textures/Ideo/Sculp/Sculptures/Large/SculptureLargeTentA.png) ![](../Textures/Ideo/Sculp/Sculptures/Large/SculptureLargeTentB.png) | `Textures/Ideo/Sculp/Large` | Need replacement. |
+| Ideology | Building | Grand Sculpture | ![](../Textures/Ideo/Sculp/Sculptures/Grand/SculptureGrandTentA.png) ![](../Textures/Ideo/Sculp/Sculptures/Grand/SculptureGrandTentB.png) | `Textures/Ideo/Sculp/Grand` | |
+| Ideology | Building | Table | ![](../Textures/Ideo/Table/Tent_Table1x2_east.png) | `Textures/Ideo/Precepts` | Might need some work. |
 | Biotech | Gene | Queen | ![](../Textures/UI/Genes/Gene_Queen.png) | `Textures/UI/Genes` | |
 | Biotech | Gene | Baroness | ![](../Textures/UI/Genes/Gene_Baroness.png) | `Textures/UI/Genes` | |
 | Biotech | Gene | Governess | ![](../Textures/UI/Genes/Gene_Governess.png) | `Textures/UI/Genes` | |

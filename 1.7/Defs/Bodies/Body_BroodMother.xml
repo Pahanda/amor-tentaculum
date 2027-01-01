@@ -107,7 +107,7 @@
                   <coverage>0.12</coverage>
                   <height>Top</height>
                   <groups>
-                    <li>BroodMotherFrontTentacle1</li>
+                    <li>BroodMotherFrontTentacles</li>
                   </groups>
                 </li>
                 <li>
@@ -117,7 +117,7 @@
                   <height>Top</height>
                   <flipGraphic>true</flipGraphic>
                   <groups>
-                    <li>BroodMotherFrontTentacle2</li>
+                    <li>BroodMotherFrontTentacles</li>
                   </groups>
                 </li>
                 <li>
@@ -126,7 +126,7 @@
                   <coverage>0.12</coverage>
                   <height>Bottom</height>
                   <groups>
-                    <li>BroodMotherFrontTentacle3</li>
+                    <li>BroodMotherFrontTentacles</li>
                   </groups>
                 </li>
                 <li>
@@ -136,7 +136,7 @@
                   <height>Bottom</height>
                   <flipGraphic>true</flipGraphic>
                   <groups>
-                    <li>BroodMotherFrontTentacle4</li>
+                    <li>BroodMotherFrontTentacles</li>
                   </groups>
                 </li>
               </parts>

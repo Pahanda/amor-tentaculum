@@ -25,9 +25,10 @@
 				<kindDef>Combat</kindDef>
 				<commonality>1</commonality>
 				<options>
-					<TentacleStriker>2</TentacleStriker>
+					<TentacleStriker>1</TentacleStriker>
 					<TentacleHunter>2</TentacleHunter>
-					<TentacleAbductor>1</TentacleAbductor>
+					<TentacleAbductor>2</TentacleAbductor>
+					<TentacleStinger>1</TentacleStinger>
 				</options>
 			</li>
 		</pawnGroupMakers>
@@ -38,8 +39,9 @@
 		<techLevel>Animal</techLevel>
 		<animalsFleeDanger>false</animalsFleeDanger>
 		<permanentEnemyToEveryoneExcept />
+		<hostileToFactionlessHumanlikes>true</hostileToFactionlessHumanlikes>
 		<settlementTexturePath>World/WorldObjects/DefaultSettlement</settlementTexturePath>
-		<allowedArrivalTemperatureRange>0~45</allowedArrivalTemperatureRange>
+		<allowedArrivalTemperatureRange>0~55</allowedArrivalTemperatureRange>
 		<maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
 		<configurationListOrderPriority>1000</configurationListOrderPriority>
 	</FactionDef>

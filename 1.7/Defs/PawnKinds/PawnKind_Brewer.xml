@@ -6,6 +6,7 @@
     <race>TentacleBrewer</race>
 		<defaultFactionDef>Tentacles</defaultFactionDef>
     <combatPower>120</combatPower>
+    <isBoss>true</isBoss>
     <canArriveManhunter>false</canArriveManhunter>
     <ecoSystemWeight>0.1</ecoSystemWeight>
     <lifeStages>
@@ -23,8 +24,9 @@
       </li>
     </lifeStages>
 		<abilities>
-			<li>BrewerToxGasMortarStrike</li>
-			<li>BrewerToxGasExplosion</li>
+			<li>BrewerToxGasMortar</li>
+			<li>BrewerChemfuelSpew</li>
+			<li>BrewerAcidBurst</li>
 		</abilities>
   </PawnKindDef>
 </Defs>

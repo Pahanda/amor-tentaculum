@@ -11,9 +11,9 @@
 		<thingClass>Projectile_Explosive</thingClass>
 		<projectile>
 			<damageDef>WarWombCumExplosion</damageDef>
-			<damageAmountBase>36</damageAmountBase>
+			<damageAmountBase>30</damageAmountBase>
 			<speed>25</speed>
-			<explosionRadius>6</explosionRadius>
+			<explosionRadius>3</explosionRadius>
 			<soundExplode>Explosion_FirefoamPopper</soundExplode>
 			<postExplosionSpawnThingDef>Filth_WarWombCum</postExplosionSpawnThingDef>
 			<postExplosionSpawnChance>1</postExplosionSpawnChance>

@@ -107,19 +107,11 @@
                 </li>
                 <li>
                   <def>Jaw</def>
+                  <customLabel>jaw</customLabel>
                   <coverage>0.15</coverage>
                   <groups>
                     <li>Teeth</li>
                     <li>FullHead</li>
-                    <li>Mouth</li>
-                  </groups>
-                </li>
-                <li>
-                  <def>TentacleBeastMouth</def>
-                  <customLabel>mouth</customLabel>
-                  <coverage>0.05</coverage>
-                  <depth>Outside</depth>
-                  <groups>
                     <li>Mouth</li>
                   </groups>
                 </li>
@@ -190,7 +182,7 @@
           <height>Top</height>
           <depth>Outside</depth>
           <groups>
-            <li>DefenderBackTentacles</li>
+            <li>BackTentacles</li>
           </groups>
         </li>
         <li>
@@ -201,7 +193,7 @@
           <depth>Outside</depth>
           <flipGraphic>true</flipGraphic>
           <groups>
-            <li>DefenderBackTentacles</li>
+            <li>BackTentacles</li>
           </groups>
         </li>
         <li>
@@ -211,7 +203,7 @@
           <height>Bottom</height>
           <depth>Outside</depth>
           <groups>
-            <li>DefenderBackTentacles</li>
+            <li>BackTentacles</li>
           </groups>
         </li>
         <li>
@@ -222,7 +214,7 @@
           <depth>Outside</depth>
           <flipGraphic>true</flipGraphic>
           <groups>
-            <li>DefenderBackTentacles</li>
+            <li>BackTentacles</li>
           </groups>
         </li>
       </parts>

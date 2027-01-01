@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+	<VEF.AnimalBehaviours.AnimalsDisabledFromQuestsDef>
+		<defName>AT_DisabledQuestAnimals</defName>
+		<disabledFromQuestsPawns>
+			<li>TentacleAbductor</li>
+			<li>TentacleBorer</li>
+			<li>TentacleBrewer</li>
+			<li>TentacleBroodMother</li>
+			<li>TentacleDefender</li>
+			<li>TentacleDrone</li>
+			<li>TentacleGrazer</li>
+			<li>TentacleHunter</li>
+			<li>TentacleLarva</li>
+			<li>TentacleParalysisWorm</li>
+			<li>TentacleProducer</li>
+			<li>TentacleSpawner</li>
+			<li>TentacleSquirmer</li>
+			<li>TentacleStinger</li>
+			<li>TentacleStriker</li>
+			<li>TentacleValkyrie</li>
+			<li>TentacleWarWomb</li>
+		</disabledFromQuestsPawns>
+	</VEF.AnimalBehaviours.AnimalsDisabledFromQuestsDef>
+</Defs>

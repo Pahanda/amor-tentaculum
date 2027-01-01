@@ -6,18 +6,19 @@
     <race>TentacleValkyrie</race>
 		<defaultFactionDef>Tentacles</defaultFactionDef>
     <combatPower>400</combatPower>
+    <isBoss>true</isBoss>
     <canArriveManhunter>false</canArriveManhunter>
     <ecoSystemWeight>0.15</ecoSystemWeight>
     <lifeStages>
       <li>
         <bodyGraphicData>
           <texPath>Things/Pawns/Valkyrie/Valkyrie</texPath>
-          <drawSize>2.2</drawSize>
+          <drawSize>2.1</drawSize>
           <drawOffset>(0, 0, 0.4)</drawOffset>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
           <texPath>Things/Pawn/Animal/Cobra/Dessicated_Cobra</texPath>
-          <drawSize>2.2</drawSize>
+          <drawSize>2.1</drawSize>
           <drawOffset>(0, 0, 0.4)</drawOffset>
         </dessicatedBodyGraphicData>
       </li>

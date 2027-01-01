@@ -15,10 +15,6 @@
 	<TentacleTrophyFemale.description>A female tentacle trophy that arouses nearby pawns and supresses slaves. Pawns with certain traits or beliefs get a mood boost, while others may feel uncomfortable.</TentacleTrophyFemale.description>
 	<TentacleTrophyMale.label>tentacle trophy (male)</TentacleTrophyMale.label>
 	<TentacleTrophyMale.description>A male tentacle trophy that arouses nearby pawns and supresses slaves. Pawns with certain traits or beliefs get a mood boost, while others may feel uncomfortable.</TentacleTrophyMale.description>
-	<!--
-	<sphincterdoor.label>sphincter door</sphincterdoor.label>
-	<sphincterdoor.description>Divides rooms. This organic tentacle sphincter allows people to move through the door without slowing down, although they may feel a little strange about the process.</sphincterdoor.description>
-	 -->
 	<Building_RecyclingPod.label>recycling pod</Building_RecyclingPod.label>
 	<Building_RecyclingPod.description>A biological structure that will break its occupant down into component parts, turning it into raw resources. Needless to say, this is fatal for the pawn.</Building_RecyclingPod.description>
 	<Building_TransformationPod.label>transformation pod</Building_TransformationPod.label>
@@ -66,7 +62,7 @@
 	<!-- Implants, Bionics, etc. -->
 
 	<IndoWorm.label>indoctrination worm</IndoWorm.label>
-	<IndoWorm.description>A especially brutal parasitic worm, that can be implanted into the brain. Turns the victim into nothing more than a walking puppet, ready to die for its master. Removal is highly lethal.</IndoWorm.description>
+	<IndoWorm.description>An especially brutal parasitic worm, that can be implanted into the brain. Turns the victim into nothing more than a walking puppet, ready to die for its master. Removal is highly lethal.</IndoWorm.description>
 	<BreedingWorm.label>breeding worm</BreedingWorm.label>
 	<BreedingWorm.description>A parisitic worm, that can be implanted into the brain. Causes excessive arousal, significant energy boosts and extreme aggressive behavior. Removal can be dangerous.</BreedingWorm.description>
 	<FeedingWorm.label>feeding worm</FeedingWorm.label>
@@ -86,7 +82,7 @@
 	<TentacleStinger.label>Amor Stinger</TentacleStinger.label>
 	<TentacleStinger.description>A small flying tentacle creature shaped like a ray. It's actually a sleeve of skin, constantly generating and expelling internally generated gases to keep itself afloat. The flexible tail sports a small stinger, capable of injecting a light paralytic venom through even the smallest gaps. Once a target is sufficietly weakened, the tentacle may wrap itself around the head turning them into nothing but a walking flesh puppet. The mind control persists for several hours, after which the victim's head is consumed.</TentacleStinger.description>
 	<TentacleWarWomb.label>Amor War Womb</TentacleWarWomb.label>
-	<TentacleWarWomb.description>A walking siege engine tentacle. Has a vaguely humanoid base, but spawns smaller combat larva while bombarding hostile targets at range with sticky semen-based artillery. When constructed for your own colony, will act as a powerful offensive fighter - but can be utilized for defense and area denial, as well.</TentacleWarWomb.description>
+	<TentacleWarWomb.description>A walking siege engine, the war womb is capable of bombarding distant areas with vast amounts of stored cum. Her massive frame grants her the ability to withstand severe punishment and gestate aggressive amor drones, which can be periodically released into battle.\n\nTodo.</TentacleWarWomb.description>
 	<TentacleSpawner.label>Amor Spawner</TentacleSpawner.label>
 	<TentacleSpawner.description>A huge mass of tentacles with a smaller, central female body. The Amor Spawner is entirely dedicated to breeding Squirmers, which Hosts use to fuel their abilities.</TentacleSpawner.description>
 	<TentacleSquirmer.label>Amor Squirmer</TentacleSquirmer.label>
@@ -122,11 +118,9 @@
 	
 	<TentacleBorer.tools.0.label>borer head</TentacleBorer.tools.0.label>
 	<TentacleBorer.tools.1.label>worm body</TentacleBorer.tools.1.label>
-	<TentacleBrewer.tools.0.label>tentacle leg strike</TentacleBrewer.tools.0.label>
+	<TentacleBrewer.tools.0.label>tongue lash</TentacleBrewer.tools.0.label>
+	<TentacleBrewer.tools.1.label>tentacle leg</TentacleBrewer.tools.1.label>
 	<TentacleBroodMother.tools.0.label>front tentacle 1</TentacleBroodMother.tools.0.label>
-	<TentacleBroodMother.tools.1.label>front tentacle 2</TentacleBroodMother.tools.1.label>
-	<TentacleBroodMother.tools.2.label>front tentacle 3</TentacleBroodMother.tools.2.label>
-	<TentacleBroodMother.tools.3.label>front tentacle 4</TentacleBroodMother.tools.3.label>
 	<TentacleDefender.tools.0.label>heavy fist</TentacleDefender.tools.0.label>
 	<TentacleDefender.tools.1.label>back tentacle slam</TentacleDefender.tools.1.label>
 	<TentacleHunter.tools.0.label>tentacle lash</TentacleHunter.tools.0.label>
@@ -139,16 +133,15 @@
 	<TentacleStriker.tools.0.label>mouth tentacle</TentacleStriker.tools.0.label>
 	<TentacleValkyrie.tools.0.label>back tentacle strike</TentacleValkyrie.tools.0.label>
 	<TentacleWarWomb.tools.0.label>front tentacles</TentacleWarWomb.tools.0.label>
+	<TentacleWarWomb.tools.1.label>leg</TentacleWarWomb.tools.1.label>
 	<TentacleBorer.tools.0.labelNoLocation>borer head</TentacleBorer.tools.0.labelNoLocation>
 	<TentacleBorer.tools.1.labelNoLocation>worm body</TentacleBorer.tools.1.labelNoLocation>
-	<TentacleBrewer.tools.0.labelNoLocation>tentacle leg</TentacleBrewer.tools.0.labelNoLocation>
+	<TentacleBrewer.tools.0.labelNoLocation>tongue</TentacleBrewer.tools.0.labelNoLocation>
 	<TentacleBroodMother.tools.0.labelNoLocation>front tentacle</TentacleBroodMother.tools.0.labelNoLocation>
-	<TentacleBroodMother.tools.1.labelNoLocation>front tentacle</TentacleBroodMother.tools.1.labelNoLocation>
-	<TentacleBroodMother.tools.2.labelNoLocation>front tentacle</TentacleBroodMother.tools.2.labelNoLocation>
-	<TentacleBroodMother.tools.3.labelNoLocation>front tentacle</TentacleBroodMother.tools.3.labelNoLocation>
 	<TentacleHunter.tools.0.labelNoLocation>tentacle</TentacleHunter.tools.0.labelNoLocation>
 	<TentacleStriker.tools.0.labelNoLocation>tentacle</TentacleStriker.tools.0.labelNoLocation>
 	<TentacleWarWomb.tools.0.labelNoLocation>tentacle</TentacleWarWomb.tools.0.labelNoLocation>
+	<TentacleWarWomb.tools.1.labelNoLocation>leg</TentacleWarWomb.tools.1.labelNoLocation>
 	
 	<!-- Host transformation eggs -->
 	
@@ -242,7 +235,7 @@
 	<Filth_Slime.label>tentacle slime filth</Filth_Slime.label>
 	
 	<!-- Weapons -->
-
+	
 	<!-- Equipment -->
 	<TentacleCollar.label>tentacle collar</TentacleCollar.label>
 	<TentacleCollar.description>A large tentacle, curled tightly around the wearer's neck, used in controlling slaves. The tip goes over the wearer's mouth, hindering their ability to eat. Once settled, a small tendril will be extended inside the mouth, and will secrete drugs that provide a mild euphoric effert, suppressing the slave's resistance, increasing their sex drive, and making them more docile. Not nearly as invasive as an Indoctrination Implant.</TentacleCollar.description>

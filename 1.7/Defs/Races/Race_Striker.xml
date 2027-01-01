@@ -12,9 +12,9 @@
       <ArmorRating_Blunt>0.15</ArmorRating_Blunt>
       <ArmorRating_Sharp>0.1</ArmorRating_Sharp>
       <ArmorRating_Heat>0.30</ArmorRating_Heat>
-      <Flammability>0.5</Flammability>
-      <ComfyTemperatureMin>0</ComfyTemperatureMin>
-      <ComfyTemperatureMax>90</ComfyTemperatureMax>
+      <Flammability>0.45</Flammability>
+      <ComfyTemperatureMin>-8</ComfyTemperatureMin>
+      <ComfyTemperatureMax>64</ComfyTemperatureMax>
       <Wildness>0.55</Wildness>
     </statBases>
     <uiIconScale>0.8</uiIconScale>
@@ -52,7 +52,7 @@
       <manhunterOnDamageChance>0.5</manhunterOnDamageChance>
       <nameOnTameChance>1</nameOnTameChance>
       <herdMigrationAllowed>false</herdMigrationAllowed>
-      <lifeExpectancy>5</lifeExpectancy>
+      <lifeExpectancy>3</lifeExpectancy>
       <lifeStageAges>
         <li>
           <def>AnimalAdult</def>

@@ -12,10 +12,10 @@
       <ToxicResistance>0.25</ToxicResistance>
       <ArmorRating_Blunt>0.35</ArmorRating_Blunt>
       <ArmorRating_Sharp>0.2</ArmorRating_Sharp>
-      <ArmorRating_Heat>0.35</ArmorRating_Heat>
+      <ArmorRating_Heat>0.45</ArmorRating_Heat>
       <Flammability>0.4</Flammability>
-      <ComfyTemperatureMin>0</ComfyTemperatureMin>
-      <ComfyTemperatureMax>90</ComfyTemperatureMax>
+      <ComfyTemperatureMin>-7</ComfyTemperatureMin>
+      <ComfyTemperatureMax>72</ComfyTemperatureMax>
       <Wildness>0</Wildness>
       <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">2</VacuumResistance>
     </statBases>
@@ -25,11 +25,10 @@
         <capacities>
           <li>Blunt</li>
         </capacities>
-        <power>34</power>
+        <power>20</power>
         <cooldownTime>2</cooldownTime>
         <linkedBodyPartsGroup>HeadAttackTool</linkedBodyPartsGroup>
         <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
-        <chanceFactor>0.2</chanceFactor>
       </li>
     </tools>
     <comps>
@@ -37,21 +36,6 @@
       <li Class="VEF.AnimalBehaviours.CompProperties_FixedGender">
         <gender>Female</gender>
       </li>
-      <!--
-			<li Class="VEF.AnimalBehaviours.CompProperties_AnimalProduct">
-				<resourceDef>HardResin</resourceDef>
-				<gatheringIntervalDays>4</gatheringIntervalDays>
-				<resourceAmount>25</resourceAmount>
-				<customResourceString>Resin</customResourceString>
-				<isRandom>true</isRandom>
-				<randomItems>
-					<li>HardResin</li>
-					<li>HardResin</li>
-					<li>HardResin</li>
-					<li>SoftResin</li>
-				</randomItems>
-			</li>
-			-->
     </comps>
     <race>
       <body>SpawnerBody</body>
@@ -69,7 +53,7 @@
       <manhunterOnDamageChance>0.50</manhunterOnDamageChance>
       <nameOnTameChance>1</nameOnTameChance>
       <herdMigrationAllowed>false</herdMigrationAllowed>
-      <lifeExpectancy>4</lifeExpectancy>
+      <lifeExpectancy>9</lifeExpectancy>
       <lifeStageAges>
         <li>
           <def>AnimalAdult</def>

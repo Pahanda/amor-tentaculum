@@ -1,4 +1,5 @@
 <Defs>
+
 	<AbilityDef>
 		<defName>WarWombCumBombardment</defName>
 		<iconPath>Abilities/SlimeSpray</iconPath>
@@ -22,13 +23,14 @@
 		<comps>
 			<li Class="AmorTentaculum.CompProperties_AbilityLaunchProjectileBurstWithSpread">
 				<projectileDef>WarWombCumProjectile</projectileDef>
-				<burstCount>6</burstCount>
+				<burstCount>4</burstCount>
 				<ticksBetweenShots>10</ticksBetweenShots>
 				<spreadRadius>9</spreadRadius>
 				<firingSound>Explosion_FirefoamPopper</firingSound>
 			</li>
 		</comps>
 	</AbilityDef>
+
 	<AbilityDef>
 		<defName>WarWombSpawnDrones</defName>
 		<iconPath>Abilities/SlimeSpray</iconPath>
@@ -40,14 +42,14 @@
 		<showPsycastEffects>false</showPsycastEffects>
 		<displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
 		<disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
-		<cooldownTicksRange>15000</cooldownTicksRange>
+		<cooldownTicksRange>10000</cooldownTicksRange>
 		<aiCanUse>true</aiCanUse>
 		<ai_IsOffensive>true</ai_IsOffensive>
 		<hostile>false</hostile>
 		<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
 		<verbProperties>
 			<verbClass>Verb_CastAbility</verbClass>
-			<range>1.9</range>
+			<range>0</range>
 			<warmupTime>1</warmupTime>
 			<drawAimPie>false</drawAimPie>
 			<soundCast>FireSpew_Warmup</soundCast>
@@ -70,4 +72,5 @@
 			</li>
 		</comps>
 	</AbilityDef>
+
 </Defs>

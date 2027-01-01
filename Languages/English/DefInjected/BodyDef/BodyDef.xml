@@ -15,8 +15,6 @@
 
 	<!-- Amor Brewer -->
 	<BrewerBody.label>Brewer body</BrewerBody.label>
-	<BrewerBody.corePart.parts.brain.customLabel>brain</BrewerBody.corePart.parts.brain.customLabel>
-	<BrewerBody.corePart.parts.mouth.customLabel>mouth</BrewerBody.corePart.parts.mouth.customLabel>
 	<BrewerBody.corePart.parts.large_chemical_organ.customLabel>large chemical organ</BrewerBody.corePart.parts.large_chemical_organ.customLabel>
 	<BrewerBody.corePart.parts.front_left_tentacle_leg.customLabel>front left tentacle leg</BrewerBody.corePart.parts.front_left_tentacle_leg.customLabel>
 	<BrewerBody.corePart.parts.front_right_tentacle_leg.customLabel>front right tentacle leg</BrewerBody.corePart.parts.front_right_tentacle_leg.customLabel>
@@ -49,10 +47,10 @@
 	<WarWombBody.label>War Womb body</WarWombBody.label>
 	<WarWombBody.corePart.parts.left_elytra.customLabel>left elytra</WarWombBody.corePart.parts.left_elytra.customLabel>
 	<WarWombBody.corePart.parts.right_elytra.customLabel>right elytra</WarWombBody.corePart.parts.right_elytra.customLabel>
-	<WarWombBody.corePart.parts.Pronotum.parts.TentacleBeastHead.parts.upper_right_mass_of_tentacles.customLabel>Upper right mass of tentacles</WarWombBody.corePart.parts.Pronotum.parts.TentacleBeastHead.parts.upper_right_mass_of_tentacles.customLabel>
-	<WarWombBody.corePart.parts.Pronotum.parts.TentacleBeastHead.parts.upper_left_mass_of_tentacles.customLabel>Upper left mass of tentacles</WarWombBody.corePart.parts.Pronotum.parts.TentacleBeastHead.parts.upper_left_mass_of_tentacles.customLabel>
-	<WarWombBody.corePart.parts.Pronotum.parts.TentacleBeastHead.parts.bottom_right_mass_of_tentacles.customLabel>Bottom right mass of tentacles</WarWombBody.corePart.parts.Pronotum.parts.TentacleBeastHead.parts.bottom_right_mass_of_tentacles.customLabel>
-	<WarWombBody.corePart.parts.Pronotum.parts.TentacleBeastHead.parts.bottom_left_mass_of_tentacles.customLabel>Bottom left mass of tentacles</WarWombBody.corePart.parts.Pronotum.parts.TentacleBeastHead.parts.bottom_left_mass_of_tentacles.customLabel>
+	<WarWombBody.corePart.parts.Pronotum.parts.upper_right_mass_of_tentacles.customLabel>Upper right mass of tentacles</WarWombBody.corePart.parts.Pronotum.parts.upper_right_mass_of_tentacles.customLabel>
+	<WarWombBody.corePart.parts.Pronotum.parts.upper_left_mass_of_tentacles.customLabel>Upper left mass of tentacles</WarWombBody.corePart.parts.Pronotum.parts.upper_left_mass_of_tentacles.customLabel>
+	<WarWombBody.corePart.parts.Pronotum.parts.bottom_right_mass_of_tentacles.customLabel>Bottom right mass of tentacles</WarWombBody.corePart.parts.Pronotum.parts.bottom_right_mass_of_tentacles.customLabel>
+	<WarWombBody.corePart.parts.Pronotum.parts.bottom_left_mass_of_tentacles.customLabel>Bottom left mass of tentacles</WarWombBody.corePart.parts.Pronotum.parts.bottom_left_mass_of_tentacles.customLabel>
 	<WarWombBody.corePart.parts.front_left_leg.customLabel>front left leg</WarWombBody.corePart.parts.front_left_leg.customLabel>
 	<WarWombBody.corePart.parts.front_right_leg.customLabel>front right leg</WarWombBody.corePart.parts.front_right_leg.customLabel>
 	<WarWombBody.corePart.parts.middle_left_leg.customLabel>middle left leg</WarWombBody.corePart.parts.middle_left_leg.customLabel>
@@ -107,7 +105,7 @@
 	
 	<!-- Amor Defender -->
 	<DefenderBody.label>Defender body</DefenderBody.label>
-	<DefenderBody.corePart.parts.Neck.parts.Head.parts.mouth.customLabel>mouth</DefenderBody.corePart.parts.Neck.parts.Head.parts.mouth.customLabel>
+	<DefenderBody.corePart.parts.Neck.parts.Head.parts.jaw.customLabel>jaw</DefenderBody.corePart.parts.Neck.parts.Head.parts.jaw.customLabel>
 	<DefenderBody.corePart.parts.left_shoulder.customLabel>left shoulder</DefenderBody.corePart.parts.left_shoulder.customLabel>
 	<DefenderBody.corePart.parts.left_shoulder.parts.left_arm.customLabel>left arm</DefenderBody.corePart.parts.left_shoulder.parts.left_arm.customLabel>
 	<DefenderBody.corePart.parts.right_shoulder.customLabel>right shoulder</DefenderBody.corePart.parts.right_shoulder.customLabel>
@@ -121,7 +119,7 @@
 	
 	<!-- Amor Valkyrie -->
 	<ValkyrieBody.label>Valkyrie body</ValkyrieBody.label>
-	<ValkyrieBody.corePart.parts.Neck.parts.Head.parts.mouth.customLabel>mouth</ValkyrieBody.corePart.parts.Neck.parts.Head.parts.mouth.customLabel>
+	<ValkyrieBody.corePart.parts.Neck.parts.Head.parts.jaw.customLabel>jaw</ValkyrieBody.corePart.parts.Neck.parts.Head.parts.jaw.customLabel>
 	<ValkyrieBody.corePart.parts.left_shoulder.customLabel>left shoulder</ValkyrieBody.corePart.parts.left_shoulder.customLabel>
 	<ValkyrieBody.corePart.parts.left_shoulder.parts.left_arm.customLabel>left arm</ValkyrieBody.corePart.parts.left_shoulder.parts.left_arm.customLabel>
 	<ValkyrieBody.corePart.parts.right_shoulder.customLabel>right shoulder</ValkyrieBody.corePart.parts.right_shoulder.customLabel>

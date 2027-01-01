@@ -683,7 +683,7 @@
 				<eggCount>1~2</eggCount>
 				<!-- How many eggs to produce at once. This is a FloatRange, so you can also have e.g. 2~5 -->
 				<!-- Time to produce new eggs -->
-				<eggIntervalTicks>150000~280000</eggIntervalTicks>
+				<eggIntervalTicks>240000~360000</eggIntervalTicks>
 			</li>
 		</comps>
 	</rjw.HediffDef_SexPart>
